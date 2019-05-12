@@ -8,8 +8,10 @@ Command
 
 The command sequence is
 
-regid : 8 bits:
-data size : 8 bits. the value should be size of dada minus -1 
+regid : 8 bits
+
+data size : 8 bits. the value should be size of dada minus -1
+
 data : data size x 8 bits
 
 example:
