@@ -19,7 +19,20 @@ you want to send 0x0056 to the registerid 0x31
 packet is 0x31 0x01 0x00 0x56
 
 
+Registers description
+
+Axis and scale
+registerId 0x10
+datasize : 3 
+data 
+axis_select:4
+axis_scale:4
+axis_offset:16
+
+0x10 0x02 0x12 0x12 0x32
+
+should select the axis 0x0, scale 0x2, an offset of 0x1232
 
 
-you want to send  
+
 
