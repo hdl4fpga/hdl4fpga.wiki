@@ -2,7 +2,7 @@ There are two modes to send commando to scopeio: packet mode and stream mode
 
 Stream mode.
 
-It is be used for asynchronous communication or when there is no end of packet. To send an end of packet in stream mode a null, 8 bit hex 0x00 should be sent. If a 0x00 has to be sent as data the escape character '\', ascii 0x5c must be sent before.
+It is be used for asynchronous communication or when there is no end of packet. To send an end of packet in stream mode a null, 8 bit hex 0x00 should be sent. If a 0x00 has to be sent as data the escape character '\\', ascii 0x5c must be sent before.
 
 Command
 
