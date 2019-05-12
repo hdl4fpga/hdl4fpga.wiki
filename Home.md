@@ -22,6 +22,7 @@ packet is 0x31 0x01 0x00 0x56
 Registers description
 
 Axis and scale
+
 registerId 0x10
 datasize : 3 
 data 
@@ -34,5 +35,15 @@ axis_offset:16
 should select the axis 0x0, scale 0x2, an offset of 0x1232
 
 
+Color
+
+registerid : 0x11
+datasize : 1 
+data : 
+palette_color :4
+palette_id: 4
+
+example send yellow(0x6) to palette_id 0x1
+0x11 0x00 0x61
 
 
