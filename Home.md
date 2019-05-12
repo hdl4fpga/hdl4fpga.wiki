@@ -44,6 +44,7 @@ palette_color :4
 palette_id: 4
 
 example send yellow(0x6) to palette_id 0x1
+
 0x11 0x00 0x61
 
 
