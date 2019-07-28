@@ -3,7 +3,7 @@ The time compressing system
 
 The downsampler system is puzzle one. The simple way to implement it is to discard as many sample as it is needed till the user sees as much time to understand what is happening. The problem with this approach is that everything is going to work fine while the input signal is band width limited compare to the sampling rate that the downsampler is providing and it will compare pretty much the same to a CRT one.
 
-But if the swept control is set beyond the bandwidth of the signal to see a longer time, it is going to be aliasing with the discarding donwsampler system and loss a lot of important signal details such as glitches; while you can still see clearly those glitches details on a CRT system. The issue is that on CRT system the bandwidth is not reduced but the time is compressed, while in a simple downsampler system the signal is supposed to be bandwidth limited.  
+But if the swept control is set beyond the bandwidth of the signal to see a longer time, there is going to be aliasing when the discarding downsampler system is used, and a lot of important signal details such as glitches will be lost; while you can still see those details clearly on a CRT system. The issue is that on CRT system the bandwidth is not reduced but the time is compressed, while in a simple discarding downsampler system the signal is supposed to be bandwidth limited.  
 
 To get a similar behavior, the downsampler should choose the maximum and minimum of the sample set for the time period that is going to be reduced, and the trace system should draw a vertical segment according to those values.
 
