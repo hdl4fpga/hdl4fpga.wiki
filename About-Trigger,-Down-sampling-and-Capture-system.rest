@@ -19,5 +19,7 @@ No downsampling picture
 [[https://github.com/hdl4fpga/hdl4fpga/blob/master/doc/wiki/images/nodownsampling.jpg|alt=nodownsampling]]
 [[https://github.com/hdl4fpga/hdl4fpga/blob/master/doc/wiki/images/downsamplingby2.jpg|alt=downsamplingby2]]
 [[https://github.com/hdl4fpga/hdl4fpga/blob/master/doc/wiki/images/bymuch.jpg|alt=bymuch]]
-[[https://github.com/hdl4fpga/hdl4fpga/blob/master/doc/wiki/images/nodownsampling.jpg|alt=nodownsampling]]
-[[https://github.com/hdl4fpga/hdl4fpga/blob/master/doc/wiki/images/nodownsampling.jpg|alt=nodownsampling]]
+
+[[https://github.com/hdl4fpga/hdl4fpga/blob/master/doc/wiki/images/sinnodownsampling.jpg|alt=sinnodownsampling]]
+[[https://github.com/hdl4fpga/hdl4fpga/blob/master/doc/wiki/images/sinbymuch.jpg|alt=sinbymuch]]
+[[https://github.com/hdl4fpga/hdl4fpga/blob/master/doc/wiki/images/sinbyalot.jpg|alt=sinbyalot]]
