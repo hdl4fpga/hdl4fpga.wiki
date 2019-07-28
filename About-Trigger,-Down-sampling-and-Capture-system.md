@@ -12,3 +12,6 @@ This leads to some major changes:
 - The trace system now always gets two postition y0 and y1, those are the line vertices.
 - The downsampler should tell the capture system if it is downsampling. When it isn't, y0 and y1 should be composed of the former and latter sample. In this way, the capture system doesn't halve the storage size of samples.
 - The capture system is responsible to send the the correct vertical vertices when the downsampling is off.
+
+
+[[https://github.com/hdl4fpga/hdl4fpga/blob/master/doc/wiki/images/nodownsampling.jpg|alt=octocat]]
