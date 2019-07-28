@@ -15,7 +15,7 @@ This leads to some major changes:
 
 ## Glitches
 
-### No compressing picture
+### No compressing 
  
 [[https://github.com/hdl4fpga/hdl4fpga/blob/master/doc/wiki/images/nodownsampling.jpg|alt=nodownsampling]]
 
@@ -33,7 +33,7 @@ No glitch is lost
 
 ## Sine wave
 
-### No compressing picture
+### No compressing 
 
 [[https://github.com/hdl4fpga/hdl4fpga/blob/master/doc/wiki/images/sinnodownsampling.jpg|alt=sinnodownsampling]]
 
