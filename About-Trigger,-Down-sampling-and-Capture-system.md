@@ -42,7 +42,7 @@ No aliasing can be appreciated
 
 [[https://github.com/hdl4fpga/hdl4fpga/blob/master/doc/wiki/images/sinbymuch.jpg|alt=sinbymuch]]
 
-### Compressing by lot
+### Compressing by a lot
 
 Only maximum and minimun can be seen as it happens on CRT system. No aliasing
 
