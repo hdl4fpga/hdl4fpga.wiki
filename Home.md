@@ -1,1 +1,1 @@
-[[https://github.com/hdl4fpga/hdl4fpga/blob/master/doc/scopeio.svg?sanitize=true|alt=scopeio]]
+[[https://github.com/hdl4fpga/hdl4fpga/blob/master/doc/scopeio.svg|alt=scopeio]]
