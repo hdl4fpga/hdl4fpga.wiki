@@ -1,1 +1,1 @@
-if you see any grammar or type-ho mistake... please let me know [[https://github.com/hdl4fpga/hdl4fpga/blob/master/doc/wiki/images/scopeio.svg|alt=scopeio]]
+if you see any grammar or type-ho mistake... please let me know 
