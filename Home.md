@@ -1,1 +1,1 @@
-Welcome to the hdl4fpga wiki!
+[[https://github.com/hdl4fpga/hdl4fpga/blob/master/doc/wiki/images/scopeio.svg|alt=scopeio]]
