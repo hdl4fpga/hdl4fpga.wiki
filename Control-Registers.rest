@@ -1,7 +1,7 @@
 Control register input system
 =============================
 
-Control registers are set through the serial input interface. Data sent is composed by a stream of bits. The first field has a size of 8 bits and states the register ID which data is sent to, the second field tells the length of the data. The length has to be decrease by one previous to be sent, e.g : a 0 on that field indicates 8 bits of data, i.e. : at least 8 bits of data should be sent. The third field is data to set the register. A stream of those packets can be sent one after the other to set as many register as it is desired.
+Control registers are set through the serial input interface. Data sent is composed by a stream of bits. The first field has a size of 8 bits and states the register ID which data is sent to, the second field tells the length of the data. The length has to be decrease by one previous to be sent, e.g : a 0 on that field indicates 8 bits of data, i.e. : at least 8 bits of data should be sent. The third field is the data to set the register. A stream of those packets can be sent one after the other to set as many register as it is desired.
 
 +------+-------------+--------+-----------------------------+
 |      | Register ID | Length | Data                        +
