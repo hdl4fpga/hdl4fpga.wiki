@@ -1,5 +1,5 @@
 The time compressing system
-===========================
+----------------------------
 
 The downsampler system is a puzzle one. The simple way to implement it is to discard as many samples as it is needed till users see as much time as they need to understand what is happening. The problem with this approach is that everything is going to work fine while the input signal is bandwidth limited when it's compared to the sampling rate that the downsampler is providing and it will be pretty much similar to a CRT scope one.
 
@@ -13,36 +13,38 @@ This leads to some major changes:
 - The downsampler should tell the capture system if it is downsampling. When it isn't, y0 and y1 should be composed by the former and latter sample. In this way, the capture system doesn't halve the storage size of samples.
 - The capture system is responsible to send the the correct vertical vertices when the downsampling is off.
 
-## Glitches
+Glitches
+^^^^^^^^
 
-### No compressing 
+- No compressing
  
 [[https://github.com/hdl4fpga/hdl4fpga/blob/master/doc/wiki/images/nodownsampling.jpg|alt=nodownsampling]]
 
-### Compressing by two
+- Compressing by *two*
 
 Pay attention to middle glicth. It could still be appreciated its form
 
 [[https://github.com/hdl4fpga/hdl4fpga/blob/master/doc/wiki/images/downsamplingby2.jpg|alt=downsamplingby2]]
 
-### Compressing by much
+- Compressing by *much*
 
 No glitch is lost
 
 [[https://github.com/hdl4fpga/hdl4fpga/blob/master/doc/wiki/images/bymuch.jpg|alt=bymuch]]
 
-## Sine wave
+Sine wave
+"""""""""
 
-### No compressing 
+- No compressing 
 
 [[https://github.com/hdl4fpga/hdl4fpga/blob/master/doc/wiki/images/sinnodownsampling.jpg|alt=sinnodownsampling]]
 
-### Compressing by much
+- Compressing by *much*
 No aliasing can be appreciated
 
 [[https://github.com/hdl4fpga/hdl4fpga/blob/master/doc/wiki/images/sinbymuch.jpg|alt=sinbymuch]]
 
-### Compressing by a lot
+- Compressing by a *lot*
 
 Only maximum and minimun can be seen as it happens on CRT system. No aliasing
 
