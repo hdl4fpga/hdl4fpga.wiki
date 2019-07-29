@@ -1,3 +1,9 @@
++------+-------------+--------+------+
+|      | Register ID | Length | Data +
++======+=============+========+------+
+| Size |             |        |      |
++------+-------------+--------+------+
+
 Data sequence to write a register
 
 The command sequence is
