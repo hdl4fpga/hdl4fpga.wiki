@@ -18,7 +18,7 @@ Glitches
 
 - No compressing
  
-[[https://github.com/hdl4fpga/hdl4fpga.github.io/blob/master/doc/images/hdl4fpga/wiki/nodownsampling.jpg|alt=nodownsampling]]
+[[https://github.com/hdl4fpga/hdl4fpga.github.io/blob/master/images/hdl4fpga/wiki/nodownsampling.jpg|alt=nodownsampling]]
 
 - Compressing by *two*
 
