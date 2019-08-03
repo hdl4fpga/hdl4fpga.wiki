@@ -1,7 +1,7 @@
 scopeio_tdc: Trigger Downsampling Capture specifiacition
 -------------------------------------------------------
 
-Main goals of **scopeio** are user configurability, that means that user will pay for what it wants. In this context, to pay for is referring to pay for FPGA resources. So components and interfaces should be specified enough so everybody can place the corresponding entities on them. The specification of this module will be  dynamic as the problem that arises is that without enough data, it will be incomplete or too overwhelm if it is made static. Users have to take that into account when they plan to do their own modules.
+Main goals of **scopeio** are user configurability, that means that user will pay for what it wants. In this context, to pay for is referring to pay for FPGA resources. So components and interfaces should be specified enough so everybody can place the corresponding entities on them. The specification of this module will be  dynamic as the problem that arises now is that without enough data, it will be incomplete or too overwhelm if it is made static. Users have to take that into account when they plan to do their own modules.
 
 Merging Trigger Downsampling and Capture
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
