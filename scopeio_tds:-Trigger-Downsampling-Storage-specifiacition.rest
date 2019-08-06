@@ -10,7 +10,7 @@ All the three modules are very much relate, so it is better to merge them in one
 
 +---------------+-------------------+
 | generic       | remarks           |
-+========------=+===================+
++===============+===================+
 | inputs        | number of inputs  |
 +---------------+-------------------+
 | time_factors  | former hz_factors |
