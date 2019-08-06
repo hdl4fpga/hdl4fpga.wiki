@@ -8,13 +8,13 @@ Merging Trigger Downsampling and Storage
 
 All the three modules are very much relate, so it is better to merge them in one component called **scopeio_tds**. 
 
-+---------------+-------------------+
-| generic       | remarks           |
-+===============+===================+
-| inputs        | number of inputs  |
-+---------------+-------------------+
-| time_factors  | former hz_factors |
-+---------------+-------------------+
++---------------+--------------------+
+| generic       | remarks            |
++===============+====================+
+| inputs        | number of inputs   |
++---------------+--------------------+
+| time_factors  | former hz_factors  |
++---------------+--------------------+
 
 +--------------+-------+-----------------------+
 | ports        | mode  | remarks               |
