@@ -27,7 +27,9 @@ All the three modules are very much relate, so it is better to merge them in one
 +--------------+-------+-----------------------+
 | trigger_dv   | in    | trigger data valid    |
 +--------------+-------+-----------------------+
-| video_clk    | in    | former capture_clk    |
+| time_scale   | in    | former hz_scale       |
++--------------+-------+-----------------------+
+| time_offset  | in    | former hz_offset      |
 +--------------+-------+-----------------------+
 | video_addr   | in    | former capture_addr   |
 +--------------+-------+-----------------------+
