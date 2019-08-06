@@ -31,6 +31,8 @@ All the three modules are very much relate, so it is better to merge them in one
 +--------------+-------+-----------------------+
 | time_offset  | in    | former hz_offset      |
 +--------------+-------+-----------------------+
+| video_clk    | in    | former capture_clk    |
++--------------+-------+-----------------------+
 | video_addr   | in    | former capture_addr   |
 +--------------+-------+-----------------------+
 | video_frm    | in    | former capture_av     |
