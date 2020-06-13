@@ -11,8 +11,7 @@ Control registers are set through the serial input interface. Data sent is compo
 
 Control register map
 ====================
-source : https://github.com/hdl4fpga/hdl4fpga/blob/master/library/scope/scopeiopkg.vhd#L298
-
+source : https://github.com/hdl4fpga/hdl4fpga/blob/56f8850b2e3ff8def2a52b6d14c7ce70beb13195/library/scope/scopeiopkg.vhd#L475
 +----------------------+------+--------------------------------------------------+
 | Name                 | ID   | bit fields                                       |
 +======================+======+=========+===+===========+====+===================+
