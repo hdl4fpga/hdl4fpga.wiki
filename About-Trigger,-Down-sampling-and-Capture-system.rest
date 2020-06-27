@@ -22,7 +22,7 @@ Glitches
 
 - Compressing by *two*
 
-Pay attention to middle glicth. It could still be appreciated its form
+Pay attention to the middle glicth. It could still be appreciated its form
 
 [[https://github.com/hdl4fpga/hdl4fpga.github.io/blob/master/images/hdl4fpga/wiki/downsamplingby2.jpg|alt=downsamplingby2]]
 
