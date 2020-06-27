@@ -1,5 +1,5 @@
-The time compressing system
-----------------------------
+The time compression system
+---------------------------
 
 The downsampler system is a puzzle one. The simple way to implement it, is to discard as many samples as it is needed till users see as much time as they need to understand what is happening. The problem with this approach is that everything is going to work fine while the input signal is bandwidth limited when it's compared to the sampling rate that the downsampler is providing and it will be pretty much similar to a CRT scope one.
 
@@ -16,17 +16,17 @@ This leads to some major changes:
 Glitches
 ^^^^^^^^
 
-- No compressing
+- No compression
  
 [[https://github.com/hdl4fpga/hdl4fpga.github.io/blob/master/images/hdl4fpga/wiki/nodownsampling.jpg|alt=nodownsampling]]
 
-- Compressing by *two*
+- Compressed by *two*
 
 Pay attention to the middle glicth. It could still be appreciated its form
 
 [[https://github.com/hdl4fpga/hdl4fpga.github.io/blob/master/images/hdl4fpga/wiki/downsamplingby2.jpg|alt=downsamplingby2]]
 
-- Compressing by *much*
+- Compressed by *much*
 
 No glitch is lost
 
@@ -35,16 +35,16 @@ No glitch is lost
 Sine wave
 """""""""
 
-- No compressing 
+- No compression
 
 [[https://github.com/hdl4fpga/hdl4fpga.github.io/blob/master/images/hdl4fpga/wiki/sinnodownsampling.jpg|alt=sinnodownsampling]]
 
-- Compressing by *much*
+- Compressed by *much*
 No aliasing can be appreciated
 
 [[https://github.com/hdl4fpga/hdl4fpga.github.io/blob/master/images/hdl4fpga/wiki/sinbymuch.jpg|alt=sinbymuch]]
 
-- Compressing by a *lot*
+- Compressed by a *lot*
 
 Only maximum and minimun can be seen as it happens on CRT system. No aliasing
 
