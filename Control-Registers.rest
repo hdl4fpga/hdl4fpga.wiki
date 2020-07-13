@@ -50,7 +50,7 @@ It holds the transfer length and starts the DMA transfer. The value should be th
 DMA FIFO buffer
 ===============
 
-It stores the data to be transfer to the DRAM. Once the **DMA Base Address** is set, data can be sent to FIFO buffer. The unit here is **eight-bit bytes. DMA Transfer length should comply the data sent to the FIFO.** Multiple transfers can be sent to fill the FIFO.
+It stores the data to be transfer to the DRAM. Once the **DMA Base Address** is set, data can be sent to FIFO buffer. The unit here is **eight-bits bytes. DMA Transfer length should comply the data sent to the FIFO.** Multiple transfers can be sent to fill the FIFO.
 
 Example
 -------
@@ -66,7 +66,7 @@ Example
 
 2) Fill the FIFO
 
-Transfer length is 130 words, so FIFO should be filled with one of 256 eight-bit-byte transfer and other the of 4 eight-bits-byte transfer.
+Transfer length is 130 words, so FIFO should be filled with one of 256 eight-bits-byte transfer and other the of 4 eight-bits-byte transfer.
 
 +------+------+--------------------+
 | 0x18 | 0xff | 0x** ... 0x**      |
