@@ -50,7 +50,7 @@ It holds the transfer length and starts the DMA transfer. The value should be th
 DMA FIFO buffer
 ===============
 
-It stores the data to be transfer to the DRAM. Once the **DMA Base Address** is set, data can be sent to FIFO buffer. The unit here is **eight-bits bytes. DMA Transfer length should comply the data sent to the FIFO.** Multiple transfers can be sent to fill the FIFO.
+It stores the data to be transfer to the DRAM. Once the **DMA Base Address** is set, data can be sent to FIFO buffer. The unit here is **eight-bit bytes. DMA Transfer length should comply the data sent to the FIFO.** Multiple transfers can be sent to fill the FIFO.
 
 Example
 -------
