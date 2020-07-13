@@ -29,10 +29,21 @@ source : https://github.com/hdl4fpga/hdl4fpga/blob/56f8850b2e3ff8def2a52b6d14c7c
 +--------------------------+------+---------+---+-----------+----+-------------------+
 | **Pointer**              | 0x15 | pointery|11 | pointery  | 11 |                   |
 +--------------------------+------+---------+---+-----------+----+-------------------+
-| **DMA BASE Address**     | 0x16 | address |32 |                                    |
+| **DMA Base Address**     | 0x16 | address |32 |                                    |
 +--------------------------+------+---------+---+------------------------------------+
-| **DMA Length Transfer**  | 0x17 | address |32 |                                    |
+| **DMA Transfer Length**  | 0x17 | address |32 |                                    |
 +--------------------------+------+---------+---+------------------------------------+
-| **DMA FIFO buffer**      | 0x18 | data    |  Maximum of 256 **bytes**              |
+| **DMA FIFO buffer**      | 0x18 | data    |  Maximum of 256 of **8 bits **bytes**  |
 +--------------------------+------+---------+----------------------------------------+
 
+DMA Base Address
+================
+
+It holds the **DDR controller word address**. That is, the DDR controller word data can be different from DRAM IC. This always happens on DDR DRAM ICs. On SDR SDRAM, if the base clock for the controller and the SDRAM is the same, the word size should be the same. 
+When this register is written, the fifo is set to empty. It should be **the first register to be sent** to initialized the DMA trasnfer.
+
+DMA Transfer Length
+===================
+
+It holds the transfer length in controller. The value should be the number of words to transfer minus one. When it's received, it starts the DMA transfer. It should be **the last register** to be written to complete the trasnfer.
+ 
