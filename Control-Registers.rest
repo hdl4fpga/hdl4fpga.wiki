@@ -57,7 +57,7 @@ Example
 
 DRAM controller word  : 16 bits
 DMA Base word Address : 0x00000000
-DMA Transfer length   : 256 words
+DMA Transfer length   : 258 words
 
 1) Send the base address
 
@@ -65,14 +65,14 @@ DMA Transfer length   : 256 words
 
 2) Fill the FIFO
 
-Transfer length is 256 word, so FIFO should be filled with two of 256 eight-bits-bytes.
+Transfer length is 257 word, so FIFO should be filled with two of 256 eight-bits-bytes.
 
-| 0x18 0xff 0x** ...0x**  
-| 0x18 0xff 0x** ...0x**
+| 0x18 0xff 0x** ... 0x**  
+| 0x18 0x03 0x** 0x** 0x** 0x**
 | 
 
 3) Sent the DMA Transfer length and start the DMA.
 
-0x17 0x04 0x00 0x00 0x00 0xff
+0x17 0x04 0x00 0x00 0x01 0x01
 
 
