@@ -74,7 +74,7 @@ Transfer length is 130 words, so FIFO should be filled with one of 256 eight-bit
 | 0x18 | 0x03 | 0x** 0x** 0x** 0x**|
 +------+------+--------------------+
 
-3) Send the DMA Transfer length and start the DMA.
+3) Send the DMA Transfer length and start the transfer.
 
 0x17 0x03 0x00 0x00 0x00 0x81
 
