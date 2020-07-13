@@ -66,7 +66,7 @@ Example
 
 2) Fill the FIFO
 
-Transfer length is 130 words, so FIFO should be filled with one of 256 eight-bits bytes and other the of 4 eight-bits bytes
+Transfer length is 130 words, so FIFO should be filled with one of 256 eight-bits-byte transfer and other the of 4 eight-bits-byte transfer.
 
 +------+------+--------------------+
 | 0x18 | 0xff | 0x** ... 0x**      |
