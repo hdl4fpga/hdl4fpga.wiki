@@ -45,7 +45,7 @@ When this register is written, the FIFO is set to empty. It should be **the firs
 DMA Transfer Length
 ===================
 
-It holds the transfer length in controller. The value should be the number of words to transfer minus one. When it's received, it starts the DMA transfer. It should be **the last register** to be written to complete the transfer.
+It holds the transfer length and starts the DMA transfer. The value should be the number of words to transfer minus one. When it's received, it starts the DMA transfer. It should be **the last register** to be written to complete the transfer.
 
 DMA FIFO buffer
 ===============
