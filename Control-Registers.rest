@@ -60,7 +60,7 @@ Example
 | DMA Transfer length   : 130 words
 |
 
-1) Send the base address
+1) Send the base address and set the FIFO empty
 
 0x16 0x03 0x00 0x00 0x00 0x00
 
