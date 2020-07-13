@@ -55,9 +55,10 @@ It stores the data to be transfer to the DRAM. Once the **DMA Base Address** is 
 Example
 -------
 
-DRAM controller word  : 16 bits
-DMA Base word Address : 0x00000000
-DMA Transfer length   : 258 words
+| DRAM controller word size : 16 bits
+| DMA Base word Address : 0x00000000
+| DMA Transfer length   : 258 words
+|
 
 1) Send the base address
 
