@@ -46,4 +46,32 @@ DMA Transfer Length
 ===================
 
 It holds the transfer length in controller. The value should be the number of words to transfer minus one. When it's received, it starts the DMA transfer. It should be **the last register** to be written to complete the transfer.
- 
+
+DMA FIFO buffer
+===============
+
+It stores the data to be transfer to the DRAM. Once the **DMA Base Address** is set, data can be sent to FIFO buffer. The unit here is **eight bits bytes. Transfer length should comply the data sent to FIFO.**. Multiple transfers can be sent to fill the FIFO.
+
+Example
+-------
+
+DRAM controller word  : 16 bits
+DMA Base word Address : 0x00000000
+DMA Transfer length   : 256 words
+
+1) Send the base address
+
+0x16 0x04 0x00 0x00 0x00 0x00
+
+2) Fill the FIFO
+
+Transfer length is 256 word, so FIFO should be filled with two of 256 eight-bits-bytes.
+
+0x18 0x255 0x** ...0x**  
+0x18 0x255 0x** ...0x**  
+
+3) Sent the DMA Transfer length and start the DMA.
+
+0x17 0x04 0x00 0x00 0x00 0xff
+
+
