@@ -16,7 +16,7 @@ Imagemagick_ is required by the scripts to convert *your_image.your_format* to a
 On UN*X
 ~~~~~~~
 
-On hdl4fpga/demos directory run:
+Set your working directory to **hdl4fpga/demos** and run:
 
 **make**
 
