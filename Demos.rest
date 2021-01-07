@@ -9,15 +9,6 @@ What does it do ?
 
 Send image data by a UART or UDP, depdending on the kit resources, and display it on the frame buffer
 
-What do I need to run it ?
-~~~~~~~~~~~~~~~~~~~~~~~~~~
-
-
-Download and install Imagemagick_
-=================================
-
-Imagemagick_ is required by the scripts to convert *your_image.your_format* to a WIDTHxHEIGHT RGB8.
-
 Upload the .bit into FPGA kit 
 =============================
 
@@ -62,10 +53,33 @@ Set the bitfile name according to your choices.
 3. Upload an image
 ==================
 
-An image sample formatted ready to be uploaded can be found here : http://github.com/hdl4fpga/hdl4fpga.github.io/raw/master/ULX3S/demos/graphics/train800x600xrgb565-4KB.raw. This what should be seen on the display when it is uploaded.
+An image sample formatted ready to be uploaded can be found here : http://github.com/hdl4fpga/hdl4fpga.github.io/raw/master/ULX3S/demos/graphics/train800x600xrgb565-4KB.raw. This is http://github.com/hdl4fpga/hdl4fpga.github.io/blob/master/ULX3S/demos/graphics/train.jpg what should be seen on the display when ready.
+
+4. Send the formatted data image to the kit
+===========================================
 
 On UN*X
 =======
+
+Set HOST, SPEED and TTY values as desired. Their defaults match serial port.
+
+- HOST : Hostname of the kit if Internet capable device is available if it is unset serial port is used instead. Default value is **unset**.
+- TTY  : Serial port device. Default value */dev/ttyUSB0*.
+- SPEED : Serial port speed. Default value *3000000 BDs*. 
+
+Run the following command:
+
+**./scripts/send < train800x600xrgb565-4KB.raw**
+
+
+What do I need to run it ?
+~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+
+Download and install Imagemagick_
+=================================
+
+Imagemagick_ is required by the scripts to convert *your_image.your_format* to a WIDTHxHEIGHT RGB8.
 
 Set your working directory to **hdl4fpga/demos** and run:
 
