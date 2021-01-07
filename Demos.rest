@@ -61,7 +61,9 @@ An image sample formatted ready to be uploaded can be found here : http://github
 5. Send the formatted data image to the kit
 ===========================================
 
-On UN*X
+*Windows is work in progress*
+
+On UN*X 
 =======
 
 Set HOST, SPEED and TTY values as desired. No need to do that if your parameters are same as the default values. Default values match to serial port. Use the *export* command to set those that needed. For exmaple *export TTY=/dev/ttyUSB1* to change the serial port value
