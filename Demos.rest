@@ -90,23 +90,27 @@ Set your working directory to **hdl4fpga/demos** and run:
 scripts/convert.sh
 ==================
 
-It uses ImageMakick_ to 
-WIDTH, PIXEL, WSIZE and BSIZE are parameters that can be set, their default values match for ULX3S.
+It uses ImageMakick_ to convert an image to raw data format required by the application. WIDTH, PIXEL, WSIZE and BSIZE are parameters that can be set, their default values match for ULX3S. Image is read by standard input and processed data is by standard output
 
 - WIDTH : Image width size. Default value 800
 - PIXEL : Pixel format. Default value rgb565
 - WSIZE : Memory transfer word size. Default value 16 bits
 - BSIZE : Block transfer size. Default value 4KB.
 
+Example
+
+./scripts/convert.sh < *your_image.ext* > *your_data.raw*
 
 scripts/send.sh
 ===============
 
-Send the raw image to the kit. Set HOST, SPEED and TTY as desired. Their default match serial port.
+Send formatted data to the kit. HOST, SPEED and TTY can be set as desired. Their default match for serial port. Data is read by standard input and sent to the communication port.
 
 - HOST : Hostname of the kit if Internet capable device is available if it is unset serial port is used instead. Default value is **unset**.
 - TTY  : Serial port device. Default value */dev/ttyUSB0*.
 - SPEED : Serial port speed. Default value *3000000 BDs*. 
 
-**./scripts/send <** out.raw
+Example : 
+
+./scripts/send < *your_data.raw*
 
