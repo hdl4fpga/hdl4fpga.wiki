@@ -46,13 +46,19 @@ Follow the instruction on https://github.com/emard/ulx3s-bin to upload bit files
 
 Set the bitfile name according to your choices.
 
+3. Set your working directory and make programs
+===============================================
 
-3. Upload an image
+Go to *hdl4fpga/demos* and run:
+
+**make**
+
+4. Upload an image
 ==================
 
 An image sample formatted ready to be uploaded can be found here : http://github.com/hdl4fpga/hdl4fpga.github.io/raw/master/ULX3S/demos/graphics/train800x600xrgb565-4KB.raw. This is http://github.com/hdl4fpga/hdl4fpga.github.io/blob/master/ULX3S/demos/graphics/train.jpg what should be seen on the display when ready.
 
-4. Send the formatted data image to the kit
+5. Send the formatted data image to the kit
 ===========================================
 
 On UN*X
@@ -68,7 +74,7 @@ Run the following command:
 
 **./scripts/send.sh < train800x600xrgb565-4KB.raw**
 
-5. Upload my own image
+6. Upload my own image
 ======================
 
 Download and install Imagemagick_
@@ -110,4 +116,3 @@ Send formatted data to the kit. HOST, SPEED and TTY can be set as desired. Their
 Example : 
 
 ./scripts/send < *your_data.raw*
-
