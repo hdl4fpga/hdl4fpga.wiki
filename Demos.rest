@@ -29,13 +29,15 @@ Three version of bit are uploaded, all of them 800x600 display size and 3000000 
  
 1. Full conservative, neither is SDRAM overclocked nor is FPGA overclocked.
 - 133MHz SDRAM clock frequency
-http://github.com/hdl4fpga/hdl4fpga.github.io/raw/master/ULX3S/demos/graphics/demos_graphics12F8C-800x600-250MHz-3MBDs.bit 
+- Bitfile https://github.com/hdl4fpga/hdl4fpga.github.io/raw/master/ULX3S/demos/graphics/demos_graphics12F6C-800x600-133MHz-3MBDs.bit
 
 2. Middle conservative. SDRAM is overclocked but FPGA isn't.
 - 200 MHz SDRAM clock frequency
+- Bitfile : https://github.com/hdl4fpga/hdl4fpga.github.io/raw/master/ULX3S/demos/graphics/demos_graphics12F6C-800x600-200MHz-3MBDs.bit
 
 3. To the skies. SDRAM is overclocked and FPGA is overclocked.
 - 250 MHz SDRAM clock frequency
+- Bitfile http://github.com/hdl4fpga/hdl4fpga.github.io/raw/master/ULX3S/demos/graphics/demos_graphics12F8C-800x600-250MHz-3MBDs.bit 
 
 into the kit. If you want to compile the demo you can find the working version on *ULX3S/diamond/demos.ldf*
 
