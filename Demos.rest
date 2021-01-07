@@ -15,7 +15,7 @@ ULX3S_ kit
 1. Download a bitfile
 =====================
 
-Three version of the bit files for ULX3S kit with 12F FPGA are available, all of them are 800x600 display size and 3000000 BDs serial port transfer speed :
+Three version of the bit files for ULX3S kit with 12F FPGA are available, all of them are for 800x600 display size and 3000000 BDs serial port transfer speed :
  
 1. **Fully conservative**, neither is the SDRAM overclocked nor is the FPGA.
  
