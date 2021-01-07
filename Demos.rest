@@ -58,6 +58,12 @@ Follow the instruction on https://github.com/emard/ulx3s-bin to upload bit files
 
 Set the bitfile name according to your choices.
 
+
+3. Upload an image
+==================
+
+An image sample formatted ready to be uploaded can be found here : http://github.com/hdl4fpga/hdl4fpga.github.io/raw/master/ULX3S/demos/graphics/train800x600xrgb565-4KB.raw. This what should be seen on the display when it is uploaded.
+
 On UN*X
 =======
 
