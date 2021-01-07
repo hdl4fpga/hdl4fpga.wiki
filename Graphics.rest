@@ -19,13 +19,15 @@ On UN*X
 On hdl4fpga/demos directory run:
 
 **make**
-# convert your image to raw format
-# Default values are : 
-# WIDTH : Image width size default value 800
-# PIXEL : Pixel format default value rgb565
-# WSIZE : Memory transfer word size default value 16 bits
-# BSIZE : Block transfer size
-./scripts/convert < your_image.ext > out.raw
 
-./scripts/send < out.raw
+Convert your image to raw format. Set WIDTH, PIXEL, WSIZE and BSIZE as desire setting then with the export command. Their default values values matches for ULX3S.
+
+- WIDTH : Image width size default value 800
+- PIXEL : Pixel format default value rgb565
+- WSIZE : Memory transfer word size default value 16 bits
+- BSIZE : Block transfer size
+
+**./scripts/convert <** *your_image.ext* > *out.raw*
+
+**./scripts/send < out.raw
 
