@@ -1,0 +1,27 @@
+Graphics
+~~~~~~~~
+
+What does it do ?
+~~~~~~~~~~~~~~~~~
+
+Send by a UART or UDP depdending on the kit resources and display it on the frame buffer
+
+What do I need to run it ?
+~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+.. _Imagemagick: https://imagemagick.org
+
+Imagemagick_ is required by the scripts to convert *your_image.your_format* to a WIDTHxHEIGHT RGB8. 
+
+On UN*X
+~~~~~~~
+
+On hdl4fpga/demos
+
+
+make
+
+./scripts/convert < your_image.ext > out.raw
+
+./scripts/send < out.raw
+
