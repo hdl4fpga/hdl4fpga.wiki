@@ -68,7 +68,7 @@ On UN*X
 
 Set HOST, SPEED and TTY values as desired. No need to do that if your parameters are same as the default values. Default values match to serial port. Use the *export* command to set those that are needed. For exmaple *export TTY=/dev/ttyUSB1* to change the serial port value
 
-- HOST : Hostname of the kit if Internet capable device is available. If it is unset serial port is used instead. Default value is *unset*.
+- HOST : Hostname of the kit if Internet capable device is available. If it is unset, serial port is used instead. Default value is *unset*.
 - TTY  : Serial port device. Default value */dev/ttyUSB0*.
 - SPEED : Serial port speed. Default value *3000000 BDs*. 
 
