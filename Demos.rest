@@ -18,9 +18,10 @@ Download and install Imagemagick_
 
 Imagemagick_ is required by the scripts to convert *your_image.your_format* to a WIDTHxHEIGHT RGB8.
 
-Synthesized and program the FPGA kit.
+Upload the .bit into FPGA kit 
+=============================
 
-ULX3S
+For ULX3S_  
 
 On UN*X
 =======
