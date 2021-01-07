@@ -9,11 +9,8 @@ What does it do ?
 
 Send image data by a UART or UDP, depdending on the kit resources, and display it on the frame buffer
 
-Upload the .bit into FPGA kit 
-=============================
-
-ULX3S_
-======
+ULX3S_ kit
+==========
 
 1. Download a bitfile
 =====================
