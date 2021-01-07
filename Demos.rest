@@ -39,7 +39,7 @@ Three version of the bit files are available, all of them are 800x600 display si
 - FPGA grade 6
 - Bitfile : https://github.com/hdl4fpga/hdl4fpga.github.io/raw/master/ULX3S/demos/graphics/demos_graphics12F6C-800x600-200MHz-3MBDs.bit
 
-3. **To the skies**. SDRAM is overclocked and FPGA is overclocked too.
+3. **To the skies**. SDRAM and FPGA are overclocked.
 
 - 250 MHz SDRAM clock frequency
 - FPGA grade 8
