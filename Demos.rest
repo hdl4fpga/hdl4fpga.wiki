@@ -1,3 +1,6 @@
+.. _Imagemagick: http://imagemagick.org
+.. _ULX3S: http://radiona.org/ulx3s
+
 Graphics
 ~~~~~~~~
 
@@ -9,7 +12,6 @@ Send image data by a UART or UDP depdending on the kit resources and display it 
 What do I need to run it ?
 ~~~~~~~~~~~~~~~~~~~~~~~~~~
 
-.. _Imagemagick: https://imagemagick.org
 
 Download and install Imagemagick_
 =================================
