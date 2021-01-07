@@ -52,7 +52,11 @@ If you want to compile the demo yourself, you can find the project on *ULX3S/dia
 Program it
 ==========
 
-Follow the instruction on https://github.com/emard/ulx3s-bin to upload bit files into your kit.
+Follow the instruction on https://github.com/emard/ulx3s-bin to upload bit files into your kit. As an example if you downloaded the fully conservative version, run
+
+**ujprog demos_graphics12F6C-800x600-133MHz-3MBDs.bit**
+
+Set the bitfile name according to your choices.
 
 On UN*X
 =======
