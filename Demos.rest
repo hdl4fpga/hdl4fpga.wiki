@@ -66,30 +66,41 @@ Set HOST, SPEED and TTY values as desired. Their defaults match serial port.
 
 Run the following command:
 
-**./scripts/send < train800x600xrgb565-4KB.raw**
+**./scripts/send.sh < train800x600xrgb565-4KB.raw**
 
+5. Upload my own image
+======================
 
-What do I need to run it ?
-~~~~~~~~~~~~~~~~~~~~~~~~~~
-
+What do I need to do that it ?
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
 Download and install Imagemagick_
-=================================
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
 Imagemagick_ is required by the scripts to convert *your_image.your_format* to a WIDTHxHEIGHT RGB8.
 
 Set your working directory to **hdl4fpga/demos** and run:
 
-**make**
+- **make**
+- **./scripts/convert.sh <** *your_image.ext* > **out.raw**
+- **./scripts/send.sh < out.raw**
 
-Convert your image to raw format. Set WIDTH, PIXEL, WSIZE and BSIZE as desire setting then with the export command. Their default values match for ULX3S.
+**out.raw** has the formatted image data to be sent to ULX3S.
+
+scripts/convert.sh
+==================
+
+It uses ImageMakick_ to 
+WIDTH, PIXEL, WSIZE and BSIZE are parameters that can be set, their default values match for ULX3S.
 
 - WIDTH : Image width size. Default value 800
 - PIXEL : Pixel format. Default value rgb565
 - WSIZE : Memory transfer word size. Default value 16 bits
 - BSIZE : Block transfer size. Default value 4KB.
 
-**./scripts/convert <** *your_image.ext* > *out.raw*
+
+scripts/send.sh
+===============
 
 Send the raw image to the kit. Set HOST, SPEED and TTY as desired. Their default match serial port.
 
