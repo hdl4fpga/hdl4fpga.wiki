@@ -24,8 +24,10 @@ Upload the .bit into FPGA kit
 ULX3S_
 ======
 
-Follow the instruction on https://github.com/emard/ulx3s-bin to upload bit files into your kit.
-Three version of the bit files are available, all of them are 800x600 display size and 3000000 BDs serial port transfer speed :
+1. Download a bitfile
+=====================
+
+Three version of the bit files for ULX3S kit with 12F FPGAare available, all of them are 800x600 display size and 3000000 BDs serial port transfer speed :
  
 1. **Fully conservative**, neither is the SDRAM overclocked nor is the FPGA.
  
@@ -46,6 +48,11 @@ Three version of the bit files are available, all of them are 800x600 display si
 - Bitfile http://github.com/hdl4fpga/hdl4fpga.github.io/raw/master/ULX3S/demos/graphics/demos_graphics12F8C-800x600-250MHz-3MBDs.bit 
 
 If you want to compile the demo yourself, you can find the project on *ULX3S/diamond/demos.ldf*
+
+Program it
+==========
+
+Follow the instruction on https://github.com/emard/ulx3s-bin to upload bit files into your kit.
 
 On UN*X
 =======
