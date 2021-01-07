@@ -25,21 +25,21 @@ ULX3S_
 ======
 
 Follow the instruction on https://github.com/emard/ulx3s-bin to upload bit files into your kit.
-Three version of bit are uploaded, all of them 800x600 display size and 3000000 BDs serial port transfer speed :
+Three version of bit are uploaded, all of them are 800x600 display size and 3000000 BDs serial port transfer speed :
  
-1. Full conservative, neither is SDRAM overclocked nor is FPGA overclocked.
+1. Full conservative, neither is the SDRAM overclocked nor is the FPGA. 
 - 133MHz SDRAM clock frequency
 - Bitfile https://github.com/hdl4fpga/hdl4fpga.github.io/raw/master/ULX3S/demos/graphics/demos_graphics12F6C-800x600-133MHz-3MBDs.bit
 
 2. Middle conservative. SDRAM is overclocked but FPGA isn't.
-- 200 MHz SDRAM clock frequency
+- 200 MHz SDRAM clock frequency.
 - Bitfile : https://github.com/hdl4fpga/hdl4fpga.github.io/raw/master/ULX3S/demos/graphics/demos_graphics12F6C-800x600-200MHz-3MBDs.bit
 
-3. To the skies. SDRAM is overclocked and FPGA is overclocked.
+3. To the skies. SDRAM is overclocked and FPGA is overclocked too.
 - 250 MHz SDRAM clock frequency
 - Bitfile http://github.com/hdl4fpga/hdl4fpga.github.io/raw/master/ULX3S/demos/graphics/demos_graphics12F8C-800x600-250MHz-3MBDs.bit 
 
-into the kit. If you want to compile the demo you can find the working version on *ULX3S/diamond/demos.ldf*
+If you want to compile the demo yourself, you can find the working version on *ULX3S/diamond/demos.ldf*
 
 On UN*X
 =======
