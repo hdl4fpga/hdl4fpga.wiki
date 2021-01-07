@@ -35,7 +35,7 @@ Three version of the bit files for ULX3S kit with 12F FPGA are available, all of
 - FPGA grade 8
 - Bitfile http://github.com/hdl4fpga/hdl4fpga.github.io/raw/master/ULX3S/demos/graphics/demos_graphics12F8C-800x600-250MHz-3MBDs.bit 
 
-If you want to compile the demo yourself, you can find the project on *ULX3S/diamond/demos.ldf*
+If you want to compile the demo yourself, you can find the project on *ULX3S/diamond/demos.ldf* at **Work branch** 
 
 2. Program it
 =============
