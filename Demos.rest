@@ -87,7 +87,7 @@ Set your working directory to **hdl4fpga/demos** and run:
 scripts/convert.sh
 ==================
 
-It uses ImageMakick_ to convert an image to raw data format required by the application. WIDTH, PIXEL, WSIZE and BSIZE are parameters that can be set, their default values match for ULX3S. Image is read by standard input and processed data is by standard output
+It uses Imagemagick_ to convert an image to raw data format required by the application. WIDTH, PIXEL, WSIZE and BSIZE are parameters that can be set, their default values match for ULX3S. Image is read by standard input and processed data is by standard output
 
 - WIDTH : Image width size. Default value 800
 - PIXEL : Pixel format. Default value rgb565
