@@ -4,7 +4,7 @@ Graphics
 What does it do ?
 ~~~~~~~~~~~~~~~~~
 
-Send by a UART or UDP depdending on the kit resources and display it on the frame buffer
+Send image data by a UART or UDP depdending on the kit resources and display it on the frame buffer
 
 What do I need to run it ?
 ~~~~~~~~~~~~~~~~~~~~~~~~~~
