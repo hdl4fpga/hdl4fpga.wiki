@@ -20,14 +20,20 @@ On hdl4fpga/demos directory run:
 
 **make**
 
-Convert your image to raw format. Set WIDTH, PIXEL, WSIZE and BSIZE as desire setting then with the export command. Their default values values matches for ULX3S.
+Convert your image to raw format. Set WIDTH, PIXEL, WSIZE and BSIZE as desire setting then with the export command. Their default values match for ULX3S.
 
-- WIDTH : Image width size default value 800
-- PIXEL : Pixel format default value rgb565
-- WSIZE : Memory transfer word size default value 16 bits
-- BSIZE : Block transfer size
+- WIDTH : Image width size. Default value 800
+- PIXEL : Pixel format. Default value rgb565
+- WSIZE : Memory transfer word size. Default value 16 bits
+- BSIZE : Block transfer size. Default value 4KB.
 
 **./scripts/convert <** *your_image.ext* > *out.raw*
 
-**./scripts/send < out.raw
+Send the raw image to the kit. Set HOST, SPEED and TTY as desired. Their default match serial port.
+
+- HOST : Hostname of the kit if Internet capable device is available if it is unset serial port is used instead. Default value is **unset**.
+- TTY  : Serial port device. Default value */dev/ttyUSB0*.
+- SPEED : Serial port speed. Default value *3000000 BDs*. 
+
+**./scripts/send <** out.raw
 
