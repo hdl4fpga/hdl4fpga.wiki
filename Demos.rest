@@ -81,12 +81,15 @@ Set your working directory to **hdl4fpga/demos** and run:
 
 - **make**
 - **./scripts/convert.sh <** *your_image.ext* > **out.raw**
-- **./scripts/send.sh < out.raw**
+- **./scripts/siocomms.sh < out.raw**
 
 **out.raw** has the formatted image data to be sent to ULX3S.
 
-scripts/convert.sh
-==================
+7. Other Command's documentation
+================================
+
+7.1 scripts/convert.sh
+======================
 
 It uses Imagemagick_ to convert an image to raw data format that is required by the application. WIDTH, PIXEL, WSIZE and BSIZE are parameters that can be set, their default values match to ULX3S. Image is read by standard input and processed data is written by standard output
 
@@ -99,8 +102,8 @@ Example
 
 ./scripts/convert.sh < *your_image.ext* > *your_data.raw*
 
-scripts/siocomm.sh
-==================
+7.2 scripts/siocomm.sh
+======================
 
 Send formatted data to the kit. HOST, SPEED and TTY can be set as desired. Their default match for serial port. Data is read by standard input and sent to the communication port.
 
