@@ -47,7 +47,7 @@ Set the bitfile name according to your choices.
 3. Set your working directory and make programs
 ===============================================
 
-Go to **hdl4fpga/demos** and run:
+Go to *hdl4fpga/demos* and run:
 
 **make**
 
