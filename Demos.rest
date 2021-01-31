@@ -83,7 +83,7 @@ Set your working directory to *hdl4fpga/demos* and run:
 - **./scripts/convert.sh <** *your_image.ext* > **out.raw**
 - **./scripts/siocomms.sh < out.raw**
 
-**out.raw** has the formatted image data to be sent to ULX3S.
+**out.raw** has the formatted image data to be sent to ULX3S_.
 
 7. Other Command's documentation
 ================================
