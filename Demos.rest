@@ -67,8 +67,6 @@ A formatted-ready image sample to be uploaded can be found here : http://github.
 5. Send the formatted data image to the kit
 ===========================================
 
-*Windows is work in progress*
-
 On UN*X 
 =======
 
