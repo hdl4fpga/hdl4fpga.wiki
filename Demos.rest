@@ -110,8 +110,8 @@ Example
 
 ./scripts/convert.sh < *your_image.ext* > *your_data.raw*
 
-scripts/send.sh
-===============
+scripts/siocomm.sh
+==================
 
 Send formatted data to the kit. HOST, SPEED and TTY can be set as desired. Their default match for serial port. Data is read by standard input and sent to the communication port.
 
