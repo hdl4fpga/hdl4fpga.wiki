@@ -77,7 +77,7 @@ Download and install Imagemagick_
 
 Imagemagick_ is required by the scripts to convert *your_image.your_format* to a WIDTHxHEIGHT RGB8.
 
-Set your working directory to **hdl4fpga/demos** and run:
+Set your working directory to *hdl4fpga/demos* and run:
 
 - **make**
 - **./scripts/convert.sh <** *your_image.ext* > **out.raw**
