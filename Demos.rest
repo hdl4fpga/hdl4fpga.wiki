@@ -5,9 +5,6 @@
 Graphics
 ~~~~~~~~
 
-What does it do ?
-~~~~~~~~~~~~~~~~~
-
 It receives data and displays it on the frame buffer to the video interface. Graphics is a prof of concept to show the hdl4fpga_'s [S|D]DR DRAM controller and its serial input output controller or SIO to transfer data from or to the available kit phys at high speed and low latency
 
 ULX3S_ kit
@@ -54,16 +51,13 @@ Go to **hdl4fpga/demos** and run:
 
 **make**
 
-4. Upload an image
-==================
+4. Download a sample image
+==========================
 
 A formatted-ready image sample to be uploaded can be found here : http://github.com/hdl4fpga/hdl4fpga.github.io/raw/master/ULX3S/demos/graphics/train800x600xrgb565-4KB.raw. This is http://github.com/hdl4fpga/hdl4fpga.github.io/blob/master/ULX3S/demos/graphics/train.jpg what should be seen on the display when ready.
 
-5. Send the formatted data image to the kit
-===========================================
-
-On UN*X 
-=======
+5. Upload the formatted data image to the kit
+============================================
 
 Set HOST, SPEED and TTY values as desired. No need to do that if your parameters are same as the default values. Default values match to serial port. Use the *export* command to set those that are needed. For exmaple *export TTY=/dev/ttyUSB1* to change the serial port value
 
