@@ -121,4 +121,4 @@ Send formatted data to the kit. HOST, SPEED and TTY can be set as desired. Their
 
 Example : 
 
-./scripts/send < *your_data.raw*
+./scripts/siocomm.sh < *your_data.raw*
