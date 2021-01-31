@@ -8,12 +8,7 @@ Graphics
 What does it do ?
 ~~~~~~~~~~~~~~~~~
 
-It receives data and displays it on the frame buffer to the video interface.
-
-Goal
-~~~~
-
-Graphics is a prof of concept to show the hdl4fpga_'s [S|D]DR DRAM controller and its serial input output controller or SIO to transfer data from or to the available kit phys at high speed and low latency
+It receives data and displays it on the frame buffer to the video interface. Graphics is a prof of concept to show the hdl4fpga_'s [S|D]DR DRAM controller and its serial input output controller or SIO to transfer data from or to the available kit phys at high speed and low latency
 
 ULX3S_ kit
 ==========
