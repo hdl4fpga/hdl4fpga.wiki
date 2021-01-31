@@ -1,5 +1,6 @@
 .. _Imagemagick: http://imagemagick.org
 .. _ULX3S: http://radiona.org/ulx3s
+.. _hdl4fpga: https://github.com/hdl4fpga/hdl4fpga
 
 Graphics
 ~~~~~~~~
@@ -7,7 +8,12 @@ Graphics
 What does it do ?
 ~~~~~~~~~~~~~~~~~
 
-Send image data by a UART or UDP, depdending on the kit resources, and display it on the frame buffer to the video interface
+It receives data and displays it on the frame buffer to the video interface.
+
+Goal
+~~~~
+
+Graphics is a prof of concept to show the hdl4fpga_'s [S|D]DR DRAM controller and its serial input output controller or SIO to transfer data from or to the available kit phys at high speed and low latency
 
 ULX3S_ kit
 ==========
