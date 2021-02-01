@@ -67,7 +67,7 @@ Set HOST, SPEED and TTY values as desired. No need to do that if your parameters
 
 Run the following command:
 
-**./scripts/send.sh < train800x600xrgb565-4KB.raw**
+**./scripts/siocomms.sh < train800x600xrgb565-4KB.raw**
 
 6. Upload my own image
 ======================
@@ -75,23 +75,23 @@ Run the following command:
 Download and install Imagemagick_
 =================================
 
-Imagemagick_ is required by the scripts to convert *your_image.your_format* to a WIDTHxHEIGHT RGB8.
+Imagemagick_ is required by the scripts to convert *your_image.your_format* to a WIDTHxHEIGHT RGB888.
 
 Set your working directory to *hdl4fpga/demos* and run:
 
 - **make**
-- **./scripts/convert.sh <** *your_image.ext* > **out.raw**
-- **./scripts/siocomms.sh < out.raw**
+- **./scripts/img2siofmt.sh <** *your_image.ext* > **out.sio**
+- **./scripts/siocomms.sh < out.sio**
 
 **out.raw** has the formatted image data to be sent to ULX3S_.
 
 7. Other Command's documentation
 ================================
 
-7.1 scripts/convert.sh
-======================
+7.1 scripts/img2siofmt.sh
+=========================
 
-It uses Imagemagick_ to convert an image to raw data format that is required by the application. WIDTH, PIXEL, WSIZE and BSIZE are parameters that can be set, their default values match to ULX3S. Image is read by standard input and processed data is written by standard output
+It uses Imagemagick_ to convert an image to raw data format that is required by the application. WIDTH, PIXEL, WSIZE and BSIZE are parameters that can be set, their default values match to ULX3S_. Image is read by standard input and processed data is written by standard output
 
 - WIDTH : Image width size. Default value 800
 - PIXEL : Pixel format. Default value rgb565
@@ -113,4 +113,4 @@ Send formatted data to the kit. HOST, SPEED and TTY can be set as desired. Their
 
 Example : 
 
-./scripts/siocomm.sh < *your_data.raw*
+./scripts/siocomm.sh < *your_data.sio*
