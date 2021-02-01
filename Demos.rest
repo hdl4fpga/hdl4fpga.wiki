@@ -69,7 +69,7 @@ Run the following command:
 
 **./scripts/siocomms.sh < train800x600xrgb565-4KB.raw**
 
-6. Upload yout own image
+6. Upload your own image
 ========================
 
 Download and install Imagemagick_
