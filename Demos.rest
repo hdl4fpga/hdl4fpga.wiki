@@ -100,7 +100,7 @@ It uses Imagemagick_ to convert an image to raw data format that is required by 
 
 Example
 
-./scripts/convert.sh < *your_image.ext* > *your_data.raw*
+./scripts/convert.sh < *your_image.ext* > *your_data.sio*
 
 7.2 scripts/siocomm.sh
 ======================
