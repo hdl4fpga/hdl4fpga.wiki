@@ -2,8 +2,8 @@
 .. _ULX3S: http://radiona.org/ulx3s
 .. _hdl4fpga: https://github.com/hdl4fpga/hdl4fpga
 
-**Work repository https://github.com/hdl4fpga/hdl4fpga/tree/work**
-==================================================================
+Work repository https://github.com/hdl4fpga/hdl4fpga/tree/work
+==============================================================
 
 Graphics
 ~~~~~~~~
