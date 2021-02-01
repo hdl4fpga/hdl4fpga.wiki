@@ -85,7 +85,7 @@ Set your working directory to *hdl4fpga/demos* and run:
 
 *out.sio* has the formatted image data to be sent to ULX3S_.
 
-7. Other Command's documentation
+7. Other command's documentation
 ================================
 
 7.1 scripts/memtest.sh
