@@ -91,7 +91,7 @@ Set your working directory to *hdl4fpga/demos* and run:
 7.1 scripts/memtest.sh
 =========================
 
-It writes the memory, reads it again and compare the read data with the write one. It does it only once. The sequence of the address position is a lfsr24 and the data sequence is a lfsr16. if it fails, the address, along with the corresponding lfsr16 value and the read data is printed and it stops inmediatly. if it is successful, and *OK* is printed on each line. if the whole test finishes successfully, a *Good job, NO MISMATCH* is printed
+It writes the memory, reads it again and compare the read data with the written one. It does it only once. The sequence of the address position is a lfsr24 and the data sequence is a lfsr16. if it fails, the address, along with the corresponding lfsr16 value and the read data is printed and it stops inmediatly. if it is successful, and *OK* is printed on each line. if the whole test finishes successfully, a *Good job, NO MISMATCH* is printed
 
 7.1 scripts/img2siofmt.sh
 =========================
