@@ -83,7 +83,7 @@ Set your working directory to *hdl4fpga/demos* and run:
 - **./scripts/img2siofmt.sh <** *your_image.ext* > **out.sio**
 - **./scripts/siocomms.sh < out.sio**
 
-**out.raw** has the formatted image data to be sent to ULX3S_.
+*out.sio* has the formatted image data to be sent to ULX3S_.
 
 7. Other Command's documentation
 ================================
@@ -91,7 +91,7 @@ Set your working directory to *hdl4fpga/demos* and run:
 7.1 scripts/img2siofmt.sh
 =========================
 
-It uses Imagemagick_ to convert an image to raw data format that is required by the application. WIDTH, PIXEL, WSIZE and BSIZE are parameters that can be set, their default values match to ULX3S_. Image is read by standard input and processed data is written by standard output
+It uses Imagemagick_ to convert an image to raw data format that is required by the application. WIDTH, PIXEL, WSIZE and BSIZE are parameters that can be set, their default values match to ULX3S_. Image is read from standard input and processed data is written to standard output
 
 - WIDTH : Image width size. Default value 800
 - PIXEL : Pixel format. Default value rgb565
@@ -105,7 +105,7 @@ Example
 7.2 scripts/siocomm.sh
 ======================
 
-Send formatted data to the kit. HOST, SPEED and TTY can be set as desired. Their default match for serial port. Data is read by standard input and sent to the communication port.
+Send formatted data to the kit. HOST, SPEED and TTY can be set as desired. Their default match for serial port. Data is read from standard input and sent to the communication port.
 
 - HOST : Hostname of the kit if Internet capable device is available. If it is unset, serial port will be used instead. Default value is *unset*.
 - TTY  : Serial port device. Default value */dev/ttyUSB0*.
