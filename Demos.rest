@@ -95,13 +95,13 @@ Set HOST, SPEED and TTY values as desired. No need to do that if your parameters
 
 Run the following command:
 
-- **640x480 RGB888**
+**640x480 RGB888**
 
-**./scripts/siocomms.sh < world800x600xrgb888-1920B.raw**
+ **./scripts/siocomms.sh < world800x600xrgb888-1920B.raw**
 
-- **800x600 RGB565**
+**800x600 RGB565**
 
-**./scripts/siocomms.sh < train800x600xrgb565-4KB.raw**
+ **./scripts/siocomms.sh < train800x600xrgb565-4KB.raw**
 
 6. Upload your own image
 ========================
@@ -113,7 +113,7 @@ Imagemagick_ is required by the scripts to convert *your_image.your_format* to a
 
 Set your working directory to *hdl4fpga/demos* and run:
 
-- **make**
+ **make**
 
 **640x480 RGB888**
 
@@ -126,7 +126,7 @@ Set your working directory to *hdl4fpga/demos* and run:
 Send the RAW image
 ==================
 
-- **./scripts/siocomms.sh < out.sio**
+ **./scripts/siocomms.sh < out.sio**
 
 *out.sio* has the formatted image data to be sent to ULX3S_.
 
@@ -145,7 +145,7 @@ It uses Imagemagick_ to convert an image to raw data format that is required by 
 
 Example
 
-./scripts/convert.sh < *your_image.ext* > *your_data.sio*
+ ./scripts/convert.sh < *your_image.ext* > *your_data.sio*
 
 7.2 scripts/siocomm.sh
 ======================
@@ -158,4 +158,4 @@ Send formatted data to the kit. HOST, SPEED and TTY can be set as desired. Their
 
 Example : 
 
-./scripts/siocomm.sh < *your_data.sio*
+ ./scripts/siocomm.sh < *your_data.sio*
