@@ -117,7 +117,7 @@ Set your working directory to *hdl4fpga/demos* and run:
 
 **640x480 RGB888**
 
- **WIDTH=640 PIXEL=rgb32 ./scripts/img2siofmt.sh <** *your_image.ext* > **out.sio**
+ **BSIZE=1920 WIDTH=640 PIXEL=rgb32 ./scripts/img2siofmt.sh <** *your_image.ext* > **out.sio**
 
 **800x600 RGB565**
 
