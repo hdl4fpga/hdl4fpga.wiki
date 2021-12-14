@@ -97,7 +97,7 @@ Run the following command:
 
 **640x480 RGB888**
 
- **./scripts/siocomms.sh < world800x600xrgb888-1920B.raw**
+ **./scripts/siocomms.sh < world640x480xrgb888-1920B.raw**
 
 **800x600 RGB565**
 
