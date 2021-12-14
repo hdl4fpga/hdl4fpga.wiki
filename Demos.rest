@@ -78,11 +78,16 @@ A formatted-ready image sample to be uploaded can be found here :
 
 **640x480 RGB888**
 
- https://github.com/hdl4fpga/hdl4fpga.github.io/blob/master/ULX3S/demos/graphics/world640x480xrgb888-1920B.raw. This is https://github.com/hdl4fpga/hdl4fpga.github.io/blob/master/ULX3S/demos/graphics/world.jpg what should be seen on the display when ready.
+ https://github.com/hdl4fpga/hdl4fpga.github.io/blob/master/ULX3S/demos/graphics/world640x480xrgb888-1920B.raw. This is what should be seen on the display when it is loaded.
+
+.. image:: https://github.com/hdl4fpga/hdl4fpga.github.io/blob/master/ULX3S/demos/graphics/world.jpg 
+
 
 **800x600 RGB565**
 
- https://github.com/hdl4fpga/hdl4fpga.github.io/blob/master/ULX3S/demos/graphics/train800x600xrgb565-1920B.raw. This is http://github.com/hdl4fpga/hdl4fpga.github.io/blob/master/ULX3S/demos/graphics/train.jpg what should be seen on the display when ready.
+ https://github.com/hdl4fpga/hdl4fpga.github.io/blob/master/ULX3S/demos/graphics/train800x600xrgb565-1920B.raw. This is what should be seen on the display when it is loaded.
+
+.. image:: https://github.com/hdl4fpga/hdl4fpga.github.io/blob/master/ULX3S/demos/graphics/train.jpg
 
 5. Upload the formatted data image to the kit
 ============================================
