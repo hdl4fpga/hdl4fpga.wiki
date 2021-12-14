@@ -18,16 +18,16 @@ ULX3S_ kit
 
 Three version of bitfiles for ULX3S kit with 12F FPGA are available, all of them are for 800x600 display size and 3000000 BDs serial port transfer speed :
 
-- **640x480 RGB888**
+**640x480 RGB888**
 
 
 1. **Fully overclocked**. SDRAM and FPGA are overclocked.
 
 - 250 MHz SDRAM clock frequency
 - FPGA grade 8
-- Bitfile https://github.com/hdl4fpga/hdl4fpga.github.io/blob/master/ULX3S/demos/graphics/demos_graphics12F8C-640x480xRGB888-250MHz-3MBDs.bit
+- Bitfile https://github.com/hdl4fpga/hdl4fpga.github.io/blob/master/ULX3S/demos/graphics/demos_graphics12F8C-640x480xRGB888-250MHz-3MBDs.bit.
 
-- **800x600 RGB565**
+**800x600 RGB565**
  
 1. **Fully conservative**, neither is the SDRAM overclocked nor is the FPGA.
  
@@ -54,13 +54,13 @@ If you want to compile the demo yourself, you can find the project on *ULX3S/dia
 
 Follow the instruction on https://github.com/emard/ulx3s-bin to upload bit files into your kit. As an example, if you downloaded the fully conservative version, run
 
-- **640x480 RGB888**
+**640x480 RGB888**
 
-**ujprog demos_graphics12F8C-640x480xRGB888-250MHz-3MBDs.bit**
+ **ujprog demos_graphics12F8C-640x480xRGB888-250MHz-3MBDs.bit**
 
-- **800x600 RGB565**
+**800x600 RGB565**
 
-**ujprog demos_graphics12F6C-800x600-133MHz-3MBDs.bit**
+ **ujprog demos_graphics12F6C-800x600-133MHz-3MBDs.bit**
 
 Set the bitfile name according to your choices.
 
@@ -76,14 +76,13 @@ Go to *hdl4fpga/demos* and run:
 
 A formatted-ready image sample to be uploaded can be found here : 
 
-- **640x480 RGB888**
+**640x480 RGB888**
 
-https://github.com/hdl4fpga/hdl4fpga.github.io/blob/master/ULX3S/demos/graphics/world800x600xrgb888-1920B.raw. This is 
-https://github.com/hdl4fpga/hdl4fpga.github.io/blob/master/ULX3S/demos/graphics/world.jpg what should be seen on the display when ready.
+ https://github.com/hdl4fpga/hdl4fpga.github.io/blob/master/ULX3S/demos/graphics/world800x600xrgb888-1920B.raw. This is https://github.com/hdl4fpga/hdl4fpga.github.io/blob/master/ULX3S/demos/graphics/world.jpg what should be seen on the display when ready.
 
-- **800x600 RGB565**
+**800x600 RGB565**
 
-https://github.com/hdl4fpga/hdl4fpga.github.io/blob/master/ULX3S/demos/graphics/train800x600xrgb565-1920B.raw. This is http://github.com/hdl4fpga/hdl4fpga.github.io/blob/master/ULX3S/demos/graphics/train.jpg what should be seen on the display when ready.
+ https://github.com/hdl4fpga/hdl4fpga.github.io/blob/master/ULX3S/demos/graphics/train800x600xrgb565-1920B.raw. This is http://github.com/hdl4fpga/hdl4fpga.github.io/blob/master/ULX3S/demos/graphics/train.jpg what should be seen on the display when ready.
 
 5. Upload the formatted data image to the kit
 ============================================
@@ -116,13 +115,13 @@ Set your working directory to *hdl4fpga/demos* and run:
 
 - **make**
 
-- **640x480 RGB888**
+**640x480 RGB888**
 
-- **WIDTH=640 PIXEL=rgb32 ./scripts/img2siofmt.sh <** *your_image.ext* > **out.sio**
+ **WIDTH=640 PIXEL=rgb32 ./scripts/img2siofmt.sh <** *your_image.ext* > **out.sio**
 
-- **800x600 RGB565**
+**800x600 RGB565**
 
-- **./scripts/img2siofmt.sh <** *your_image.ext* > **out.sio**
+ **./scripts/img2siofmt.sh <** *your_image.ext* > **out.sio**
 
 Send the RAW image
 ==================
