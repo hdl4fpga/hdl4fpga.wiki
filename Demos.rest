@@ -18,7 +18,7 @@ ULX3S_ kit
 
 Three version of bitfiles for ULX3S kit with 12F FPGA are available, all of them are for 800x600 display size and 3000000 BDs serial port transfer speed :
 
-**- 640x480 RGB888**
+- **640x480 RGB888**
 
 
 1. **Fully overclocked**. SDRAM and FPGA are overclocked.
@@ -27,7 +27,7 @@ Three version of bitfiles for ULX3S kit with 12F FPGA are available, all of them
 - FPGA grade 8
 - Bitfile https://github.com/hdl4fpga/hdl4fpga.github.io/blob/master/ULX3S/demos/graphics/demos_graphics12F8C-640x480xRGB888-250MHz-3MBDs.bit
 
-**- 800x600 RGB565**
+- **800x600 RGB565**
  
 1. **Fully conservative**, neither is the SDRAM overclocked nor is the FPGA.
  
@@ -54,6 +54,12 @@ If you want to compile the demo yourself, you can find the project on *ULX3S/dia
 
 Follow the instruction on https://github.com/emard/ulx3s-bin to upload bit files into your kit. As an example, if you downloaded the fully conservative version, run
 
+- **640x480 RGB888**
+
+**ujprog demos_graphics12F8C-640x480xRGB888-250MHz-3MBDs.bit**
+
+- **800x600 RGB565**
+
 **ujprog demos_graphics12F6C-800x600-133MHz-3MBDs.bit**
 
 Set the bitfile name according to your choices.
@@ -70,12 +76,12 @@ Go to *hdl4fpga/demos* and run:
 
 A formatted-ready image sample to be uploaded can be found here : 
 
-**- 640x480 RGB888**
+- **640x480 RGB888**
 
 https://github.com/hdl4fpga/hdl4fpga.github.io/blob/master/ULX3S/demos/graphics/world800x600xrgb888-1920B.raw. This is 
 https://github.com/hdl4fpga/hdl4fpga.github.io/blob/master/ULX3S/demos/graphics/world.jpg what should be seen on the display when ready.
 
-**- 800x600 RGB565**
+- **800x600 RGB565**
 
 https://github.com/hdl4fpga/hdl4fpga.github.io/blob/master/ULX3S/demos/graphics/train800x600xrgb565-1920B.raw. This is http://github.com/hdl4fpga/hdl4fpga.github.io/blob/master/ULX3S/demos/graphics/train.jpg what should be seen on the display when ready.
 
@@ -90,11 +96,11 @@ Set HOST, SPEED and TTY values as desired. No need to do that if your parameters
 
 Run the following command:
 
-**- 640x480 RGB888**
+- **640x480 RGB888**
 
 **./scripts/siocomms.sh < world800x600xrgb888-1920B.raw**
 
-**- 800x600 RGB565**
+- **800x600 RGB565**
 
 **./scripts/siocomms.sh < train800x600xrgb565-4KB.raw**
 
@@ -110,11 +116,11 @@ Set your working directory to *hdl4fpga/demos* and run:
 
 - **make**
 
-**- 640x480 RGB888**
+- **640x480 RGB888**
 
 - **WIDTH=640 PIXEL=rgb32 ./scripts/img2siofmt.sh <** *your_image.ext* > **out.sio**
 
-**- 800x600 RGB565**
+- **800x600 RGB565**
 
 - **./scripts/img2siofmt.sh <** *your_image.ext* > **out.sio**
 
@@ -127,11 +133,6 @@ Send the RAW image
 
 7. Other command's documentation
 ================================
-
-7.1 scripts/memtest.sh
-=========================
-
-It writes the memory, reads it again and compare the read data with the written one. It does it only once for each address position. The sequence of addresses is driven by a lfsr24 and the sequence of data is driven by a lfsr16. if the checking fails, the address, along with the corresponding lfsr16 value and the read data is printed and it stops immediately. if it is successful, and *OK* is printed on each line. if the whole test finishes successfully, a *Good job, NO MISMATCH* is printed
 
 7.1 scripts/img2siofmt.sh
 =========================
