@@ -85,7 +85,7 @@ A formatted-ready image sample to be uploaded can be found here :
 
 **800x600 RGB565**
 
- https://github.com/hdl4fpga/hdl4fpga.github.io/blob/master/ULX3S/demos/graphics/train800x600xrgb565-1920B.raw. This is what should be seen on the display when it is loaded on.
+ https://github.com/hdl4fpga/hdl4fpga.github.io/blob/master/ULX3S/demos/graphics/train800x600xrgb565-1280B.raw. This is what should be seen on the display when it is loaded on.
 
 .. image:: https://github.com/hdl4fpga/hdl4fpga.github.io/blob/master/ULX3S/demos/graphics/train.jpg
 
