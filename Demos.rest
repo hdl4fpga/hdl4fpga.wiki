@@ -39,13 +39,13 @@ Three version of bitfiles for ULX3S kit with 12F FPGA are available, all of them
 
 - 200 MHz SDRAM clock frequency.
 - FPGA grade 6
-- Bitfile : https://github.com/hdl4fpga/hdl4fpga.github.io/blob/master/ULX3S/demos/graphics/demos_graphics12F6C-800x600-RGB565-200MHz-3MBDs.bit.
+- Bitfile : https://github.com/hdl4fpga/hdl4fpga.github.io/blob/master/ULX3S/demos/graphics/demos_graphics-800x600xRGB565-200MHz-3MBDs-12F6C.bit.
 
 3. **Fully overclocked**. SDRAM and FPGA are overclocked.
 
 - 250 MHz SDRAM clock frequency
 - FPGA grade 8
-- Bitfile https://github.com/hdl4fpga/hdl4fpga.github.io/blob/master/ULX3S/demos/graphics/demos_graphics12F6C-800x600-RGB565-250MHz-3MBDs.bit.
+- Bitfile https://github.com/hdl4fpga/hdl4fpga.github.io/blob/master/ULX3S/demos/demos_graphics-800x600xRGB565-250MHz-3MBDs-12F6C.bit.
 
 If you want to compile the demo yourself, you can find the project on **ULX3S/diamond/demos.ldf** at http://github.com/hdl4fpga/hdl4fpga/tree/work
 
