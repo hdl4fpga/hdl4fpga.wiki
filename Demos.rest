@@ -1,4 +1,4 @@
-. _Imagemagick: http://imagemagick.org
+.. _Imagemagick: http://imagemagick.org
 .. _ULX3S: http://radiona.org/ulx3s
 .. _hdl4fpga: https://github.com/hdl4fpga/hdl4fpga
 
