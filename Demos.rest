@@ -16,7 +16,7 @@ ULX3S_ kit
 1. Download a bitfile
 =====================
 
-Three version of bitfiles for ULX3S kit with 12F FPGA are available, all of them are for 800x600 display size and 3000000 BDs serial port transfer speed :
+Four version of bitfiles for ULX3S kit with 12F FPGA are available, one of them is 640x480 32 bits 24 bits per pixel or bpp and the other three are 800x600 16 bits RGB565. All of them use the UART interface @3000000 BDs 
 
 **640x480 RGB888**
 
