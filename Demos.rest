@@ -8,7 +8,7 @@ Work repository https://github.com/hdl4fpga/hdl4fpga/tree/work
 Graphics
 ~~~~~~~~
 
-It receives data and displays it on the frame buffer to the video interface. Graphics is a proof of concept to show the hdl4fpga_'s *[S|D]DR DRAM controller* and its serial input output controller or SIO. SIO transfers data from or to according to the available kit phys. Its goals are top speed and low latency
+It receives data and displays it on the frame buffer to the video interface. Graphics is a proof of concept to show the hdl4fpga_'s *[S|D]DR DRAM controller* and its serial input output controller or SIO. SIO transfers data to form the FPGA, according to  the available kit phys. Its goals are top speed and low latency
 
 ULX3S_ kit
 ==========
