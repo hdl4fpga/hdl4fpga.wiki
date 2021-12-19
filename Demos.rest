@@ -81,7 +81,7 @@ A formatted-ready image sample to be uploaded can be found here :
  https://github.com/hdl4fpga/hdl4fpga.github.io/blob/master/ULX3S/demos/graphics/world640x480xrgb888-1280B.raw. This is what should be seen on the display when it is loaded on.
 
 .. image:: https://github.com/hdl4fpga/hdl4fpga.github.io/blob/master/ULX3S/demos/graphics/world.jpg 
-
+|
 
 **800x600 RGB565**
 
