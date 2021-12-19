@@ -102,11 +102,11 @@ Run the following command:
 
 **640x480 RGB888**
 
- **./scripts/siocomm.sh < world640x480xrgb888-1920B.raw**
+ **./scripts/siocomm.sh < world640x480xrgb888-1280B.raw**
 
 **800x600 RGB565**
 
- **./scripts/siocomm.sh < train800x600xrgb565-1920B.raw**
+ **./scripts/siocomm.sh < train800x600xrgb565-1280B.raw**
 
 6. Upload your own image
 ========================
