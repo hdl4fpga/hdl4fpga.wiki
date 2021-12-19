@@ -56,11 +56,11 @@ Follow the instruction on https://github.com/emard/ulx3s-bin to upload bit files
 
 **640x480 RGB888**
 
- **ujprog demos_graphics12F8C-640x480xRGB888-250MHz-3MBDs.bit**
+ **ujprog demos_graphics-640x480xRGB888-250MHz-3MBDs-12F8C.bit**
 
 **800x600 RGB565**
 
- **ujprog demos_graphics12F6C-800x600-133MHz-3MBDs.bit**
+ **ujprog demos_graphics-800x600xRGB565-133MHz-3MBDs-12F6C.bit**
 
 Set the bitfile name according to your choices.
 
