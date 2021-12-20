@@ -16,7 +16,7 @@ ULX3S_ kit
 1. Download a bitfile
 =====================
 
-Four version of bitfiles for ULX3S kit with 12F FPGA are available, one of them is 640x480 32 bits 24 bits per pixel or bpp and the other three are 800x600 16 bits RGB565. All of them use the UART interface @3000000 BDs 
+Four version of bitfiles for ULX3S kit with 12F FPGA are available, one of them is 640x480 32 bits 24 bits per pixel or bpp and the other three are 800x600 16 bits RGB565. All of them use the UART interface @3000000 BDs
 
 **640x480 RGB888**
 
@@ -28,9 +28,9 @@ Four version of bitfiles for ULX3S kit with 12F FPGA are available, one of them 
 - Bitfile https://github.com/hdl4fpga/hdl4fpga.github.io/blob/master/ULX3S/demos/graphics/demos_graphics-640x480xRGB888-250MHz-3MBDs-12F8C.bit.
 
 **800x600 RGB565**
- 
+
 1. **Fully conservative**, neither is the SDRAM overclocked nor is the FPGA.
- 
+
 - 133MHz SDRAM clock frequency
 - FPGA grade 6
 - Bitfile https://github.com/hdl4fpga/hdl4fpga.github.io/blob/master/ULX3S/demos/graphics/demos_graphics-800x600xRGB565-133MHz-3MBDs-12F6C.bit.
@@ -62,7 +62,7 @@ Follow the instruction on https://github.com/emard/ulx3s-bin to upload bit files
 
  **ujprog demos_graphics-800x600xRGB565-133MHz-3MBDs-12F6C.bit**
 
-Set the bitfile name according to your choices.
+Set the bitfile name according to your choice.
 
 3. Set your working directory and make programs
 ===============================================
@@ -74,13 +74,13 @@ Go to **hdl4fpga/demos** and run:
 4. Download a sample image
 ==========================
 
-A formatted-ready image sample to be uploaded can be found here : 
+A formatted-ready image sample to be uploaded can be found here :
 
 **640x480 RGB888**
 
  https://github.com/hdl4fpga/hdl4fpga.github.io/blob/master/ULX3S/demos/graphics/world640x480xrgb888-1280B.raw. This is what should be seen on the display when it is loaded on.
 
-.. image:: https://github.com/hdl4fpga/hdl4fpga.github.io/blob/master/ULX3S/demos/graphics/world.jpg 
+.. image:: https://github.com/hdl4fpga/hdl4fpga.github.io/blob/master/ULX3S/demos/graphics/world.jpg
 |
 
 **800x600 RGB565**
@@ -96,7 +96,7 @@ Set HOST, SPEED and TTY values as desired. No need to do that if your parameters
 
 - HOST : Hostname of the kit if Internet capable device is available. If it is unset, serial port is used instead. Default value is *unset*.
 - TTY  : Serial port device. Default value */dev/ttyUSB0*.
-- SPEED : Serial port speed. Default value *3000000 BDs*. 
+- SPEED : Serial port speed. Default value *3000000 BDs*.
 
 Run the following command:
 
@@ -159,8 +159,8 @@ Send formatted data to the kit. HOST, SPEED and TTY can be set as desired. Their
 
 - HOST : Hostname of the kit if an Internet capable intreface is available. If it is unset, serial port will be used instead. Default value is *unset*.
 - TTY  : Serial port device. Default value */dev/ttyUSB0*.
-- SPEED : Serial port speed. Default value *3000000 BDs*. 
+- SPEED : Serial port speed. Default value *3000000 BDs*.
 
-Example : 
+Example :
 
  ./scripts/siocomm.sh < *your_data.sio*
