@@ -55,3 +55,4 @@ The image above a shows serial data bit streaming coming from the sample data bi
 		video_pixel     => video_pixel,
 		dvid_crgb       => dvid_crgb);
 ```
+The snipped belongs to https://github.com/hdl4fpga/hdl4fpga/blob/work/boards/ULX3S/apps/demos/ser_debug.vhd of ULX3S demos. The latticesemi demo project file can be found here https://github.com/hdl4fpga/hdl4fpga/blob/work/boards/ULX3S/diamond/demos.ldf.
