@@ -1,3 +1,4 @@
 It takes a stream of data and print it on a display as a hexadecimal digits. A new digit is display after receiving 8 bits. *ser_frm* bounds the data frame, *ser_irdy* acknowledges when data on *ser_data* is valid. The output is ready for HDMI, 800x600.
+
 ![IMG_20220529_131211](https://user-images.githubusercontent.com/11544121/170879901-d5fbdc60-808b-4681-ab11-79965fbdae01.jpg)
 .
