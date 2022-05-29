@@ -2,8 +2,9 @@ It takes a stream of data and print it on a display as a hexadecimal digits. A n
 
 .. image:: https://user-images.githubusercontent.com/11544121/170879901-d5fbdc60-808b-4681-ab11-79965fbdae01.jpg
 
-The image above a shows serial data bit streaming coming from the sample data bit of a UART. In this case, the *uart_frm* indicates a valid frame of data and *uart_rxdv* tells when the data bit is valid on *uart_rxd*
-```
+The image above a shows serial data bit streaming coming from the sample data bit of a UART. In this case, the *uart_frm* indicates a valid frame of data and *uart_rxdv* tells when the data bit is valid on *uart_rxd*.
+
+```vhdl
     dut_b : block
 
 		constant uart_xtal : natural := natural(videodot_freq);
@@ -29,7 +30,6 @@ The image above a shows serial data bit streaming coming from the sample data bi
 			uart_rxd  => uart_rxd(0),
 			uart_rxdv => uart_rxdv);
 
---		ser_frm  <= '1';
 		ser_frm  <= uart_frm;
 		ser_irdy <= uart_rxdv;
 		ser_data <= uart_rxd;
