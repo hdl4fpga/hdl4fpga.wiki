@@ -11,7 +11,6 @@ ULX3S_ kit
 ==========
 
 - Download a bitfile and the raw image file
-===========================================
 
     Four version of bitfiles for ULX3S kit with 12F FPGA are available, one of them is 640x480 32 bits 24 bits per pixel or bpp and the other three are 800x600 16 bits RGB565. All of them use the UART interface @3000000 BDs
     
@@ -43,7 +42,7 @@ ULX3S_ kit
     If you want to compile the demo yourself, you can find the project on **ULX3S/diamond/demos.ldf** at https://github.com/hdl4fpga/hdl4fpga/releases/tag/ulx3smii.
 
 - Program it
-============
+
 
 Follow the instruction on https://github.com/emard/ulx3s-bin to upload bit files into your kit. Two examples below:
 
@@ -61,7 +60,6 @@ Follow the instruction on https://github.com/emard/ulx3s-bin to upload bit files
 
 
 - Set your working directory and make programs
-===============================================
 
 Download the code https://github.com/hdl4fpga/hdl4fpga.git and go to **hdl4fpga/demos** and run:
 
