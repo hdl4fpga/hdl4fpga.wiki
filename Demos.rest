@@ -5,7 +5,7 @@
 Graphics
 ~~~~~~~~
 
-Graphics is demo to show the hdl4fpga_'s **[S|D]DR** *SDRAM controller* and its serial input output controller -SIO- embedded in a visual application. It displays an image stored on the kit's DRAM to its HDMI. Image data is loaded onto the DRAM by the UART. 
+Graphics is demo to show off the hdl4fpga_'s **[S|D]DR** *SDRAM controller* and its serial input output controller -SIO- embedded in a visual application. It displays an image stored on the kit's DRAM to its HDMI. Image data is loaded onto the DRAM by the UART. 
 
 ULX3S_ kit
 ==========
