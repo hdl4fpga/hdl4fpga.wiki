@@ -2,94 +2,74 @@
 .. _ULX3S: http://radiona.org/ulx3s
 .. _hdl4fpga: https://github.com/hdl4fpga/hdl4fpga
 
-Source https://github.com/hdl4fpga/hdl4fpga/releases/tag/ulx3smii
-=================================================================
-
 Graphics
 ~~~~~~~~
 
-It receives data and displays it on the frame buffer to the video interface. Graphics is a proof of concept to show the hdl4fpga_'s *[S|D]DR DRAM controller* and its serial input output controller or SIO. SIO transfers data to or from the FPGA, according to  the kit's available phys. Its goals are high speed and low latency
+It receives data and displays them on the frame buffer to the video interface. Graphics is demo to show the hdl4fpga_'s *[S|D]DR DRAM controller* and its serial input output controller -SIO- that is embedded in visual application. SIO transfers data to or from the FPGA, according to  the kit's available phys. Its goals are high speed and low latency
 
 ULX3S_ kit
 ==========
 
-1. Download a bitfile
-=====================
+- Download a bitfile and the raw image file
+===========================================
 
-Four version of bitfiles for ULX3S kit with 12F FPGA are available, one of them is 640x480 32 bits 24 bits per pixel or bpp and the other three are 800x600 16 bits RGB565. All of them use the UART interface @3000000 BDs
+    Four version of bitfiles for ULX3S kit with 12F FPGA are available, one of them is 640x480 32 bits 24 bits per pixel or bpp and the other three are 800x600 16 bits RGB565. All of them use the UART interface @3000000 BDs
+    
+    - **640x480p60 RGB888 SDRAM@133MHz FPGA grade 6C**
+    
+    - Bitfile https://github.com/hdl4fpga/hdl4fpga.github.io/raw/master/ULX3S/demos/graphics/demos_graphics-640x480x60pRGB888-133MHz-UART-3MBd-12F6C.bit.
+    - Raw image https://github.com/hdl4fpga/hdl4fpga.github.io/raw/master/ULX3S/demos/graphics/train640x480xrgb888-1280B.raw.
+    
+    - **800x600p60 RGB888 SDRAM@133MHz FPGA grade 6C**
+    
+    - Bitfile https://github.com/hdl4fpga/hdl4fpga.github.io/raw/master/ULX3S/demos/graphics/demos_graphics-800x600x60pRGB888-133MHz-UART-3MBd-12F6C.bit.
+    - Raw image https://github.com/hdl4fpga/hdl4fpga.github.io/raw/master/ULX3S/demos/graphics/train800x600xrgb888-1280B.raw.
+    
+    - **1280x720p60 RGB888 SDRAM@166MHz FPGA grade 6C**
+    
+    - Bitfile https://github.com/hdl4fpga/hdl4fpga.github.io/raw/master/ULX3S/demos/graphics/demos_graphics-1260x720x60pRGB888-166MHz-UART-3MBd-12F6C.bit.
+    - Raw image https://github.com/hdl4fpga/hdl4fpga.github.io/raw/master/ULX3S/demos/graphics/train1280x720xrgb888-1280B.raw.
+    
+    - **1920x1080p30 RGB888 SDRAM@166MHz FPGA grade 6C**
+    
+    - Bitfile https://github.com/hdl4fpga/hdl4fpga.github.io/raw/master/ULX3S/demos/graphics/demos_graphics-1920x1080x30pRGB888-166MHz-UART-3MBd-12F6C.bit
+    - Raw image https://github.com/hdl4fpga/hdl4fpga.github.io/raw/master/ULX3S/demos/graphics/train1920x1080xrgb888-1280B.raw.
+    
+    - **Stress test 1920x1080p30 RGB888 SDRAM@250MHz FPGA grade 8C**
+    
+    - Bitfile https://github.com/hdl4fpga/hdl4fpga.github.io/raw/master/ULX3S/demos/graphics/demos_graphics-1920x1080x30pRGB888-250MHz-UART-3MBd-12F8C.bit.
+    - Raw image https://github.com/hdl4fpga/hdl4fpga.github.io/raw/master/ULX3S/demos/graphics/train1920x1080xrgb888-1280B.raw.
+    
+    If you want to compile the demo yourself, you can find the project on **ULX3S/diamond/demos.ldf** at https://github.com/hdl4fpga/hdl4fpga/releases/tag/ulx3smii.
 
-**640x480 RGB888**
+- Program it
+============
+
+Follow the instruction on https://github.com/emard/ulx3s-bin to upload bit files into your kit. Two examples below:
+
+    - **640x480p60 RGB888**
+
+        .. code-block::
+
+            ujprog demos_graphics-640x480x60pRGB888-133MHz-UART-3MBd-12F6C.bit
+
+    - **1920x1080p30 RGB888**
+
+        .. code-block::
+
+            ujprog demos_graphics-1920x1080x30pRGB888-166MHz-UART-3MBd-12F6C.bit
 
 
-1. **Fully overclocked**. SDRAM and FPGA are overclocked.
-
-- 250 MHz SDRAM clock frequency
-- FPGA grade 8
-- Bitfile https://github.com/hdl4fpga/hdl4fpga.github.io/blob/master/ULX3S/demos/graphics/demos_graphics-640x480xRGB888-250MHz-3MBDs-12F8C.bit.
-
-**800x600 RGB565**
-
-1. **Fully conservative**, neither is the SDRAM overclocked nor is the FPGA.
-
-- 133MHz SDRAM clock frequency
-- FPGA grade 6
-- Bitfile https://github.com/hdl4fpga/hdl4fpga.github.io/blob/master/ULX3S/demos/graphics/demos_graphics-800x600xRGB565-133MHz-3MBDs-12F6C.bit.
-
-2. **Middle conservative**. SDRAM is overclocked but FPGA isn't.
-
-- 200 MHz SDRAM clock frequency.
-- FPGA grade 6
-- Bitfile : https://github.com/hdl4fpga/hdl4fpga.github.io/blob/master/ULX3S/demos/graphics/demos_graphics-800x600xRGB565-200MHz-3MBDs-12F6C.bit.
-
-3. **Fully overclocked**. SDRAM and FPGA are overclocked.
-
-- 250 MHz SDRAM clock frequency
-- FPGA grade 8
-- Bitfile https://github.com/hdl4fpga/hdl4fpga.github.io/blob/master/ULX3S/demos/demos_graphics-800x600xRGB565-250MHz-3MBDs-12F6C.bit.
-
-If you want to compile the demo yourself, you can find the project on **ULX3S/diamond/demos.ldf** at https://github.com/hdl4fpga/hdl4fpga/releases/tag/ulx3smii.
-
-2. Program it
-=============
-
-Follow the instruction on https://github.com/emard/ulx3s-bin to upload bit files into your kit. As an example, if you downloaded the fully conservative version, run
-
-**640x480 RGB888**
-
- **ujprog demos_graphics-640x480xRGB888-250MHz-3MBDs-12F8C.bit**
-
-**800x600 RGB565**
-
- **ujprog demos_graphics-800x600xRGB565-133MHz-3MBDs-12F6C.bit**
-
-Set the bitfile name according to your choice.
-
-3. Set your working directory and make programs
+- Set your working directory and make programs
 ===============================================
 
-Go to **hdl4fpga/demos** and run:
+Download the code https://github.com/hdl4fpga/hdl4fpga.git and go to **hdl4fpga/demos** and run:
 
- **make**
+.. code-block::
 
-4. Download a sample image
-==========================
+    make
 
-A formatted-ready image sample to be uploaded can be found here :
-
-**640x480 RGB888**
-
- https://github.com/hdl4fpga/hdl4fpga.github.io/blob/master/ULX3S/demos/graphics/world640x480xrgb888-1280B.raw. This is what should be seen on the display when it is loaded on.
-
-.. image:: https://github.com/hdl4fpga/hdl4fpga.github.io/blob/master/ULX3S/demos/graphics/world.jpg
-|
-
-**800x600 RGB565**
-
- https://github.com/hdl4fpga/hdl4fpga.github.io/blob/master/ULX3S/demos/graphics/train800x600xrgb565-1280B.raw. This is what should be seen on the display when it is loaded on.
-
-.. image:: https://github.com/hdl4fpga/hdl4fpga.github.io/blob/master/ULX3S/demos/graphics/train.jpg
-
-5. Upload the formatted data image to the kit
+- Upload the formatted data image to the kit
 ============================================
 
 Set HOST, SPEED and TTY values as desired. No need to do that if your parameters are same as the default values. Default values match to serial port. Use the *export* command to set those that are needed. For exmaple *export TTY=/dev/ttyUSB1* to change the serial port value
@@ -100,67 +80,78 @@ Set HOST, SPEED and TTY values as desired. No need to do that if your parameters
 
 Run the following command:
 
-**640x480 RGB888**
+    - 640x480p RGB888
 
- **./scripts/siocomm.sh < world640x480xrgb888-1280B.raw**
+        .. code-block::
 
-**800x600 RGB565**
+            ./scripts/siocomm.sh < train640x480xrgb888-1280B.raw
 
- **./scripts/siocomm.sh < train800x600xrgb565-1280B.raw**
+    - 800x600p RGB565
 
-6. Upload your own image
-========================
+        .. code-block::
 
-Download and install Imagemagick_
-=================================
+            ./scripts/siocomm.sh < train1920x1080xrgb888-1280B.raw
 
-Imagemagick_ is required by the scripts to convert *your_image.your_format* to a WIDTHxHEIGHT RGB888.
+This is image should be displayed progressively on the monitor : 
 
-Set your working directory to *hdl4fpga/demos* and run:
+.. image:: https://github.com/hdl4fpga/hdl4fpga.github.io/blob/master/ULX3S/demos/graphics/train.jpg
 
- **make**
+- Upload your own image
+=======================
 
-**640x480 RGB888**
+    - Download and install Imagemagick_
+    ===================================
+    
+    Imagemagick_ is required by the scripts to convert *your_image.your_format* to a WIDTHxHEIGHT RGB888.
+    
+    Set your working directory to *hdl4fpga/demos* and run:
+    
+    - 640x480p RGB888
+    
+        .. code-block::
+    
+            make
+            BSIZE=1280 WIDTH=640 PIXEL=rgb32 ./scripts/img2siofmt.sh < *your_image.fmt* > myimage.raw
+            ./scripts/siocomm.sh < myimage.raw
+        
+    - 1920x1080p RGB888
+    
+        .. code-block::
+    
+            make
+            BSIZE=1280 WIDTH=1920 PIXEL=rgb32 ./scripts/img2siofmt.sh < *your_image.fmt* > myimage.raw
+            ./scripts/siocomm.sh < myimage.raw
+    
+    
+- Other command's documentation
+===============================
 
- **BSIZE=1280 WIDTH=640 PIXEL=rgb32 ./scripts/img2siofmt.sh <** *your_image.ext* > **out.sio**
+    - **scripts/img2siofmt.sh**
 
-**800x600 RGB565**
+        It uses Imagemagick_ to convert an image to raw data format that is required by the application. WIDTH, PIXEL, WSIZE and BSIZE are parameters that can be set, their default values match to ULX3S_. Image is read from standard input and processed data is written to standard output
 
- **./scripts/img2siofmt.sh <** *your_image.ext* > **out.sio**
+        - WIDTH : Image width size. Default value 800
+        - PIXEL : Pixel format. Default value rgb565
+        - WSIZE : Memory transfer word size. Default value 16 bits
+        - BSIZE : Block transfer size. Default value 4KB.
 
-Send the RAW image
-==================
+        Example :
 
- **./scripts/siocomm.sh < out.sio**
+        .. code-block::
 
-*out.sio* has the formatted image data to be sent to ULX3S_.
+            ./scripts/img2siofmt.sh < *your_image.ext* > *your_data.sio*
 
-7. Other command's documentation
-================================
 
-7.1 scripts/img2siofmt.sh
-=========================
+    - **scripts/siocomm.sh**
 
-It uses Imagemagick_ to convert an image to raw data format that is required by the application. WIDTH, PIXEL, WSIZE and BSIZE are parameters that can be set, their default values match to ULX3S_. Image is read from standard input and processed data is written to standard output
+        Send formatted data to the kit. HOST, SPEED and TTY can be set as desired. Their default match for serial port. Data is read from standard input and sent to the communication port.
 
-- WIDTH : Image width size. Default value 800
-- PIXEL : Pixel format. Default value rgb565
-- WSIZE : Memory transfer word size. Default value 16 bits
-- BSIZE : Block transfer size. Default value 4KB.
+        - HOST : Hostname of the kit if an Internet capable intreface is available. If it is unset, serial port will be used instead. Default value is *unset*.
+        - TTY  : Serial port device. Default value */dev/ttyUSB0*.
+        - SPEED : Serial port speed. Default value *3000000 BDs*.
 
-Example
+        Example :
 
- ./scripts/img2siofmt.sh < *your_image.ext* > *your_data.sio*
+        .. code-block::
 
-7.2 scripts/siocomm.sh
-======================
-
-Send formatted data to the kit. HOST, SPEED and TTY can be set as desired. Their default match for serial port. Data is read from standard input and sent to the communication port.
-
-- HOST : Hostname of the kit if an Internet capable intreface is available. If it is unset, serial port will be used instead. Default value is *unset*.
-- TTY  : Serial port device. Default value */dev/ttyUSB0*.
-- SPEED : Serial port speed. Default value *3000000 BDs*.
-
-Example :
-
- ./scripts/siocomm.sh < *your_data.sio*
+            ./scripts/siocomm.sh < *your_data.sio*
