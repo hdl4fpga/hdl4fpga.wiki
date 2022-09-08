@@ -130,11 +130,6 @@ This is image should be displayed progressively on the monitor :
 
         It uses Imagemagick_ to convert an image to raw data format that is required by the application. WIDTH, PIXEL, WSIZE and BSIZE are parameters that can be set, their default values match to ULX3S_. Image is read from standard input and processed data is written to standard output
 
-        - WIDTH : Image width size. Default value 800
-        - PIXEL : Pixel format. Default value rgb565
-        - WSIZE : Memory transfer word size. Default value 16 bits
-        - BSIZE : Block transfer size. Default value 4KB.
-
         Example :
 
         .. code-block::
@@ -145,10 +140,6 @@ This is image should be displayed progressively on the monitor :
     - scripts/siocomm.sh
 
         Send formatted data to the kit. HOST, SPEED and TTY can be set as desired. Their default match for serial port. Data is read from standard input and sent to the communication port.
-
-        - HOST : Hostname of the kit if an Internet capable intreface is available. If it is unset, serial port will be used instead. Default value is *unset*.
-        - TTY  : Serial port device. Default value */dev/ttyUSB0*.
-        - SPEED : Serial port speed. Default value *3000000 BDs*.
 
         Example :
 
