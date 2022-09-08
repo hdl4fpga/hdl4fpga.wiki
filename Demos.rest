@@ -66,7 +66,7 @@ ULX3S_ kit
 
         make
 
-- Upload the formatted data image to the kit
+- Upload the pre formatted data image to the kit
 
     Set HOST, SPEED and TTY values as desired. No need to do that if your parameters are same as the default values. Default values match to serial port. Use the *export* command to set those that are needed. For exmaple *export TTY=/dev/ttyUSB1* to change the serial port value
 
@@ -92,14 +92,13 @@ ULX3S_ kit
 
     .. image:: https://github.com/hdl4fpga/hdl4fpga.github.io/blob/master/ULX3S/demos/graphics/train.jpg
 
-- Upload your own image
-=======================
+- Format and upload your own image
 
     - Download and install Imagemagick_
     
     Imagemagick_ is required by the scripts to convert *your_image.your_format* to a WIDTHxHEIGHT RGB888.
     
-    Set your working directory to *hdl4fpga/demos* and run:
+    Set the working directory to *hdl4fpga/demos* and run:
     
     - 640x480p RGB888
     
@@ -119,7 +118,6 @@ ULX3S_ kit
     
     
 - Other command's documentation
-===============================
 
     - scripts/img2siofmt.sh
 
