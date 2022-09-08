@@ -55,7 +55,7 @@ ULX3S_ kit
 
     .. code-block::
 
-    ujprog demos_graphics-1920x1080x30pRGB888-166MHz-UART-3MBd-12F6C.bit
+        ujprog demos_graphics-1920x1080x30pRGB888-166MHz-UART-3MBd-12F6C.bit
 
 
 - Set the working directory and make programs
@@ -68,83 +68,83 @@ ULX3S_ kit
 
 - Upload the pre formatted data image to the kit
 
-    Set HOST, SPEED and TTY values as desired. No need to do that if your parameters are same as the default values. Default values match to serial port. Use the *export* command to set those that are needed. For exmaple *export TTY=/dev/ttyUSB1* to change the serial port value
+  Set HOST, SPEED and TTY values as desired. No need to do that if your parameters are same as the default values. Default values match to serial port. Use the *export* command to set those that are needed. For exmaple *export TTY=/dev/ttyUSB1* to change the serial port value
 
-    - HOST : Hostname of the kit if Internet capable device is available. If it is unset, serial port is used instead. Default value is *unset*.
-    - TTY  : Serial port device. Default value */dev/ttyUSB0*.
-    - SPEED : Serial port speed. Default value *3000000 BDs*.
+  - HOST : Hostname of the kit if Internet capable device is available. If it is unset, serial port is used instead. Default value is *unset*.
+  - TTY  : Serial port device. Default value */dev/ttyUSB0*.
+  - SPEED : Serial port speed. Default value *3000000 BDs*.
 
-    Run the following command according to your choice :
+  Run the following command according to your choice :
 
-        - 640x480p RGB888
+  - 640x480p RGB888
 
-            .. code-block::
+   .. code-block::
 
-                ./scripts/siocomm.sh < train640x480xrgb888-1280B.raw
+        ./scripts/siocomm.sh < train640x480xrgb888-1280B.raw
 
-        - 800x600p RGB565
+  - 800x600p RGB565
 
-            .. code-block::
+    .. code-block::
 
-                ./scripts/siocomm.sh < train1920x1080xrgb888-1280B.raw
+        ./scripts/siocomm.sh < train1920x1080xrgb888-1280B.raw
 
-    This is image should be displayed progressively on the monitor : 
+  This is image should be displayed progressively on the monitor : 
 
     .. image:: https://github.com/hdl4fpga/hdl4fpga.github.io/blob/master/ULX3S/demos/graphics/train.jpg
 
 - Format and upload your own image
 
-    - Download and install Imagemagick_
+  - Download and install Imagemagick_
     
-    Imagemagick_ is required by the scripts to convert *your_image.your_format* to a WIDTHxHEIGHT RGB888.
+  Imagemagick_ is required by the scripts to convert *your_image.your_format* to a WIDTHxHEIGHT RGB888.
     
-    Set the working directory to *hdl4fpga/demos* and run:
+  Set the working directory to *hdl4fpga/demos* and run:
     
-    - 640x480p RGB888
+  - 640x480p RGB888
     
-        .. code-block::
+    .. code-block::
     
-            make
-            BSIZE=1280 WIDTH=640 PIXEL=rgb32 ./scripts/img2siofmt.sh < *your_image.fmt* > myimage.raw
-            ./scripts/siocomm.sh < myimage.raw
+        make
+        BSIZE=1280 WIDTH=640 PIXEL=rgb32 ./scripts/img2siofmt.sh < *your_image.fmt* > myimage.raw
+        ./scripts/siocomm.sh < myimage.raw
         
-    - 1920x1080p RGB888
+  - 1920x1080p RGB888
     
-        .. code-block::
+    .. code-block::
     
-            make
-            BSIZE=1280 WIDTH=1920 PIXEL=rgb32 ./scripts/img2siofmt.sh < *your_image.fmt* > myimage.raw
-            ./scripts/siocomm.sh < myimage.raw
+        make
+        BSIZE=1280 WIDTH=1920 PIXEL=rgb32 ./scripts/img2siofmt.sh < *your_image.fmt* > myimage.raw
+        ./scripts/siocomm.sh < myimage.raw
     
     
 - Other command's documentation
 
-    - scripts/img2siofmt.sh
+  - scripts/img2siofmt.sh
 
-        It uses Imagemagick_ to convert an image to raw data format that is required by the application. WIDTH, PIXEL, WSIZE and BSIZE are parameters that can be set, their default values match to ULX3S_. Image is read from standard input and processed data is written to standard output
+    It uses Imagemagick_ to convert an image to raw data format that is required by the application. WIDTH, PIXEL, WSIZE and BSIZE are parameters that can be set, their default values match to ULX3S_. Image is read from standard input and processed data is written to standard output
 
-        - WIDTH : Image width size. Default value 800
-        - PIXEL : Pixel format. Default value rgb565
-        - WSIZE : Memory transfer word size. Default value 16 bits
-        - BSIZE : Block transfer size. Default value 4KB.
+    - WIDTH : Image width size. Default value 800
+    - PIXEL : Pixel format. Default value rgb565
+    - WSIZE : Memory transfer word size. Default value 16 bits
+    - BSIZE : Block transfer size. Default value 4KB.
 
-        Example :
+    Example :
 
-        .. code-block::
+    .. code-block::
 
-            ./scripts/img2siofmt.sh < *your_image.ext* > *your_data.sio*
+        ./scripts/img2siofmt.sh < *your_image.ext* > *your_data.sio*
 
 
-    - scripts/siocomm.sh
+  - scripts/siocomm.sh
 
-        Send formatted data to the kit. HOST, SPEED and TTY can be set as desired. Their default match for serial port. Data is read from standard input and sent to the communication port.
+    Send formatted data to the kit. HOST, SPEED and TTY can be set as desired. Their default match for serial port. Data is read from standard input and sent to the communication port.
 
-        - HOST : Hostname of the kit if an Internet capable intreface is available. If it is unset, serial port will be used instead. Default value is *unset*.
-        - TTY  : Serial port device. Default value */dev/ttyUSB0*.
-        - SPEED : Serial port speed. Default value *3000000 BDs*.
+    - HOST : Hostname of the kit if an Internet capable intreface is available. If it is unset, serial port will be used instead. Default value is *unset*.
+    - TTY  : Serial port device. Default value */dev/ttyUSB0*.
+    - SPEED : Serial port speed. Default value *3000000 BDs*.
 
-        Example :
+    Example :
 
-        .. code-block::
+    .. code-block::
 
-            ./scripts/siocomm.sh < *your_data.sio*
+        ./scripts/siocomm.sh < *your_data.sio*
