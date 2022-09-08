@@ -43,8 +43,7 @@ ULX3S_ kit
 
 - Program it
 
-
-Follow the instruction on https://github.com/emard/ulx3s-bin to upload bit files into your kit. Two examples below:
+    Follow the instruction on https://github.com/emard/ulx3s-bin to upload bitfiles into your kit. Two examples below:
 
     - **640x480p60 RGB888**
 
@@ -59,9 +58,9 @@ Follow the instruction on https://github.com/emard/ulx3s-bin to upload bit files
             ujprog demos_graphics-1920x1080x30pRGB888-166MHz-UART-3MBd-12F6C.bit
 
 
-- Set your working directory and make programs
+- Set the working directory and make programs
 
-Download the code https://github.com/hdl4fpga/hdl4fpga.git and go to **hdl4fpga/demos** and run:
+    Download the code https://github.com/hdl4fpga/hdl4fpga.git and go to **hdl4fpga/demos** and run:
 
 .. code-block::
 
