@@ -5,7 +5,7 @@
 Graphics
 ~~~~~~~~
 
-Graphics is demo to show the hdl4fpga_'s *[S|D]DR DRAM controller* and its serial input output controller -SIO- embedded in a visual application. It displays an image stored on the DRAM to a monitor using the HDMI. Image data is loaded to the DRAM by UART 
+Graphics is demo to show the hdl4fpga_'s **[S|D]DR** *SDRAM controller* and its serial input output controller -SIO- embedded in a visual application. It displays an image stored on the kit's DRAM to a monitor using the HDMI. Image data is loaded onto the DRAM by UART 
 
 ULX3S_ kit
 ==========
@@ -73,9 +73,9 @@ ULX3S_ kit
   
     Set HOST, SPEED and TTY values as desired. No need to do that if your parameters are same as the default values. Default values match to serial port. Use the *export* command to set those that are needed. For exmaple *export TTY=/dev/ttyUSB1* to change the serial port value
   
-    - HOST : Hostname of the kit if Internet capable device is available. If it is unset, serial port is used instead. Default value is *unset*.
-    - TTY  : Serial port device. Default value */dev/ttyUSB0*.
-    - SPEED : Serial port speed. Default value *3000000 Bds*.
+    - **HOST** : Hostname of the kit if Internet capable device is available. If it is unset, serial port is used instead. Default value is *unset*.
+    - **TTY**  : Serial port device. Default value */dev/ttyUSB0*.
+    - **SPEED** : Serial port speed. Default value *3000000 Bds*.
   
     On **hdl4fpga/apps**, run the following command according to your choice :
   
