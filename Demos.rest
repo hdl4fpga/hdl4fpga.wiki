@@ -63,7 +63,7 @@ ULX3S_ kit
 
   - Set the working directory and make programs
   
-    Download the code https://github.com/hdl4fpga/hdl4fpga.git, go to **./apps** and run:
+    Download the code https://github.com/hdl4fpga/hdl4fpga.git, go to directory *./apps* and run:
   
     .. code-block::
   
@@ -77,7 +77,7 @@ ULX3S_ kit
     - **TTY**  : Serial port device. Default value */dev/ttyUSB0*.
     - **SPEED** : Serial port speed. Default value *3000000 Bds*.
   
-    On **./apps**, run the following command according to your choice :
+    On directory *./apps*, run the following command according to your choice :
   
     - 640x480p RGB888
   
