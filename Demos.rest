@@ -26,7 +26,7 @@ ULX3S_ kit
     
   - **1280x720p60 RGB888 SDRAM@166MHz FPGA grade 6C**
     
-    - Bitfile https://github.com/hdl4fpga/hdl4fpga.github.io/raw/master/ULX3S/demos/graphics/demos_graphics-1260x720x60pRGB888-166MHz-UART-3MBd-12F6C.bit.
+    - Bitfile https://github.com/hdl4fpga/hdl4fpga.github.io/raw/master/ULX3S/demos/graphics/demos_graphics-1280x720x60pRGB888-166MHz-UART-3MBd-12F6C.bit.
     - Raw image https://github.com/hdl4fpga/hdl4fpga.github.io/raw/master/ULX3S/demos/graphics/train1280x720xrgb888-1280B.raw.
     
   - **1920x1080p30 RGB888 SDRAM@166MHz FPGA grade 6C**
