@@ -75,7 +75,7 @@ ULX3S_ kit
   - TTY  : Serial port device. Default value */dev/ttyUSB0*.
   - SPEED : Serial port speed. Default value *3000000 BDs*.
 
-  Run the following command according to your choice :
+  On **hdl4fpga/apps**, run the following command according to your choice :
 
   - 640x480p RGB888
 
