@@ -89,7 +89,7 @@ ULX3S_ kit
 
         ./scripts/siocomm.sh < train1920x1080xrgb888-1280B.raw
 
-  This is image should be displayed progressively on the monitor : 
+  This image should be displayed progressively on the monitor : 
 
   .. image:: https://github.com/hdl4fpga/hdl4fpga.github.io/blob/master/ULX3S/demos/graphics/train.jpg
 
