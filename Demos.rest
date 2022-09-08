@@ -108,7 +108,13 @@ ULX3S_ kit
       .. code-block::
       
           make
+      
+      .. code-block::
+      
           BSIZE=1280 WIDTH=640 PIXEL=rgb32 ./scripts/img2siofmt.sh < *your_image.fmt* > myimage.raw
+      
+      .. code-block::
+      
           ./scripts/siocomm.sh < myimage.raw
           
     - 1920x1080p RGB888
@@ -116,7 +122,13 @@ ULX3S_ kit
       .. code-block::
       
           make
+      
+      .. code-block::
+      
           BSIZE=1280 WIDTH=1920 PIXEL=rgb32 ./scripts/img2siofmt.sh < *your_image.fmt* > myimage.raw
+      
+      .. code-block::
+      
           ./scripts/siocomm.sh < myimage.raw
     
     
