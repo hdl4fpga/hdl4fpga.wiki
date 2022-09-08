@@ -122,6 +122,3 @@ This is image should be displayed progressively on the monitor :
             BSIZE=1280 WIDTH=1920 PIXEL=rgb32 ./scripts/img2siofmt.sh < *your_image.fmt* > myimage.raw
             ./scripts/siocomm.sh < myimage.raw
     
-    
-- Other command's documentation
-===============================
