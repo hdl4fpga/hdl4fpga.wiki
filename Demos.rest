@@ -44,7 +44,7 @@ ULX3S_ kit
 
 - Programming the bitfile
 
-  Follow the instruction on https://github.com/emard/ulx3s-bin to upload bitfiles into your kit. Two examples below:
+  Follow the instruction on https://github.com/emard/ulx3s-bin to upload bitfiles into the kit. Two examples below:
 
   - **640x480p60 RGB888**
 
