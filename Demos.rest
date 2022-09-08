@@ -12,7 +12,7 @@ ULX3S_ kit
 
 - Download a bitfile and the raw image file
 
-    Four version of bitfiles for ULX3S kit with 12F FPGA are available, one of them is 640x480 32 bits 24 bits per pixel or bpp and the other three are 800x600 16 bits RGB565. All of them use the UART interface @3000000 BDs
+    The following bitfile are for ULX3S kit with 12F FPGA on board, all of them use the UART interface @3000000 BDs with error control.
     
     - **640x480p60 RGB888 SDRAM@133MHz FPGA grade 6C**
     
@@ -39,7 +39,7 @@ ULX3S_ kit
         - Bitfile https://github.com/hdl4fpga/hdl4fpga.github.io/raw/master/ULX3S/demos/graphics/demos_graphics-1920x1080x30pRGB888-250MHz-UART-3MBd-12F8C.bit.
         - Raw image https://github.com/hdl4fpga/hdl4fpga.github.io/raw/master/ULX3S/demos/graphics/train1920x1080xrgb888-1280B.raw.
     
-    If you want to compile the demo yourself, you can find the project on **ULX3S/diamond/demos.ldf** at https://github.com/hdl4fpga/hdl4fpga/releases/tag/ulx3smii.
+    If you want to synthesize the demo yourself, you can find the project on **ULX3S/diamond/demos.ldf** at https://github.com/hdl4fpga/hdl4fpga/releases/tag/ulx3smii.
 
 - Program it
 
@@ -60,7 +60,7 @@ ULX3S_ kit
 
 - Set the working directory and make programs
 
-    Download the code https://github.com/hdl4fpga/hdl4fpga.git and go to **hdl4fpga/demos** and run:
+    Download the code https://github.com/hdl4fpga/hdl4fpga.git, go to **hdl4fpga/demos** and run:
 
     .. code-block::
 
