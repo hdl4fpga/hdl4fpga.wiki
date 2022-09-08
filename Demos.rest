@@ -5,7 +5,7 @@
 Graphics
 ~~~~~~~~
 
-It receives data and displays them on the frame buffer to the video interface. Graphics is demo to show the hdl4fpga_'s *[S|D]DR DRAM controller* and its serial input output controller -SIO- that is embedded in visual application. SIO transfers data to or from the FPGA, according to  the kit's available phys. Its goals are high speed and low latency
+Graphics is demo to show the hdl4fpga_'s *[S|D]DR DRAM controller* and its serial input output controller -SIO- embedded in a visual application.
 
 ULX3S_ kit
 ==========
