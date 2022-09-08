@@ -59,7 +59,7 @@ ULX3S_ kit
         ujprog demos_graphics-1920x1080x30pRGB888-166MHz-UART-3MBd-12F6C.bit
 
 
-- Prepare the software(Linux only)
+- Prepare the software(UN*X only)
 
   - Set the working directory and make programs
   
