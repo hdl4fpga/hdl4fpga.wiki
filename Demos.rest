@@ -41,7 +41,7 @@ ULX3S_ kit
     
   If you want to synthesize the demo yourself, you can find the project on **ULX3S/diamond/demos.ldf** at https://github.com/hdl4fpga/hdl4fpga/releases/tag/ulx3smii.
 
-- Program it
+- Program
 
   Follow the instruction on https://github.com/emard/ulx3s-bin to upload bitfiles into your kit. Two examples below:
 
