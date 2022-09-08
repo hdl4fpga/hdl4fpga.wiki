@@ -45,13 +45,13 @@ ULX3S_ kit
 
   Follow the instruction on https://github.com/emard/ulx3s-bin to upload bitfiles into your kit. Two examples below:
 
-- **640x480p60 RGB888**
+  - **640x480p60 RGB888**
 
     .. code-block::
 
-    ujprog demos_graphics-640x480x60pRGB888-133MHz-UART-3MBd-12F6C.bit
+        ujprog demos_graphics-640x480x60pRGB888-133MHz-UART-3MBd-12F6C.bit
 
-- **1920x1080p30 RGB888**
+  - **1920x1080p30 RGB888**
 
     .. code-block::
 
