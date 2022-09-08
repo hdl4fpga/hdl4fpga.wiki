@@ -78,7 +78,7 @@ ULX3S_ kit
 
   - 640x480p RGB888
 
-   .. code-block::
+    .. code-block::
 
         ./scripts/siocomm.sh < train640x480xrgb888-1280B.raw
 
@@ -90,7 +90,7 @@ ULX3S_ kit
 
   This is image should be displayed progressively on the monitor : 
 
-    .. image:: https://github.com/hdl4fpga/hdl4fpga.github.io/blob/master/ULX3S/demos/graphics/train.jpg
+  .. image:: https://github.com/hdl4fpga/hdl4fpga.github.io/blob/master/ULX3S/demos/graphics/train.jpg
 
 - Format and upload your own image
 
