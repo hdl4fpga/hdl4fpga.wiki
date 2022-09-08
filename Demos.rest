@@ -16,28 +16,28 @@ ULX3S_ kit
     
     - **640x480p60 RGB888 SDRAM@133MHz FPGA grade 6C**
     
-    - Bitfile https://github.com/hdl4fpga/hdl4fpga.github.io/raw/master/ULX3S/demos/graphics/demos_graphics-640x480x60pRGB888-133MHz-UART-3MBd-12F6C.bit.
-    - Raw image https://github.com/hdl4fpga/hdl4fpga.github.io/raw/master/ULX3S/demos/graphics/train640x480xrgb888-1280B.raw.
+        - Bitfile https://github.com/hdl4fpga/hdl4fpga.github.io/raw/master/ULX3S/demos/graphics/demos_graphics-640x480x60pRGB888-133MHz-UART-3MBd-12F6C.bit.
+        - Raw image https://github.com/hdl4fpga/hdl4fpga.github.io/raw/master/ULX3S/demos/graphics/train640x480xrgb888-1280B.raw.
     
     - **800x600p60 RGB888 SDRAM@133MHz FPGA grade 6C**
     
-    - Bitfile https://github.com/hdl4fpga/hdl4fpga.github.io/raw/master/ULX3S/demos/graphics/demos_graphics-800x600x60pRGB888-133MHz-UART-3MBd-12F6C.bit.
-    - Raw image https://github.com/hdl4fpga/hdl4fpga.github.io/raw/master/ULX3S/demos/graphics/train800x600xrgb888-1280B.raw.
+        - Bitfile https://github.com/hdl4fpga/hdl4fpga.github.io/raw/master/ULX3S/demos/graphics/demos_graphics-800x600x60pRGB888-133MHz-UART-3MBd-12F6C.bit.
+        - Raw image https://github.com/hdl4fpga/hdl4fpga.github.io/raw/master/ULX3S/demos/graphics/train800x600xrgb888-1280B.raw.
     
     - **1280x720p60 RGB888 SDRAM@166MHz FPGA grade 6C**
     
-    - Bitfile https://github.com/hdl4fpga/hdl4fpga.github.io/raw/master/ULX3S/demos/graphics/demos_graphics-1260x720x60pRGB888-166MHz-UART-3MBd-12F6C.bit.
-    - Raw image https://github.com/hdl4fpga/hdl4fpga.github.io/raw/master/ULX3S/demos/graphics/train1280x720xrgb888-1280B.raw.
+        - Bitfile https://github.com/hdl4fpga/hdl4fpga.github.io/raw/master/ULX3S/demos/graphics/demos_graphics-1260x720x60pRGB888-166MHz-UART-3MBd-12F6C.bit.
+        - Raw image https://github.com/hdl4fpga/hdl4fpga.github.io/raw/master/ULX3S/demos/graphics/train1280x720xrgb888-1280B.raw.
     
     - **1920x1080p30 RGB888 SDRAM@166MHz FPGA grade 6C**
     
-    - Bitfile https://github.com/hdl4fpga/hdl4fpga.github.io/raw/master/ULX3S/demos/graphics/demos_graphics-1920x1080x30pRGB888-166MHz-UART-3MBd-12F6C.bit
-    - Raw image https://github.com/hdl4fpga/hdl4fpga.github.io/raw/master/ULX3S/demos/graphics/train1920x1080xrgb888-1280B.raw.
+        - Bitfile https://github.com/hdl4fpga/hdl4fpga.github.io/raw/master/ULX3S/demos/graphics/demos_graphics-1920x1080x30pRGB888-166MHz-UART-3MBd-12F6C.bit
+        - Raw image https://github.com/hdl4fpga/hdl4fpga.github.io/raw/master/ULX3S/demos/graphics/train1920x1080xrgb888-1280B.raw.
     
     - **Stress test 1920x1080p30 RGB888 SDRAM@250MHz FPGA grade 8C**
     
-    - Bitfile https://github.com/hdl4fpga/hdl4fpga.github.io/raw/master/ULX3S/demos/graphics/demos_graphics-1920x1080x30pRGB888-250MHz-UART-3MBd-12F8C.bit.
-    - Raw image https://github.com/hdl4fpga/hdl4fpga.github.io/raw/master/ULX3S/demos/graphics/train1920x1080xrgb888-1280B.raw.
+        - Bitfile https://github.com/hdl4fpga/hdl4fpga.github.io/raw/master/ULX3S/demos/graphics/demos_graphics-1920x1080x30pRGB888-250MHz-UART-3MBd-12F8C.bit.
+        - Raw image https://github.com/hdl4fpga/hdl4fpga.github.io/raw/master/ULX3S/demos/graphics/train1920x1080xrgb888-1280B.raw.
     
     If you want to compile the demo yourself, you can find the project on **ULX3S/diamond/demos.ldf** at https://github.com/hdl4fpga/hdl4fpga/releases/tag/ulx3smii.
 
