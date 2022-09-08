@@ -10,14 +10,14 @@ Graphics is demo to show the hdl4fpga_'s *[S|D]DR DRAM controller* and its seria
 ULX3S_ kit
 ==========
 
-- Download a bitfile and the raw image file
+* Download a bitfile and the raw image file
 
     The following bitfile are for ULX3S kit with 12F FPGA on board, all of them use the UART interface @3000000 BDs with error control.
     
-    - **640x480p60 RGB888 SDRAM@133MHz FPGA grade 6C**
+    * **640x480p60 RGB888 SDRAM@133MHz FPGA grade 6C**
     
         - Bitfile https://github.com/hdl4fpga/hdl4fpga.github.io/raw/master/ULX3S/demos/graphics/demos_graphics-640x480x60pRGB888-133MHz-UART-3MBd-12F6C.bit.
-        - Raw image https://github.com/hdl4fpga/hdl4fpga.github.io/raw/master/ULX3S/demos/graphics/train640x480xrgb888-1280B.raw.
+        * Raw image https://github.com/hdl4fpga/hdl4fpga.github.io/raw/master/ULX3S/demos/graphics/train640x480xrgb888-1280B.raw.
     
     - **800x600p60 RGB888 SDRAM@133MHz FPGA grade 6C**
     
@@ -41,7 +41,7 @@ ULX3S_ kit
     
     If you want to synthesize the demo yourself, you can find the project on **ULX3S/diamond/demos.ldf** at https://github.com/hdl4fpga/hdl4fpga/releases/tag/ulx3smii.
 
-- Program it
+* Program it
 
     Follow the instruction on https://github.com/emard/ulx3s-bin to upload bitfiles into your kit. Two examples below:
 
