@@ -12,7 +12,7 @@ ULX3S_ kit
 
 - Download a bitfile and the raw image file
 
-  The following bitfile are for ULX3S kit with 12F FPGA on board, all of them use the UART interface @3000000 BDs with error control.
+  The following bitfile are for ULX3S kit with 12F FPGA on board, all of them use the UART interface @3MBds with error control.
     
   - **640x480p60 RGB888 SDRAM@133MHz FPGA grade 6C**
     
@@ -75,7 +75,7 @@ ULX3S_ kit
   
     - **HOST** : Hostname of the kit if Internet capable device is available. If it is unset, serial port is used instead. Default value is *unset*.
     - **TTY**  : Serial port device. Default value */dev/ttyUSB0*.
-    - **SPEED** : Serial port speed. Default value *3000000 Bds*.
+    - **SPEED** : Serial port speed. Default value *3MBds*.
   
     On directory *./apps*, run the following command according to your choice :
   
@@ -156,7 +156,7 @@ ULX3S_ kit
 
     - **HOST** : Hostname of the kit if an Internet capable intreface is available. If it is unset, serial port will be used instead. Default value is *unset*.
     - **TTY**  : Serial port device. Default value */dev/ttyUSB0*.
-    - **SPEED** : Serial port speed. Default value *3000000 BDs*.
+    - **SPEED** : Serial port speed. Default value *3MBds*.
 
     Example :
 
