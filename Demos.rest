@@ -147,7 +147,7 @@ ULX3S_ kit
 
     .. code-block::
 
-        ./scripts/img2siofmt.sh < *your_image.ext* > *your_data.sio*
+        ./scripts/img2siofmt.sh < *your_image.ext* > *your_data.raw*
 
 
   - scripts/siocomm.sh
@@ -162,4 +162,4 @@ ULX3S_ kit
 
     .. code-block::
 
-        ./scripts/siocomm.sh < *your_data.sio*
+        ./scripts/siocomm.sh < *your_data.raw*
