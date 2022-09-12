@@ -10,7 +10,7 @@ Graphics is demo to show off the hdl4fpga_'s **[S|D]DR** *SDRAM controller* and 
 ULX3S_ kit
 ==========
 
-- Download a bitfile and the raw image file
+- Download a bitfile and the corresponding raw image file
 
   The following bitfile are for ULX3S kit with 12F FPGA on board, all of them use the UART interface @3MBds with error control.
     
