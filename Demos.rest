@@ -85,7 +85,7 @@ ULX3S_ kit
   
           ./scripts/siocomm.sh < train640x480xrgb888-1280B.raw
   
-    - 1920x1080p RGB565
+    - 1920x1080p RGB888
   
       .. code-block::
   
