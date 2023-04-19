@@ -12,7 +12,7 @@ ULX3S_ kit
 
 - Download a bitfile and the corresponding raw image file
 
-  All bitfiles use the UART interface @3MBds with error control.
+  All bitfiles use the UART interface @3MBds.
 
 .. _LFE5U12F6C-SDRAM133MHz-HDMI800x600.bit: bitfiles/LFE5U12F6C-SDRAM133MHz-HDMI800x600.bit
 .. _LFE5U12F6C-SDRAM166MHz-HDMI720p.bit:    bitfiles/LFE5U12F6C-SDRAM166MHz-HDMI720p.bit
