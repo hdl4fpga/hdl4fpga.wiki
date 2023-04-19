@@ -18,35 +18,35 @@ Glitches
 
 - No compression
  
-[[https://hdl4fpga.github.io/wiki/downsampling/img/nodownsampling.jpg|alt=nodownsampling]]
+[[/img/downsampling/nodownsampling.jpg|nodownsampling.jpg|alt=nodownsampling]]
 
 - Compressed by *two*
 
 Pay attention to the middle glicth. It could still be appreciated its form
 
-[[https://hdl4fpga.github.io/wiki/downsampling/img/downsamplingby2.jpg|alt=downsamplingby2]]
+[[/img/downsampling/downsamplingby2.jpg|alt=downsamplingby2]]
 
 - Compressed by *much*
 
 No glitch is lost
 
-[[https://hdl4fpga.github.io/wiki/downsampling/img/bymuch.jpg|alt=bymuch]]
+[[/img/downsampling/bymuch.jpg|alt=bymuch]]
 
 Sine wave
 """""""""
 
 - No compression
 
-[[https://hdl4fpga.github.io/wiki/downsampling/img/sinnodownsampling.jpg|alt=sinnodownsampling]]
+[[/img/downsampling/sinnodownsampling.jpg|alt=sinnodownsampling]]
 
 - Compressed by *much*
 No aliasing can be appreciated
 
-[[https://github.com/hdl4fpga/hdl4fpga.github.io/blob/main/wiki/downsampling/img/sinbymuch.jpg|alt=sinbymuch]]
+[[/img/downsampling/sinbymuch.jpg|alt=sinbymuch]]
 
 - Compressed by a *lot*
 
 Only maximum and minimun can be seen as it happens on CRT system. No aliasing
 
 
-[[https://hdl4fpga.github.io/wiki/downsampling/img/sinbyalot.jpg|alt=sinbyalot]]
+[[/img/downsampling/sinbyalot.jpg|alt=sinbyalot]]
