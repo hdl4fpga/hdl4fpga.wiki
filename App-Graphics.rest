@@ -57,9 +57,11 @@ Programming the bitfile
 
         ujprog LFE5U12F6C-SDRAM133MHz-HDMI800x600.bit
 
-- Prepare the software(UN*X only)
+Prepare the software(UN*X only)
+-------------------------------
 
-  - Set the working directory and make programs
+  Set the working directory and make programs
+  -------------------------------------------
   
     Download the code https://github.com/hdl4fpga/hdl4fpga.git, go to directory *./apps* and run:
   
