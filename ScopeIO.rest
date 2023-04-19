@@ -1,10 +1,8 @@
+[[/svg/scopeio.svg]]
+
 entity scopeio
 ==============
 
-.. figure:: scopeio.svg
-   :target: images/scopeio.svg
-
-   scopeio entity block diagram
 
 Generic
 -------
