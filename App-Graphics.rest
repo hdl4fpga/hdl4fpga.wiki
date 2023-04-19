@@ -18,7 +18,7 @@ ULX3S_ kit
 .. _train800x600: https://github.com/hdl4fpga/hdl4fpga.github.io/raw/master/ULX3S/demos/graphics/train640x480xrgb888-1280B.raw
 .. _xxx: /ser_debug.rest
 
-`Link text <files/ser_debug.rest>`_
+`Link text <bitfiles/LFE5U12F6C-SDRAM133MHz-HDMI800x600.bit>`_
 
 +----------------------------------------------------+-----------------+
 | Bitfile                                            | Raw image       |
