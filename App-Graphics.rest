@@ -19,23 +19,23 @@ ULX3S_ kit
 .. _LFE5U12F6C-SDRAM166MHz-HDMI1080p30.bit: bitfiles/LFE5U12F6C-SDRAM166MHz-HDMI1080p30.bit
 .. _LFE5U12F8C-SDRAM200MHz-HDMI1080p30.bit: bitfiles/LFE5U12F8C-SDRAM200MHz-HDMI1080p30.bit
 .. _LFE5U12F8C-SDRAM250MHz-HDMI1080p30.bit: bitfiles/LFE5U12F8C-SDRAM250MHz-HDMI1080p30.bit
-.. _train800x600: img/app_graphics/train800x600xrgb888-1280B.raw
-.. _train720p:    img/app_graphics/train1280x720xrgb888-1280B.raw
-.. _train1080p:   img/app_graphics/train1920x1080xrgb888-1280B.raw
+.. _train800x600xrgb888-1280B.raw:   img/app_graphics/train800x600xrgb888-1280B.raw
+.. _train1280x720xrgb888-1280B.raw:  img/app_graphics/train1280x720xrgb888-1280B.raw
+.. _train1920x1080xrgb888-1280B.raw: img/app_graphics/train1920x1080xrgb888-1280B.raw
 
-+--------------------------------------------------------+-----------------+
-| Bitfile                                                | Raw image       |
-+========================================================+=================+
-| `LFE5U12F6C-SDRAM133MHz-HDMI800x600.bit`_              | `train800x600`_ |
-+--------------------------------------------------------+-----------------+
-| `LFE5U12F6C-SDRAM166MHz-HDMI720p.bit`_                 | `train720p`_    |
-+--------------------------------------------------------+-----------------+
-| `LFE5U12F6C-SDRAM166MHz-HDMI1080p30.bit`_              | `train1080p`_   |
-+--------------------------------------------------------+-----------------+
-| `LFE5U12F8C-SDRAM200MHz-HDMI1080p30.bit`_              | `train1080p`_   |
-+--------------------------------------------------------+-----------------+
-| `LFE5U12F8C-SDRAM250MHz-HDMI1080p30.bit`_              | `train1080p`_   |
-+--------------------------------------------------------+-----------------+
++--------------------------------------------------------+------------------------------------+
+| Bitfile                                                | Raw image                          |
++========================================================+====================================+
+| `LFE5U12F6C-SDRAM133MHz-HDMI800x600.bit`_              | `train800x600xrgb888-1280B.raw`_   |
++--------------------------------------------------------+------------------------------------+
+| `LFE5U12F6C-SDRAM166MHz-HDMI720p.bit`_                 | `train1280x720xrgb888-1280B.raw`_  |
++--------------------------------------------------------+------------------------------------+
+| `LFE5U12F6C-SDRAM166MHz-HDMI1080p30.bit`_              | `train1920x1080xrgb888-1280B.raw`_ |
++--------------------------------------------------------+------------------------------------+
+| `LFE5U12F8C-SDRAM200MHz-HDMI1080p30.bit`_              | `train1920x1080xrgb888-1280B.raw`_ |
++--------------------------------------------------------+------------------------------------+
+| `LFE5U12F8C-SDRAM250MHz-HDMI1080p30.bit`_              | `train1920x1080xrgb888-1280B.raw`_ |
++--------------------------------------------------------+------------------------------------+
 
 - Programming the bitfile
 
@@ -73,13 +73,13 @@ ULX3S_ kit
   
     On directory *./apps*, run the following command according to your choice :
   
-    - 640x480p RGB888
+    - **800x600**
   
       .. code-block::
   
-          ./scripts/siocomm.sh < train640x480xrgb888-1280B.raw
+          ./scripts/siocomm.sh < train800x600xrgb888-1280B.raw
   
-    - 1920x1080p RGB888
+    - **1080p**
   
       .. code-block::
   
@@ -97,7 +97,7 @@ ULX3S_ kit
       
     Set the working directory to *./apps* and run:
       
-    - 640x480p RGB888
+    - **800x600**
       
       .. code-block::
       
@@ -105,13 +105,13 @@ ULX3S_ kit
       
       .. code-block::
       
-          BSIZE=1280 WIDTH=640 PIXEL=rgb32 ./scripts/img2siofmt.sh < *your_image.fmt* > myimage.raw
+          BSIZE=1280 WIDTH=800 PIXEL=rgb32 ./scripts/img2siofmt.sh < *your_image.fmt* > myimage.raw
       
       .. code-block::
       
           ./scripts/siocomm.sh < myimage.raw
           
-    - 1920x1080p RGB888
+    - **1080p**
       
       .. code-block::
       
