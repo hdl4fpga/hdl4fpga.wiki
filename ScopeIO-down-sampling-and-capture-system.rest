@@ -14,7 +14,7 @@ This leads to some major changes:
 - The capture system is responsible to send the the correct vertical vertices when the downsampling is off.
 
 Glitches
-^^^^^^^^
+--------
 
 - No compression
  
@@ -33,7 +33,7 @@ No glitch is lost
 [[/img/downsampling/bymuch.jpg|alt=bymuch]]
 
 Sine wave
-"""""""""
+---------
 
 - No compression
 
