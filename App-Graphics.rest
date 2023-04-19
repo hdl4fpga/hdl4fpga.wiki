@@ -70,66 +70,65 @@ Prepare the software(UN*X only)
   
 - Upload the pre formatted data image to the kit
   
-    Set HOST, SPEED and TTY values as desired. No need to do that if your parameters are same as the default values. Default values match to serial port. Use the *export* command to set those that are needed. For exmaple *export TTY=/dev/ttyUSB1* to change the serial port value
+  Set HOST, SPEED and TTY values as desired. No need to do that if your parameters are same as the default values. Default values match to serial port. Use the *export* command to set those that are needed. For exmaple *export TTY=/dev/ttyUSB1* to change the serial port value
   
-    - **HOST** : Hostname of the kit if Internet capable device is available. If it is unset, serial port is used instead. Default value is *unset*.
-    - **TTY**  : Serial port device. Default value */dev/ttyUSB0*.
-    - **SPEED** : Serial port speed. Default value *3MBds*.
+  - **HOST** : Hostname of the kit if Internet capable device is available. If it is unset, serial port is used instead. Default value is *unset*.
+  - **TTY**  : Serial port device. Default value */dev/ttyUSB0*.
+  - **SPEED** : Serial port speed. Default value *3MBds*.
   
-    On directory *./apps*, run the following command according to your choice :
+  On directory *./apps*, run the following command according to your choice :
   
-    - **800x600**
+  - **800x600**
   
-      .. code-block::
+    .. code-block::
   
-          ./scripts/siocomm.sh < train800x600xrgb888-1280B.raw
+        ./scripts/siocomm.sh < train800x600xrgb888-1280B.raw
   
-    - **1080p**
+  - **1080p**
   
-      .. code-block::
+    .. code-block::
   
-          ./scripts/siocomm.sh < train1920x1080xrgb888-1280B.raw
+        ./scripts/siocomm.sh < train1920x1080xrgb888-1280B.raw
   
-    This image should be displayed progressively on the monitor : 
+  This image should be displayed progressively on the monitor : 
   
-    [[/img/app_graphics/train.jpg|alt=train.jpg]]
+  [[/img/app_graphics/train.jpg|alt=train.jpg]]
   
-  - Format and upload your own image
+- Format and upload your own image
   
-    - Download and install Imagemagick_
-      
-    Imagemagick_ is required by the scripts to convert *your_image.your_format* to a WIDTHxHEIGHT RGB888.
-      
-    Set the working directory to *./apps* and run:
-      
-    - **800x600**
-      
-      .. code-block::
-      
-          make
-      
-      .. code-block::
-      
-          BSIZE=1280 WIDTH=800 PIXEL=rgb32 ./scripts/img2siofmt.sh < *your_image.fmt* > myimage.raw
-      
-      .. code-block::
-      
-          ./scripts/siocomm.sh < myimage.raw
-          
-    - **1080p**
-      
-      .. code-block::
-      
-          make
-      
-      .. code-block::
-      
-          BSIZE=1280 WIDTH=1920 PIXEL=rgb32 ./scripts/img2siofmt.sh < *your_image.fmt* > myimage.raw
-      
-      .. code-block::
-      
-          ./scripts/siocomm.sh < myimage.raw
+  - Download and install Imagemagick_
     
+  Imagemagick_ is required by the scripts to convert *your_image.your_format* to a WIDTHxHEIGHT RGB888.
+    
+  Set the working directory to *./apps* and run:
+    
+  - **800x600**
+    
+    .. code-block::
+    
+        make
+    
+    .. code-block::
+    
+        BSIZE=1280 WIDTH=800 PIXEL=rgb32 ./scripts/img2siofmt.sh < *your_image.fmt* > myimage.raw
+    
+    .. code-block::
+    
+        ./scripts/siocomm.sh < myimage.raw
+        
+  - **1080p**
+    
+    .. code-block::
+    
+        make
+    
+    .. code-block::
+    
+        BSIZE=1280 WIDTH=1920 PIXEL=rgb32 ./scripts/img2siofmt.sh < *your_image.fmt* > myimage.raw
+    
+    .. code-block::
+    
+        ./scripts/siocomm.sh < myimage.raw
     
 - Other command's documentation
 
