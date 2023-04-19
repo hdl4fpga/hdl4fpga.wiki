@@ -18,7 +18,7 @@ Glitches
 
 - No compression
  
-[[/img/downsampling/nodownsampling.jpg|nodownsampling.jpg|alt=nodownsampling]]
+[[/img/downsampling/nodownsampling.jpg|alt=nodownsampling]]
 
 - Compressed by *two*
 
