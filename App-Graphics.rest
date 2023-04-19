@@ -16,9 +16,6 @@ ULX3S_ kit
 
 .. _LFE5U12F6C-SDRAM133MHz-HDMI800x600: bitfiles/LFE5U12F6C-SDRAM133MHz-HDMI800x600.bit
 .. _train800x600: img/app_graphics/train800x600xrgb888-1280B.raw
-.. _xxx: /ser_debug.rest
-
-`Link text <bitfiles/LFE5U12F6C-SDRAM133MHz-HDMI800x600.bit>`_
 
 +----------------------------------------------------+-----------------+
 | Bitfile                                            | Raw image       |
