@@ -14,14 +14,14 @@ ULX3S_ kit
 
   The following bitfile are for ULX3S kit with 12F FPGA on board, all of them use the UART interface @3MBds with error control.
 
-.. _12F6C-640x480p60_SDRAM133MHz: https://github.com/hdl4fpga/hdl4fpga.github.io/raw/master/ULX3S/demos/graphics/demos_graphics-640x480x60pRGB888-133MHz-UART-3MBd-12F6C.bit
+.. _LFE5U-12F6C-SDRAM133MHz-800x600: https://github.com/hdl4fpga/hdl4fpga.github.io/raw/master/ULX3S/demos/graphics/demos_graphics-640x480x60pRGB888-133MHz-UART-3MBd-12F6C.bit
 .. _train640x480: https://github.com/hdl4fpga/hdl4fpga.github.io/raw/master/ULX3S/demos/graphics/train640x480xrgb888-1280B.raw
 
-+------------------------------------------+-----------------+
-| Bitfile                                  | Raw image       |
-+==========================================+=================+
-| `12F6C-640x480p60_SDRAM133MHz`_          | `train640x480`_ |
-+------------------------------------------+-----------------+
++---------------------------------------------+-----------------+
+| Bitfile                                     | Raw image       |
++=============================================+=================+
+| `LFE5U-12F6C-SDRAM133MHz-800x600`_          | `train640x480`_ |
++---------------------------------------------+-----------------+
   - **640x480p60 RGB888 SDRAM@133MHz FPGA grade 6C**
     
     - `xxxx <https://github.com/hdl4fpga/hdl4fpga.github.io/raw/master/ULX3S/demos/graphics/demos_graphics-640x480x60pRGB888-133MHz-UART-3MBd-12F6C.bit>`_.
