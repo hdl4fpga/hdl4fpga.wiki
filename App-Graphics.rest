@@ -23,7 +23,7 @@ ULX3S_ kit
 | `LFE5U12F6C-SDRAM133MHz-HDMI800x600`_              | `train800x600`_ |
 +----------------------------------------------------+-----------------+
  
-  Project can be found on `apps.ldf <https://github.com/hdl4fpga/hdl4fpga/blob/dev/boards/ULX3S/diamond/apps.ldf>`_
+  
 
 - Programming the bitfile
 
