@@ -5,7 +5,7 @@ It takes a stream of data and print it on a display as a hexadecimal digits. A n
 The image above a shows serial data bit streaming coming from the sample data bit of a UART. In this case, the *uart_frm* indicates a valid frame of data and *uart_rxdv* tells when the data bit is valid on *uart_rxd*.
 
 ```vhdl
-    dut_b : block
+	dut_b : block
 
 		constant uart_xtal : natural := natural(videodot_freq);
 
