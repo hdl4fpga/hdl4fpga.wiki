@@ -17,11 +17,11 @@ ULX3S_ kit
 .. _LFE5U12F6C-SDRAM133MHz-HDMI800x600: https://github.com/hdl4fpga/hdl4fpga.github.io/raw/master/ULX3S/demos/graphics/demos_graphics-640x480x60pRGB888-133MHz-UART-3MBd-12F6C.bit
 .. _train800x600: https://github.com/hdl4fpga/hdl4fpga.github.io/raw/master/ULX3S/demos/graphics/train640x480xrgb888-1280B.raw
 
-+---------------------------------------------+-----------------+
-| Bitfile                                     | Raw image       |
-+=============================================+=================+
-| `LFE5U12F6C-SDRAM133MHz-HDMI800x600`_       | `train800x600`_ |
-+---------------------------------------------+-----------------+
++-----------------------------------------------+-----------------+
+| Bitfile                                       | Raw image       |
++===============================================+=================+
+| `LFE5U12F6C-SDRAM133MHz-HDMI800x600`_         | `train800x600`_ |
++-----------------------------------------------+-----------------+
   - **640x480p60 RGB888 SDRAM@133MHz FPGA grade 6C**
     
     - `xxxx <https://github.com/hdl4fpga/hdl4fpga.github.io/raw/master/ULX3S/demos/graphics/demos_graphics-640x480x60pRGB888-133MHz-UART-3MBd-12F6C.bit>`_.
