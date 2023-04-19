@@ -36,25 +36,22 @@ ULX3S_ kit
 +----------------------------------------------------+-----------------+
 | `LFE5U12F8C-SDRAM250MHz-HDMI1080p30`_              | `train1080p`_   |
 +----------------------------------------------------+-----------------+
- 
-  
 
 - Programming the bitfile
 
   Follow the instruction on https://github.com/emard/ulx3s-bin to upload bitfiles into the kit. Two examples below:
 
-  - **640x480p60 RGB888**
+  - **800x600**
 
     .. code-block::
 
         ujprog demos_graphics-640x480x60pRGB888-133MHz-UART-3MBd-12F6C.bit
 
-  - **1920x1080p30 RGB888**
+  - **1920x1080p30**
 
     .. code-block::
 
         ujprog demos_graphics-1920x1080x30pRGB888-166MHz-UART-3MBd-12F6C.bit
-
 
 - Prepare the software(UN*X only)
 
