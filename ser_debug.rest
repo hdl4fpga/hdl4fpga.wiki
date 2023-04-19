@@ -1,4 +1,5 @@
 Description
+===========
 
 It prints a stream of data on the display as a hexadecimal digits. A new digit is displayed after receiving 8 bits of data. *ser_frm* bounds the data frame, *ser_irdy* acknowledges when data is valid on *ser_data*. Each time a new frame starts, a blank is added to the end to separate them. 
 
@@ -13,7 +14,7 @@ The image above a shows serial data bit streaming coming from the sample data bi
 
 		constant baudrate  : natural := 3000000;
 
-		signal uart_frm    : std_logic;
+		signal uart_frm    : std_logic;:
 		signal uart_rxdv   : std_logic;
 		signal uart_rxd    : std_logic_vector(0 to 0);
 
