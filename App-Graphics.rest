@@ -16,7 +16,6 @@ ULX3S_ kit
 
 .. _12F6C-640x480p60_SDRAM133MHz: https://github.com/hdl4fpga/hdl4fpga.github.io/raw/master/ULX3S/demos/graphics/demos_graphics-640x480x60pRGB888-133MHz-UART-3MBd-12F6C.bit
 
- `12F6C-640x480p60_SDRAM133MHz`_
 +------------------------------------+-------------+
 | Bitfile                            | Rawimage    |
 +====================================+=============+
