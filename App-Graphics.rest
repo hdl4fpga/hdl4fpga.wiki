@@ -66,7 +66,7 @@ Download the code https://github.com/hdl4fpga/hdl4fpga.git, go to directory *./a
   
 .. code-block::
   
- make
+    make
   
   - Upload the pre formatted data image to the kit
   
