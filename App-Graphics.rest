@@ -2,8 +2,8 @@
 .. _ULX3S: http://radiona.org/ulx3s
 .. _hdl4fpga: https://github.com/hdl4fpga/hdl4fpga
 
-Graphics
-~~~~~~~~
+Description
+===========
 
 Graphics is demo to demonstrate the hdl4fpga_'s **[S|D]DR** *SDRAM controller* and its serial input output controller -SIO- embedded in a visual application. It displays an image stored on the kit's DRAM to its HDMI. Image data is loaded onto the DRAM through the UART. 
 
