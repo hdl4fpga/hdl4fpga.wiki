@@ -23,20 +23,18 @@ ULX3S_ kit
 .. _train720p:    img/app_graphics/train1280x720xrgb888-1280B.raw
 .. _train1080p:   img/app_graphics/train1920x1080xrgb888-1280B.raw
 
-`LFE5U12F6C-SDRAM133MHz-HDMI800x600.bit`_
-
 +--------------------------------------------------------+-----------------+
 | Bitfile                                                | Raw image       |
 +========================================================+=================+
-| `LFE5U12F6C-SDRAM133MHz-HDMI800x600.bit`_             | `train800x600`_ |
+| `LFE5U12F6C-SDRAM133MHz-HDMI800x600.bit`_              | `train800x600`_ |
 +--------------------------------------------------------+-----------------+
-| `LFE5U12F6C-SDRAM166MHz-HDMI720p.bit`_                | `train720p`_    |
+| `LFE5U12F6C-SDRAM166MHz-HDMI720p.bit`_                 | `train720p`_    |
 +--------------------------------------------------------+-----------------+
-| `LFE5U12F6C-SDRAM166MHz-HDMI1080p30.bit`_             | `train1080p`_   |
-+---------------------------------------------------------+-----------------+
-| `LFE5U12F8C-SDRAM200MHz-HDMI1080p30.bit`_             | `train1080p`_   |
+| `LFE5U12F6C-SDRAM166MHz-HDMI1080p30.bit`_              | `train1080p`_   |
 +--------------------------------------------------------+-----------------+
-| `LFE5U12F8C-SDRAM250MHz-HDMI1080p30.bit`_             | `train1080p`_   |
+| `LFE5U12F8C-SDRAM200MHz-HDMI1080p30.bit`_              | `train1080p`_   |
++--------------------------------------------------------+-----------------+
+| `LFE5U12F8C-SDRAM250MHz-HDMI1080p30.bit`_              | `train1080p`_   |
 +--------------------------------------------------------+-----------------+
 
 - Programming the bitfile
@@ -47,13 +45,13 @@ ULX3S_ kit
 
     .. code-block::
 
-        ujprog demos_graphics-640x480x60pRGB888-133MHz-UART-3MBd-12F6C.bit
+        ujprog `LFE5U12F6C-SDRAM133MHz-HDMI800x600.bit`_
 
   - **1920x1080p30**
 
     .. code-block::
 
-        ujprog demos_graphics-1920x1080x30pRGB888-166MHz-UART-3MBd-12F6C.bit
+        ujprog `LFE5U12F6C-SDRAM133MHz-HDMI800x600.bit`_
 
 - Prepare the software(UN*X only)
 
