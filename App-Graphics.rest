@@ -18,6 +18,7 @@ ULX3S_ kit
 .. _LFE5U12F6C-SDRAM166MHz-HDMI720p:    bitfiles/LFE5U12F6C-SDRAM166MHz-HDMI720p.bit
 .. _LFE5U12F6C-SDRAM166MHz-HDMI1080p30: bitfiles/LFE5U12F6C-SDRAM166MHz-HDMI1080p30.bit
 .. _LFE5U12F8C-SDRAM200MHz-HDMI1080p30: bitfiles/LFE5U12F8C-SDRAM200MHz-HDMI1080p30.bit
+.. _LFE5U12F8C-SDRAM250MHz-HDMI1080p30: bitfiles/LFE5U12F8C-SDRAM250MHz-HDMI1080p30.bit
 .. _train800x600: img/app_graphics/train800x600xrgb888-1280B.raw
 .. _train720p:    img/app_graphics/train1280x720xrgb888-1280B.raw
 .. _train1080p:   img/app_graphics/train1920x1080xrgb888-1280B.raw
@@ -32,6 +33,8 @@ ULX3S_ kit
 | `LFE5U12F6C-SDRAM166MHz-HDMI1080p30`_              | `train1080p`_   |
 +----------------------------------------------------+-----------------+
 | `LFE5U12F8C-SDRAM200MHz-HDMI1080p30`_              | `train1080p`_   |
++----------------------------------------------------+-----------------+
+| `LFE5U12F8C-SDRAM250MHz-HDMI1080p30`_              | `train1080p`_   |
 +----------------------------------------------------+-----------------+
  
   
