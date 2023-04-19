@@ -93,7 +93,7 @@ ULX3S_ kit
   
     This image should be displayed progressively on the monitor : 
   
-    .. image:: https://github.com/hdl4fpga/hdl4fpga.github.io/blob/main/images/hdl4fpga/apps_graphics/train.jpg
+    .. image:: https://github.com/hdl4fpga/hdl4fpga.github.io/blob/main/wiki/app_graphics/img/train.jpg
   
   - Format and upload your own image
   
