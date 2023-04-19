@@ -45,13 +45,13 @@ ULX3S_ kit
 
     .. code-block::
 
-        ujprog `LFE5U12F6C-SDRAM133MHz-HDMI800x600.bit`_
+        ujprog LFE5U12F6C-SDRAM133MHz-HDMI800x600.bit
 
   - **1920x1080p30**
 
     .. code-block::
 
-        ujprog `LFE5U12F6C-SDRAM133MHz-HDMI800x600.bit`_
+        ujprog LFE5U12F6C-SDRAM133MHz-HDMI800x600.bit
 
 - Prepare the software(UN*X only)
 
