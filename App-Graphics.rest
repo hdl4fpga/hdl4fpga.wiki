@@ -60,8 +60,8 @@ Programming the bitfile
 Prepare the software(UN*X only)
 -------------------------------
 
-Set the working directory and make programs
--------------------------------------------
+- Set the working directory and make programs
+---------------------------------------------
   
     Download the code https://github.com/hdl4fpga/hdl4fpga.git, go to directory *./apps* and run:
   
