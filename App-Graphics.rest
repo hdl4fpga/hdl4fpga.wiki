@@ -5,7 +5,7 @@
 Description
 ===========
 
-Graphics is an app to demonstrate the hdl4fpga_'s **[S|D]DR** *SDRAM controller* and its serial input output interface. It displays an image stored on the kit's DRAM to its HDMI. Image data is loaded onto the DRAM through the UART. 
+Graphics displays an image stored on the kit's DRAM to its HDMI. The image is sent through the serial input output interface with error control.
 
 ULX3S_ kit
 ==========
