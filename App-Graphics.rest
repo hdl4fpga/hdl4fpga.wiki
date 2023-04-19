@@ -94,41 +94,43 @@ Prepare the software(UN*X only)
   
   [[/img/app_graphics/train.jpg|alt=train.jpg]]
   
-- Format and upload your own image
+Format and upload your own image
+================================
   
-  - Download and install Imagemagick_
+Download and install Imagemagick_
+---------------------------------
     
-  Imagemagick_ is required by the scripts to convert *your_image.your_format* to a WIDTHxHEIGHT RGB888.
+ Imagemagick_ is required by the scripts to convert *your_image.your_format* to a WIDTHxHEIGHT RGB888.
     
-  Set the working directory to *./apps* and run:
-    
-  - **800x600**
-    
-    .. code-block::
-    
-        make
-    
-    .. code-block::
-    
-        BSIZE=1280 WIDTH=800 PIXEL=rgb32 ./scripts/img2siofmt.sh < *your_image.fmt* > myimage.raw
-    
-    .. code-block::
-    
-        ./scripts/siocomm.sh < myimage.raw
-        
-  - **1080p**
-    
-    .. code-block::
-    
-        make
-    
-    .. code-block::
-    
-        BSIZE=1280 WIDTH=1920 PIXEL=rgb32 ./scripts/img2siofmt.sh < *your_image.fmt* > myimage.raw
-    
-    .. code-block::
-    
-        ./scripts/siocomm.sh < myimage.raw
+ Set the working directory to *./apps* and run:
+   
+ - **800x600**
+   
+   .. code-block::
+   
+       make
+   
+   .. code-block::
+   
+       BSIZE=1280 WIDTH=800 PIXEL=rgb32 ./scripts/img2siofmt.sh < *your_image.fmt* > myimage.raw
+   
+   .. code-block::
+   
+       ./scripts/siocomm.sh < myimage.raw
+       
+ - **1080p**
+   
+   .. code-block::
+   
+       make
+   
+   .. code-block::
+   
+       BSIZE=1280 WIDTH=1920 PIXEL=rgb32 ./scripts/img2siofmt.sh < *your_image.fmt* > myimage.raw
+   
+   .. code-block::
+   
+       ./scripts/siocomm.sh < myimage.raw
     
 - Other command's documentation
 
