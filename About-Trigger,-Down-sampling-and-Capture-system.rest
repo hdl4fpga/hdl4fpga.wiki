@@ -15,8 +15,6 @@ This leads to some major changes:
 
 Glitches
 ^^^^^^^^
-[[https://user-images.githubusercontent.com/11544121/233148665-77a16ecc-fb72-46f7-84de-79fbd769e68a.jpg]]
-
 
 - No compression
  
