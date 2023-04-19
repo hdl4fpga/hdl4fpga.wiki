@@ -3,6 +3,7 @@
 .. _hdl4fpga: https://github.com/hdl4fpga/hdl4fpga
 
 .. contents:: 
+   :depth: 2
 
 Description
 ===========
@@ -12,7 +13,8 @@ Graphics displays an image on the kit's DRAM to its HDMI. The image is stored th
 ULX3S_ kit
 ==========
 
-- Download a bitfile and the corresponding raw image file
+Download a bitfile and the corresponding raw image file
+-------------------------------------------------------
 
 .. _LFE5U12F6C-SDRAM133MHz-HDMI800x600.bit: bitfiles/LFE5U12F6C-SDRAM133MHz-HDMI800x600.bit
 .. _LFE5U12F6C-SDRAM166MHz-HDMI720p.bit:    bitfiles/LFE5U12F6C-SDRAM166MHz-HDMI720p.bit
@@ -38,7 +40,8 @@ ULX3S_ kit
 +-------------------------------------------------+--------------------------------------+
 All bitfiles use the UART interface @3MBds.
 
-- Programming the bitfile
+Programming the bitfile
+-----------------------
 
   Follow the instruction on https://github.com/emard/ulx3s-bin to upload bitfiles into the kit. Two examples below:
 
