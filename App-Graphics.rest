@@ -3,7 +3,7 @@
 .. _hdl4fpga: https://github.com/hdl4fpga/hdl4fpga
 
 .. contents:: 
-   :depth: 2
+   :depth: 3
 
 Description
 ===========
