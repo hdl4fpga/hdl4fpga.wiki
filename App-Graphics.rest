@@ -35,6 +35,7 @@ ULX3S_ kit
 | `LFE5U12F8C-SDRAM250MHz-HDMI1080p30.bit`_       | `train1920x1080xrgb888-1280B.raw`_   |
 +-------------------------------------------------+--------------------------------------+
 All bitfiles use the UART interface @3MBds.
+
 - Programming the bitfile
 
   Follow the instruction on https://github.com/emard/ulx3s-bin to upload bitfiles into the kit. Two examples below:
