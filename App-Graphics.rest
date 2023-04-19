@@ -14,28 +14,28 @@ ULX3S_ kit
 
   The following bitfile are for 12F FPGA on board, all of them use the UART interface @3MBds with error control.
 
-.. _LFE5U12F6C-SDRAM133MHz-HDMI800x600: bitfiles/LFE5U12F6C-SDRAM133MHz-HDMI800x600.bit
-.. _LFE5U12F6C-SDRAM166MHz-HDMI720p:    bitfiles/LFE5U12F6C-SDRAM166MHz-HDMI720p.bit
-.. _LFE5U12F6C-SDRAM166MHz-HDMI1080p30: bitfiles/LFE5U12F6C-SDRAM166MHz-HDMI1080p30.bit
-.. _LFE5U12F8C-SDRAM200MHz-HDMI1080p30: bitfiles/LFE5U12F8C-SDRAM200MHz-HDMI1080p30.bit
-.. _LFE5U12F8C-SDRAM250MHz-HDMI1080p30: bitfiles/LFE5U12F8C-SDRAM250MHz-HDMI1080p30.bit
+.. _LFE5U12F6C-SDRAM133MHz-HDMI800x600.bit: bitfiles/LFE5U12F6C-SDRAM133MHz-HDMI800x600.bit
+.. _LFE5U12F6C-SDRAM166MHz-HDMI720p.bit:    bitfiles/LFE5U12F6C-SDRAM166MHz-HDMI720p.bit
+.. _LFE5U12F6C-SDRAM166MHz-HDMI1080p30.bit: bitfiles/LFE5U12F6C-SDRAM166MHz-HDMI1080p30.bit
+.. _LFE5U12F8C-SDRAM200MHz-HDMI1080p30.bit: bitfiles/LFE5U12F8C-SDRAM200MHz-HDMI1080p30.bit
+.. _LFE5U12F8C-SDRAM250MHz-HDMI1080p30.bit: bitfiles/LFE5U12F8C-SDRAM250MHz-HDMI1080p30.bit
 .. _train800x600: img/app_graphics/train800x600xrgb888-1280B.raw
 .. _train720p:    img/app_graphics/train1280x720xrgb888-1280B.raw
 .. _train1080p:   img/app_graphics/train1920x1080xrgb888-1280B.raw
 
-+----------------------------------------------------+-----------------+
-| Bitfile                                            | Raw image       |
-+====================================================+=================+
-| `LFE5U12F6C-SDRAM133MHz-HDMI800x600`_              | `train800x600`_ |
-+----------------------------------------------------+-----------------+
-| `LFE5U12F6C-SDRAM166MHz-HDMI720p`_                 | `train720p`_    |
-+----------------------------------------------------+-----------------+
-| `LFE5U12F6C-SDRAM166MHz-HDMI1080p30`_              | `train1080p`_   |
-+----------------------------------------------------+-----------------+
-| `LFE5U12F8C-SDRAM200MHz-HDMI1080p30`_              | `train1080p`_   |
-+----------------------------------------------------+-----------------+
-| `LFE5U12F8C-SDRAM250MHz-HDMI1080p30`_              | `train1080p`_   |
-+----------------------------------------------------+-----------------+
++--------------------------------------------------------+-----------------+
+| Bitfile                                                | Raw image       |
++========================================================+=================+
+| `LFE5U12F6C-SDRAM133MHz-HDMI800x600.bit`_              | `train800x600`_ |
++--------------------------------------------------------+-----------------+
+| `LFE5U12F6C-SDRAM166MHz-HDMI720p.bit`_                 | `train720p`_    |
++--------------------------------------------------------+-----------------+
+| `LFE5U12F6C-SDRAM166MHz-HDMI1080p30.bit`_              | `train1080p`_   |
++---------------------------------------------------------+-----------------+
+| `LFE5U12F8C-SDRAM200MHz-HDMI1080p30.bit`_              | `train1080p`_   |
++--------------------------------------------------------+-----------------+
+| `LFE5U12F8C-SDRAM250MHz-HDMI1080p30.bit`_              | `train1080p`_   |
++--------------------------------------------------------+-----------------+
 
 - Programming the bitfile
 
