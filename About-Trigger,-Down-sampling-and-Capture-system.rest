@@ -24,29 +24,29 @@ Glitches
 
 Pay attention to the middle glicth. It could still be appreciated its form
 
-[[https://github.com/hdl4fpga/hdl4fpga.github.io/blob/main/images/hdl4fpga/wiki/downsamplingby2.jpg|alt=downsamplingby2]]
+[[https://github.com/hdl4fpga/hdl4fpga.github.io/blob/main/images/wiki/downsampling/downsamplingby2.jpg|alt=downsamplingby2]]
 
 - Compressed by *much*
 
 No glitch is lost
 
-[[https://github.com/hdl4fpga/hdl4fpga.github.io/blob/main/images/hdl4fpga/wiki/bymuch.jpg|alt=bymuch]]
+[[https://github.com/hdl4fpga/hdl4fpga.github.io/blob/main/images/wiki/downsampling/bymuch.jpg|alt=bymuch]]
 
 Sine wave
 """""""""
 
 - No compression
 
-[[https://github.com/hdl4fpga/hdl4fpga.github.io/blob/main/images/hdl4fpga/wiki/sinnodownsampling.jpg|alt=sinnodownsampling]]
+[[https://github.com/hdl4fpga/hdl4fpga.github.io/blob/main/images/wiki/downsampling/sinnodownsampling.jpg|alt=sinnodownsampling]]
 
 - Compressed by *much*
 No aliasing can be appreciated
 
-[[https://github.com/hdl4fpga/hdl4fpga.github.io/blob/main/images/hdl4fpga/wiki/sinbymuch.jpg|alt=sinbymuch]]
+[[https://github.com/hdl4fpga/hdl4fpga.github.io/blob/main/images/wiki/downsampling/sinbymuch.jpg|alt=sinbymuch]]
 
 - Compressed by a *lot*
 
 Only maximum and minimun can be seen as it happens on CRT system. No aliasing
 
 
-[[https://github.com/hdl4fpga/hdl4fpga.github.io/blob/main/images/hdl4fpga/wiki/sinbyalot.jpg|alt=sinbyalot]]
+[[https://github.com/hdl4fpga/hdl4fpga.github.io/blob/main/images/wiki/downsampling/sinbyalot.jpg|alt=sinbyalot]]
