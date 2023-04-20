@@ -103,7 +103,7 @@ Format and upload your own image
     
 - Set the working directory to *./apps* and run:
    
-  - **800x600**
+  - For **800x600**
     
     .. code-block::
     
@@ -117,7 +117,7 @@ Format and upload your own image
     
         ./scripts/siocomm.sh < myimage.raw
         
-  - **1080p**
+  - For **1080p**
     
     .. code-block::
     
@@ -132,6 +132,7 @@ Format and upload your own image
         ./scripts/siocomm.sh < myimage.raw
      
 Other command's documentation
+=============================
 
 - scripts/img2siofmt.sh
 
@@ -148,13 +149,12 @@ Other command's documentation
 
       ./scripts/img2siofmt.sh < *your_image.ext* > *your_data.raw*
 
-
 - scripts/siocomm.sh
 
   Send formatted data to the kit. HOST, SPEED and TTY can be set as desired. Their default match for serial port. Data is read from standard input and sent to the communication port.
 
-  - **HOST** : Hostname of the kit if an Internet capable intreface is available. If it is unset, serial port will be used instead. Default value is *unset*.
-  - **TTY**  : Serial port device. Default value */dev/ttyUSB0*.
+  - **HOST**  : Kit's hostname, if an Internet capable interface is available. If it is unset, serial port will be used instead. Default value is *unset*.
+  - **TTY**   : Serial port device. Default value */dev/ttyUSB0*.
   - **SPEED** : Serial port speed. Default value *3MBds*.
 
   Example :
