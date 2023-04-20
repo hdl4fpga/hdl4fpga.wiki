@@ -2,6 +2,13 @@
 .. _ULX3S: http://radiona.org/ulx3s
 .. _hdl4fpga: https://github.com/hdl4fpga/hdl4fpga
 
+..
+  Preformatted image sample
+
+.. _train800x600xrgb888-1280B.raw:   img/app_graphics/train800x600xrgb888-1280B.raw
+.. _train1280x720xrgb888-1280B.raw:  img/app_graphics/train1280x720xrgb888-1280B.raw
+.. _train1920x1080xrgb888-1280B.raw: img/app_graphics/train1920x1080xrgb888-1280B.raw
+
 .. contents:: 
    :depth: 3
 
@@ -11,12 +18,12 @@ Description
 Graphics displays an image on the kit's DRAM to its HDMI. The image is stored
 through **SIO**, the serial input/output interface with error control. 
 
-
 ULX3S_ kit
 ==========
 
 The Lattice Diamond project can be found `here
-<https://github.com/hdl4fpga/hdl4fpga/tree/dev/boards/ULX3S/diamond>`_
+<https://github.com/hdl4fpga/hdl4fpga/tree/dev/boards/ULX3S/diamond>`_. Prebuilt
+bitfile are bellow along with preformatted raw image sample
 
 Download prebuilt bitfile and the corresponding raw image file
 ----------------------i---------------------------------------
@@ -26,9 +33,6 @@ Download prebuilt bitfile and the corresponding raw image file
 .. _LFE5U12F6C-SDRAM166MHz-HDMI1080p30.bit: bitfiles/LFE5U12F6C-SDRAM166MHz-HDMI1080p30.bit
 .. _LFE5U12F8C-SDRAM200MHz-HDMI1080p30.bit: bitfiles/LFE5U12F8C-SDRAM200MHz-HDMI1080p30.bit
 .. _LFE5U12F8C-SDRAM250MHz-HDMI1080p30.bit: bitfiles/LFE5U12F8C-SDRAM250MHz-HDMI1080p30.bit
-.. _train800x600xrgb888-1280B.raw:   img/app_graphics/train800x600xrgb888-1280B.raw
-.. _train1280x720xrgb888-1280B.raw:  img/app_graphics/train1280x720xrgb888-1280B.raw
-.. _train1920x1080xrgb888-1280B.raw: img/app_graphics/train1920x1080xrgb888-1280B.raw
 
 +-------------------------------------------------+--------------------------------------+
 | Bitfile                                         | Raw image                            |
