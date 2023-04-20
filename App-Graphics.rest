@@ -10,7 +10,7 @@
 .. _train1920x1080xrgb888-1280B.raw: img/app_graphics/train1920x1080xrgb888-1280B.raw
 
 .. contents:: 
-   :depth: 3
+   :depth: 2
 
 Description
 ===========
@@ -23,7 +23,9 @@ ULX3S_ kit
 
 The Lattice Diamond project can be found `here
 <https://github.com/hdl4fpga/hdl4fpga/tree/dev/boards/ULX3S/diamond>`_. Prebuilt
-bitfile are bellow along with preformatted raw image sample
+bitfile are bellow along with preformatted raw image sample. **SDRAM clock
+divided by two** is monitored on J2 GN27 and GP27 PCB silkscreen **J2 27**.
+Connector pins are J2:35 and J2:36 respectively 
 
 Download prebuilt bitfile and the corresponding raw image file
 --------------------------------------------------------------
