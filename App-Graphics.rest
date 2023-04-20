@@ -112,11 +112,11 @@ Format and upload your own image
     
 - Set the working directory to *./apps* and run:
    
+  .. code-block::
+  
+      make
+    
   - For **800x600**
-    
-    .. code-block::
-    
-        make
     
     .. code-block::
     
