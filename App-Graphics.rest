@@ -112,15 +112,18 @@ Format and upload your own image
     
 - Set the working directory to *./apps* and run:
    
+  ```BASH
+  make
+  BSIZE=1280 WIDTH=800 PIXEL=rgb32 ./scripts/img2siofmt.sh < *your_image.fmt* > myimage.raw
+  ./scripts/siocomm.sh < myimage.raw
+  ```
     
   - For **800x600**
     
     .. code-block::
     
         make
-
         BSIZE=1280 WIDTH=800 PIXEL=rgb32 ./scripts/img2siofmt.sh < *your_image.fmt* > myimage.raw
-        
         ./scripts/siocomm.sh < myimage.raw
         
   - For **1080p**
@@ -128,13 +131,7 @@ Format and upload your own image
     .. code-block::
     
         make
-    
-    .. code-block::
-    
         BSIZE=1280 WIDTH=1920 PIXEL=rgb32 ./scripts/img2siofmt.sh < *your_image.fmt* > myimage.raw
-    
-    .. code-block::
-    
         ./scripts/siocomm.sh < myimage.raw
      
 Other command's documentation
