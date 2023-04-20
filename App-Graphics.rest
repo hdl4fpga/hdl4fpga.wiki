@@ -21,11 +21,12 @@ through **SIO**, the serial input/output interface with error control.
 ULX3S_ kit
 ==========
 
-The Lattice Diamond project can be found `here <https://github.com/hdl4fpga/hdl4fpga/tree/dev/boards/ULX3S/diamond>`_. 
-Prebuilt bitfile are bellow along with preformatted raw image sample
+The Lattice Diamond project can be found `here
+<https://github.com/hdl4fpga/hdl4fpga/tree/dev/boards/ULX3S/diamond>`_. Prebuilt
+bitfile are bellow along with preformatted raw image sample
 
 Download prebuilt bitfile and the corresponding raw image file
-----------------------i---------------------------------------
+--------------------------------------------------------------
 
 .. _LFE5U12F6C-SDRAM133MHz-HDMI800x600.bit: bitfiles/LFE5U12F6C-SDRAM133MHz-HDMI800x600.bit
 .. _LFE5U12F6C-SDRAM166MHz-HDMI720p.bit:    bitfiles/LFE5U12F6C-SDRAM166MHz-HDMI720p.bit
