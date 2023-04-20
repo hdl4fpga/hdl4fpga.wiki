@@ -133,7 +133,8 @@ Format and upload your own image
 Other command's documentation
 =============================
 
-- scripts/img2siofmt.sh
+scripts/img2siofmt.sh
+---------------------
 
   It uses Imagemagick_ to convert an image to raw data format that is required
   by the application. WIDTH, PIXEL, WSIZE and BSIZE are parameters that can be
@@ -151,7 +152,8 @@ Other command's documentation
 
       ./scripts/img2siofmt.sh < *your_image.ext* > *your_data.raw*
 
-- scripts/siocomm.sh
+scripts/siocomm.sh
+------------------
 
   Send formatted data to the kit. HOST, SPEED and TTY can be set as desired.
   Their default match for serial port. Data is read from standard input and sent
