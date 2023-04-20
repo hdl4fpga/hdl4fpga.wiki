@@ -8,13 +8,18 @@
 Description
 ===========
 
-Graphics displays an image on the kit's DRAM to its HDMI. The image is stored through **SIO**, the serial input/output interface with error control.
+Graphics displays an image on the kit's DRAM to its HDMI. The image is stored
+through **SIO**, the serial input/output interface with error control. 
+
 
 ULX3S_ kit
 ==========
 
-Download a bitfile and the corresponding raw image file
--------------------------------------------------------
+The Lattice Diamond project can be found `here
+<https://github.com/hdl4fpga/hdl4fpga/tree/dev/boards/ULX3S/diamond>`_
+
+Download prebuilt bitfile and the corresponding raw image file
+----------------------i---------------------------------------
 
 .. _LFE5U12F6C-SDRAM133MHz-HDMI800x600.bit: bitfiles/LFE5U12F6C-SDRAM133MHz-HDMI800x600.bit
 .. _LFE5U12F6C-SDRAM166MHz-HDMI720p.bit:    bitfiles/LFE5U12F6C-SDRAM166MHz-HDMI720p.bit
