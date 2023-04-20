@@ -47,7 +47,7 @@ Download prebuilt bitfile and the corresponding raw image file
 +-------------------------------------------------+--------------------------------------+
 | `LFE5U12F8C-SDRAM250MHz-HDMI1080p30.bit`_       | `train1920x1080xrgb888-1280B.raw`_   |
 +-------------------------------------------------+--------------------------------------+
-All bitfiles use the UART interface @3MBds.
+All bitfiles set the UART interface speed @3MBds.
 
 Programming the bitfile
 -----------------------
