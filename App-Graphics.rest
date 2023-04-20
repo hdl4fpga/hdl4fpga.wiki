@@ -118,7 +118,9 @@ Format and upload your own image
     .. code-block::
     
         make
+
         BSIZE=1280 WIDTH=800 PIXEL=rgb32 ./scripts/img2siofmt.sh < *your_image.fmt* > myimage.raw
+        
         ./scripts/siocomm.sh < myimage.raw
         
   - For **1080p**
