@@ -136,35 +136,35 @@ Other command's documentation
 scripts/img2siofmt.sh
 ---------------------
 
-  It uses Imagemagick_ to convert an image to raw data format that is required
-  by the application. WIDTH, PIXEL, WSIZE and BSIZE are parameters that can be
-  set. Their default values match to ULX3S_. Image is read from standard input
-  and processed data is written to standard output
+It uses Imagemagick_ to convert an image to raw data format that is required
+by the application. WIDTH, PIXEL, WSIZE and BSIZE are parameters that can be
+set. Their default values match to ULX3S_. Image is read from standard input
+and processed data is written to standard output
 
-  - **WIDTH** : Image width size. Default value 800
-  - **PIXEL** : Pixel format. Default value rgb565
-  - **WSIZE** : Memory transfer word size. Default value 16 bits
-  - **BSIZE** : Block transfer size. Default value 4KB.
+- **WIDTH** : Image width size. Default value 800
+- **PIXEL** : Pixel format. Default value rgb565
+- **WSIZE** : Memory transfer word size. Default value 16 bits
+- **BSIZE** : Block transfer size. Default value 4KB.
 
-  Example :
+Example :
 
-  .. code-block::
+.. code-block::
 
-      ./scripts/img2siofmt.sh < *your_image.ext* > *your_data.raw*
+    ./scripts/img2siofmt.sh < *your_image.ext* > *your_data.raw*
 
 scripts/siocomm.sh
 ------------------
 
-  Send formatted data to the kit. HOST, SPEED and TTY can be set as desired.
-  Their default match for serial port. Data is read from standard input and sent
-  to the communication port.
+Send formatted data to the kit. HOST, SPEED and TTY can be set as desired.
+Their default match for serial port. Data is read from standard input and sent
+to the communication port.
 
-  - **HOST**  : Kit's hostname, if an Internet capable interface is available. If it is unset, serial port will be used instead. Default value is *unset*.
-  - **TTY**   : Serial port device. Default value */dev/ttyUSB0*.
-  - **SPEED** : Serial port speed. Default value *3MBds*.
+- **HOST**  : Kit's hostname, if an Internet capable interface is available. If it is unset, serial port will be used instead. Default value is *unset*.
+- **TTY**   : Serial port device. Default value */dev/ttyUSB0*.
+- **SPEED** : Serial port speed. Default value *3MBds*.
 
-  Example :
+Example :
 
-  .. code-block::
+.. code-block::
 
-      ./scripts/siocomm.sh < *your_data.raw*
+    ./scripts/siocomm.sh < *your_data.raw*
