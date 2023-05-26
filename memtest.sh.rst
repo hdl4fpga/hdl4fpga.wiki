@@ -72,7 +72,7 @@ Pass 1, Block@0x00062400
 
 if it fails, a dump is written and it stops immediately. A log is printed with
 the block address, the word address the missed bits, what was the word read and
-the word expected to be written. Along a dump of both blocks is printed line by
+the word expected to be written. Along, a dump of both blocks is printed line by
 line with and ***** indicating which line has the wrong word.
 
 ```
