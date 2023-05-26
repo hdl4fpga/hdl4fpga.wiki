@@ -29,8 +29,8 @@ Running
 
 There are two ways to connect to the FPGA according to the resource of your board:
 
--. UART device
--. Ethernet connection
+- UART device
+- Ethernet connection
 
 UART device
 -----------
@@ -57,6 +57,7 @@ Logging
 
 if the blocks sent and requested matches the program log a line with the corresponding matching block address
 
+```
 Pass 1, Block@0x00060400
 Pass 1, Block@0x00060800
 Pass 1, Block@0x00060c00
