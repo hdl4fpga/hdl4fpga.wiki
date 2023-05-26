@@ -12,6 +12,14 @@ times the same block address was written. Depending on the test pattern none
 same address block would be written with same patter are the same. The coded
 pattern on memtest.c is a 32 bits LFSR
 
+Compiling
+=========
+
+```console
+cd apps
+make
+```
+
 to run memtest on hdl4fpga directory :
 
 ```
