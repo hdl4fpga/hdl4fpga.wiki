@@ -17,7 +17,7 @@ address and block data read and written
 Compiling
 =========
 
-Change directory to the repository code and run make
+Change directory to the repository code and run :
 
 ```
 cd apps
