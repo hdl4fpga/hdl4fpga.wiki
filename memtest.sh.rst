@@ -10,7 +10,7 @@ are equal print pass number with the *Pass* prefix word, and the corresponding
 block's address in hexadecimal *Block@0x..*. The pass number indicates how many
 times the same block address was written. Depending on the test pattern none
 same address block would be written with same patter are the same. The coded
-pattern on memtest.c is a 32 bits LFSR. If blocks don't match then a it stops
+pattern on memtest.c is a 32 bits LFSR. If blocks don't match then it stops
 immediately and prints both data indicating which 32bit word fail along with the
 address and block data read and written
 
@@ -55,7 +55,8 @@ HOST="fpga-ipaddress" ./script/memtest.sh"
 Logging
 =======
 
-if the blocks sent and requested matches the program log a line with the corresponding matching block address
+if the blocks sent and requested matches, a log line with the corresponding
+matching block address is printed.
 
 ```
 Pass 1, Block@0x00060400
