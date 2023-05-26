@@ -1,3 +1,17 @@
+.. contents::
+    :depth: 2
+
+Description
+===========
+
+Generates data pattern, send it to FPGA to test Synchronous DRAM. Then The
+program request the data sent and compares it against the original copy. if they
+are equal print pass number with the *Pass* prefix word, and the corresponding
+block's address in hexadecimal *Block@0x..*. The pass number indicates how many
+times the same block address was written. Depending on the test pattern none
+same address block would be written with same patter are the same. The coded
+pattern on memtest.c is a 32 bits LFSR
+
 to run memtest on hdl4fpga directory :
 
 ```
