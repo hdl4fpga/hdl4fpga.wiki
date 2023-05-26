@@ -40,7 +40,7 @@ UART device
 
 Set your UART's speed and device by using SPEED and TTY environment variables.
 By default they are set to 3000000 and /dev/ttyUSB0 respectively. Set them
-to your values they are different. Example :
+to your values if they are different. Example :
 
 ```
 TTY="serial-to-fpga-device" SPEED="your-selected-speed" ./script/memtest.sh"
