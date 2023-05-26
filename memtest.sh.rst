@@ -4,16 +4,19 @@
 Description
 ===========
 
-Generates data pattern, send it to FPGA to test Synchronous DRAM. Then The
-program request the data sent and compares it against the original copy. if they
-are equal print pass number with the *Pass* prefix word, and the corresponding
-block's address in hexadecimal *Block@0x..*. The pass number indicates how many
-times the same block address was written. Depending on the test pattern none
-same address block would be written with same patter are the same. The coded
-pattern on memtest.c is a 32 bits LFSR. If blocks don't match then it stops
-immediately and prints both data indicating which 32bit word fail along with the
-address and block data read and written
+Generates data pattern to test Synchronous DRAM core. The program sends the data
+pattern block to FPGA, request the data sent from it and compares the data to
+the original copy. if they match, it prints a pass number and the corresponding
+block's address in hexadecimal.  If blocks don't match then it stops immediately
+and prints both data, indicating which 32bit word failed along with the address
+and block data read and written. The pass number indicates how many times the
+same block address was written. Depending on the test pattern, none same
+address block would be written with same pattern on each pass.
 
+The coded pattern on
+https://github.com/hdl4fpga/hdl4fpga/blob/dev/apps/src/memtest.c is a 32 bits
+LFSR
+ 
 Compiling
 =========
 
