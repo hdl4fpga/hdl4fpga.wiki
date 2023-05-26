@@ -15,10 +15,13 @@ pattern on memtest.c is a 32 bits LFSR
 Compiling
 =========
 
-```console
+Change directory to the repositoy ..
+
+code-block:: shell
+
+
 cd apps
 make
-```
 
 to run memtest on hdl4fpga directory :
 
