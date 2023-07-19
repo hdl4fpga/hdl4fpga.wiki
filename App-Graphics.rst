@@ -5,9 +5,9 @@
 ..
   Preformatted image sample
 
-.. _train800x600xrgb888-1280B.raw:   img/app_graphics/train800x600xrgb888-1280B.raw
-.. _train1280x720xrgb888-1280B.raw:  img/app_graphics/train1280x720xrgb888-1280B.raw
-.. _train1920x1080xrgb888-1280B.raw: img/app_graphics/train1920x1080xrgb888-1280B.raw
+.. _train800x600xrgb32-1280B.raw:   img/app_graphics/train800x600xrgb888-1280B.raw
+.. _train1280x720xrgb32-1280B.raw:  img/app_graphics/train1280x720xrgb888-1280B.raw
+.. _train1920x1080xrgb32-1280B.raw: img/app_graphics/train1920x1080xrgb888-1280B.raw
 
 .. contents:: 
    :depth: 2
@@ -35,20 +35,23 @@ Download prebuilt bitfile and the corresponding raw image file
 .. _LFE5U12F6C-SDRAM166MHz-HDMI1080p30.bit: bitfiles/LFE5U12F6C-SDRAM166MHz-HDMI1080p30.bit
 .. _LFE5U12F8C-SDRAM200MHz-HDMI1080p30.bit: bitfiles/LFE5U12F8C-SDRAM200MHz-HDMI1080p30.bit
 .. _LFE5U12F8C-SDRAM250MHz-HDMI1080p30.bit: bitfiles/LFE5U12F8C-SDRAM250MHz-HDMI1080p30.bit
+.. _LFE5U12F8C-SDRAM225MHz-HDMI1440p30.bit: bitfiles/LFE5U12F8C-SDRAM225MHz-HDMI1440p30.bit
 
-+-------------------------------------------------+--------------------------------------+
-| Bitfile                                         | Raw image                            |
-+=================================================+======================================+
-| `LFE5U12F6C-SDRAM133MHz-HDMI800x600.bit`_       | `train800x600xrgb888-1280B.raw`_     |
-+-------------------------------------------------+--------------------------------------+
-| `LFE5U12F6C-SDRAM166MHz-HDMI720p.bit`_          | `train1280x720xrgb888-1280B.raw`_    |
-+-------------------------------------------------+--------------------------------------+
-| `LFE5U12F6C-SDRAM166MHz-HDMI1080p30.bit`_       | `train1920x1080xrgb888-1280B.raw`_   |
-+-------------------------------------------------+--------------------------------------+
-| `LFE5U12F8C-SDRAM200MHz-HDMI1080p30.bit`_       | `train1920x1080xrgb888-1280B.raw`_   |
-+-------------------------------------------------+--------------------------------------+
-| `LFE5U12F8C-SDRAM250MHz-HDMI1080p30.bit`_       | `train1920x1080xrgb888-1280B.raw`_   |
-+-------------------------------------------------+--------------------------------------+
++-------------------------------------------+-----------------------------------+
+| Bitfile                                   | Raw image                         |
++===========================================+===================================+
+| `LFE5U12F6C-SDRAM133MHz-HDMI800x600.bit`_ | `train800x600xrgb32-1280B.raw`_   |
++-------------------------------------------+-----------------------------------+
+| `LFE5U12F6C-SDRAM166MHz-HDMI720p.bit`_    | `train1280x720xrgb32-1280B.raw`_  |
++-------------------------------------------+-----------------------------------+
+| `LFE5U12F6C-SDRAM166MHz-HDMI1080p30.bit`_ | `train1920x1080xrgb32-1280B.raw`_ |
++-------------------------------------------+-----------------------------------+
+| `LFE5U12F8C-SDRAM200MHz-HDMI1080p30.bit`_ | `train1920x1080xrgb32-1280B.raw`_ |
++-------------------------------------------+-----------------------------------+
+| `LFE5U12F8C-SDRAM250MHz-HDMI1080p30.bit`_ | `train1920x1080xrgb32-1280B.raw`_ |
++-------------------------------------------+-----------------------------------+
+| `LFE5U12F8C-SDRAM225MHz-HDMI1440p30.bit`_ | `train2560x1440xrgb24-1280B.raw`_ |
++-------------------------------------------+-----------------------------------+
 All bitfiles set the UART interface speed @3MBds.
 
 Programming the bitfile
