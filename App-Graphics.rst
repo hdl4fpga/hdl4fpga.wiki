@@ -8,6 +8,7 @@
 .. _train800x600xrgb32-1280B.raw:   img/app_graphics/train800x600xrgb888-1280B.raw
 .. _train1280x720xrgb32-1280B.raw:  img/app_graphics/train1280x720xrgb888-1280B.raw
 .. _train1920x1080xrgb32-1280B.raw: img/app_graphics/train1920x1080xrgb888-1280B.raw
+.. _train2560x1440xrgb24-1280B.raw: img/app_graphics/train2460x1440xrgb24-1280B.raw
 
 .. contents:: 
    :depth: 2
