@@ -5,9 +5,9 @@
 ..
   Preformatted image sample
 
-.. _train800x600xrgb32-1280B.raw:   img/app_graphics/train800x600xrgb888-1280B.raw
-.. _train1280x720xrgb32-1280B.raw:  img/app_graphics/train1280x720xrgb888-1280B.raw
-.. _train1920x1080xrgb32-1280B.raw: img/app_graphics/train1920x1080xrgb888-1280B.raw
+.. _train800x600xrgb32-1280B.raw:   img/app_graphics/train800x600xrgb32-1280B.raw
+.. _train1280x720xrgb32-1280B.raw:  img/app_graphics/train1280x720xrgb32-1280B.raw
+.. _train1920x1080xrgb32-1280B.raw: img/app_graphics/train1920x1080xrgb32-1280B.raw
 .. _train2560x1440xrgb24-1280B.raw: img/app_graphics/train2560x1440xrgb24-1280B.raw
 
 .. contents:: 
@@ -97,13 +97,13 @@ Prepare the software(UN*X only)
   
     .. code-block::
   
-        ./scripts/siocomm.sh < train800x600xrgb888-1280B.raw
+        ./scripts/siocomm.sh < train800x600xrgb32-1280B.raw
   
   - **1080p**
   
     .. code-block::
   
-        ./scripts/siocomm.sh < train1920x1080xrgb888-1280B.raw
+        ./scripts/siocomm.sh < train1920x1080xrgb32-1280B.raw
   
   This image should be displayed progressively on the monitor : 
   
@@ -146,7 +146,7 @@ set. Their default values match to ULX3S_. Image is read from standard input
 and processed data is written to standard output
 
 - **WIDTH** : Image width size. Default value 800
-- **PIXEL** : Pixel format. Default value rgb565
+- **PIXEL** : Pixel format. values : [ rgb565, rgb32, rgb24 ]. Default value rgb565
 - **WSIZE** : Memory transfer word size. Default value 16 bits
 - **BSIZE** : Block transfer size. Default value 4KB.
 
