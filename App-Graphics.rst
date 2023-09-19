@@ -102,7 +102,7 @@ Prepare the software
   
   Download the code https://github.com/hdl4fpga/hdl4fpga.git, go to directory *./apps* and run:
   
-  - \*I\*X
+  - UN*X
   .. code-block::
   
       make
