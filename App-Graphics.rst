@@ -81,13 +81,13 @@ Direct link for :
 
 Examples below:
 
-- **800x600x60**
+- 12F UART 3000000Bd 800x600x60
 
   .. code-block::
 
         ujprog LFE5U12F6C-SDRAM133MHz-UART3MBd-HDMI800x600x32bpp.bit
 
-- **2560x1440p30**
+- 12F USB 2560x1440p30
 
   .. code-block::
 
