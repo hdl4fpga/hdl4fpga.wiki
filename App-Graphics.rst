@@ -76,10 +76,10 @@ Programming the bitfile
 Follow the instruction on https://github.com/emard/ulx3s-bin to upload bitfiles into the kit. 
 Direct link for :
 
-- Linux can be found here https://github.com/emard/ulx3s-bin/blob/master/usb-jtag/linux-amd64/ujprog
-- Windows can be found here https://github.com/emard/ulx3s-bin/tree/master/usb-jtag/win64mingw
+- *Linux* can be found here https://github.com/emard/ulx3s-bin/blob/master/usb-jtag/linux-amd64/ujprog
+- *Windows* can be found here https://github.com/emard/ulx3s-bin/tree/master/usb-jtag/win64mingw
 
-Two examples below:
+Examples below:
 
 - **800x600x60**
 
