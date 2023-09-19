@@ -109,7 +109,7 @@ Prepare the software
       make
   
   - Windows
-  - 
+
   .. code-block::
   
       mingw32-make
