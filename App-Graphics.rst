@@ -31,54 +31,77 @@ Connector pins are J2:35 and J2:36 respectively
 Download prebuilt bitfile and the corresponding raw image file
 --------------------------------------------------------------
 
-.. _LFE5U12F6C-SDRAM133MHz-HDMI800x600.bit: bitfiles/LFE5U12F6C-SDRAM133MHz-HDMI800x600.bit
-.. _LFE5U12F6C-SDRAM166MHz-HDMI720p.bit:    bitfiles/LFE5U12F6C-SDRAM166MHz-HDMI720p.bit
-.. _LFE5U12F6C-SDRAM166MHz-HDMI1080p30.bit: bitfiles/LFE5U12F6C-SDRAM166MHz-HDMI1080p30.bit
-.. _LFE5U12F8C-SDRAM200MHz-HDMI1080p30.bit: bitfiles/LFE5U12F8C-SDRAM200MHz-HDMI1080p30.bit
-.. _LFE5U12F8C-SDRAM250MHz-HDMI1080p30.bit: bitfiles/LFE5U12F8C-SDRAM250MHz-HDMI1080p30.bit
-.. _LFE5U12F8C-SDRAM225MHz-HDMI1440p30.bit: bitfiles/LFE5U12F8C-SDRAM225MHz-HDMI1440p30.bit
+.. _LFE5U12F6C-SDRAM133MHz-UART3MBd-HDMI800x600x32bpp.bit: bitfiles/LFE5U12F6C-SDRAM133MHz-UART3MBd-HDMI800x600x32bpp.bit
+.. _LFE5U12F6C-SDRAM166MHz-UART3MBd-HDMI720px32bpp.bit:    bitfiles/LFE5U12F6C-SDRAM166MHz-UART3MBd-HDMI720px32bpp.bit
+.. _LFE5U12F6C-SDRAM166MHz-UART3MBd-HDMI1080p30x32bpp.bit: bitfiles/LFE5U12F6C-SDRAM166MHz-UART3MBd-HDMI1080p30x32bpp.bit
+.. _LFE5U12F8C-SDRAM200MHz-UART3MBd-HDMI1080p30x32bpp.bit: bitfiles/LFE5U12F8C-SDRAM200MHz-UART3MBd-HDMI1080p30x32bpp.bit
+.. _LFE5U12F8C-SDRAM250MHz-UART3MBd-HDMI1080p30x32bpp.bit: bitfiles/LFE5U12F8C-SDRAM250MHz-UART3MBd-HDMI1080p30x32bpp.bit
+.. _LFE5U12F8C-SDRAM225MHz-UART3MBd-HDMI1440p30x24bpp.bit: bitfiles/LFE5U12F8C-SDRAM225MHz-UART3MBd-HDMI1440p30x24bpp.bit
+.. _LFE5U12F8C-SDRAM225MHz-USBFS-HDMI800x600x24bpp.bit:    bitfiles/LFE5U12F8C-SDRAM225MHz-USBFS-HDMI800x600x24bpp.bit
+.. _LFE5U12F8C-SDRAM225MHz-USBFS-HDMI1440p30x24bpp.bit:    bitfiles/LFE5U12F8C-SDRAM225MHz-USBFS-HDMI1440p30x24bpp.bit
 
-+-------------------------------------------+-----------------------------------+
-| Bitfile                                   | Raw image                         |
-+===========================================+===================================+
-| `LFE5U12F6C-SDRAM133MHz-HDMI800x600.bit`_ | `train800x600xrgb32-1280B.raw`_   |
-+-------------------------------------------+-----------------------------------+
-| `LFE5U12F6C-SDRAM166MHz-HDMI720p.bit`_    | `train1280x720xrgb32-1280B.raw`_  |
-+-------------------------------------------+-----------------------------------+
-| `LFE5U12F6C-SDRAM166MHz-HDMI1080p30.bit`_ | `train1920x1080xrgb32-1280B.raw`_ |
-+-------------------------------------------+-----------------------------------+
-| `LFE5U12F8C-SDRAM200MHz-HDMI1080p30.bit`_ | `train1920x1080xrgb32-1280B.raw`_ |
-+-------------------------------------------+-----------------------------------+
-| `LFE5U12F8C-SDRAM250MHz-HDMI1080p30.bit`_ | `train1920x1080xrgb32-1280B.raw`_ |
-+-------------------------------------------+-----------------------------------+
-| `LFE5U12F8C-SDRAM225MHz-HDMI1440p30.bit`_ | `train2560x1440xrgb24-1280B.raw`_ |
-+-------------------------------------------+-----------------------------------+
-All bitfiles set the UART interface speed @3MBds.
++----------------------------------------------------------+-----------------------------------+
+| 12F UART Bitfile                                         | Raw image                         |
++==========================================================+===================================+
+| `LFE5U12F6C-SDRAM133MHz-UART3MBd-HDMI800x600x32bpp.bit`_ | `train800x600xrgb32-1280B.raw`_   |
++----------------------------------------------------------+-----------------------------------+
+| `LFE5U12F6C-SDRAM166MHz-UART3MBd-HDMI720px32bpp.bit`_    | `train1280x720xrgb32-1280B.raw`_  |
++----------------------------------------------------------+-----------------------------------+
+| `LFE5U12F6C-SDRAM166MHz-UART3MBd-HDMI1080p30x32bpp.bit`_ | `train1920x1080xrgb32-1280B.raw`_ |
++----------------------------------------------------------+-----------------------------------+
+| `LFE5U12F8C-SDRAM200MHz-UART3MBd-HDMI1080p30x32bpp.bit`_ | `train1920x1080xrgb32-1280B.raw`_ |
++----------------------------------------------------------+-----------------------------------+
+| `LFE5U12F8C-SDRAM250MHz-UART3MBd-HDMI1080p30x32bpp.bit`_ | `train1920x1080xrgb32-1280B.raw`_ |
++----------------------------------------------------------+-----------------------------------+
+| `LFE5U12F8C-SDRAM225MHz-UART3MBd-HDMI1440p30x24bpp.bit`_ | `train2560x1440xrgb24-1280B.raw`_ |
++----------------------------------------------------------+-----------------------------------+
+
++-------------------------------------------------------+-----------------------------------+
+| 12F USB Bitfile                                       | Raw image                         |
++=======================================================+===================================+
+| `LFE5U12F8C-SDRAM225MHz-USBFS-HDMI800x600x24bpp.bit`_ | `train800x600xrgb24-1280B.raw`_   |
++-------------------------------------------------------+-----------------------------------+
+| `LFE5U12F8C-SDRAM225MHz-USBFS-HDMI1440p30x24bpp.bit`_ | `train2560x1440xrgb24-1280B.raw`_ |
++-------------------------------------------------------+-----------------------------------+
+
++-------------------------------------------------------+---------------------------------+
+| 85F USB Bitfile                                       | Raw image                       |
++=======================================================+=================================+
+| `LFE5U85F8C-SDRAM200MHz-USBFS-HDMI800x600x24bpp.bit`_ | `train800x600xrgb24-1280B.raw`_ |
++-------------------------------------------------------+---------------------------------+
 
 Programming the bitfile
 -----------------------
 
-Follow the instruction on https://github.com/emard/ulx3s-bin to upload bitfiles into the kit. Two examples below:
+Follow the instruction on https://github.com/emard/ulx3s-bin to upload bitfiles into the kit. 
+Direct link for :
+- Linux can be found here https://github.com/emard/ulx3s-bin/blob/master/usb-jtag/linux-amd64/ujprog
+- Windows can be found here https://github.com/emard/ulx3s-bin/tree/master/usb-jtag/win64mingw
 
-- **800x600**
+Two examples below:
+
+- **800x600x60**
 
   .. code-block::
 
-        ujprog LFE5U12F6C-SDRAM133MHz-HDMI800x600.bit
+        ujprog LFE5U12F6C-SDRAM133MHz-UART3MBd-HDMI800x600x32bpp.bit
 
-- **1920x1080p30**
+- **2560x1440p30**
 
   .. code-block::
 
-        ujprog LFE5U12F6C-SDRAM133MHz-HDMI800x600.bit
+        ujprog LFE5U12F8C-SDRAM225MHz-USBFS-HDMI1440p30x24bpp.bit
 
-Prepare the software(UN*X only)
--------------------------------
+Prepare the software
+--------------------
 
+- In Windows download and install https://www.mingw-w64.org/downloads/
+  
 - Set the working directory and make programs
   
   Download the code https://github.com/hdl4fpga/hdl4fpga.git, go to directory *./apps* and run:
   
+  - \*I\*X
   .. code-block::
   
       make
