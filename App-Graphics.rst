@@ -103,9 +103,16 @@ Prepare the software
   Download the code https://github.com/hdl4fpga/hdl4fpga.git, go to directory *./apps* and run:
   
   - UN*X
+
   .. code-block::
   
       make
+  
+  - Windows
+  - 
+  .. code-block::
+  
+      mingw32-make
   
 - Upload the pre formatted data image to the kit
   
