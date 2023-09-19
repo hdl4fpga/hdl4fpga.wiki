@@ -96,7 +96,7 @@ Examples below:
 Prepare the software
 --------------------
 
-- In Windows download and install https://www.mingw-w64.org/downloads/
+- Minggw https://www.mingw-w64.org/downloads/ is required to compile the software in Windows
   
 - Set the working directory and make programs
   
@@ -109,25 +109,26 @@ Prepare the software
   
 - Upload the pre formatted data image to the kit
   
+  - Linux
   Set HOST, SPEED and TTY values as desired. No need to do that if your parameters are same as the default values. Default values match to serial port. Use the *export* command to set those that are needed. For exmaple *export TTY=/dev/ttyUSB1* to change the serial port value
   
-  - **HOST** : Hostname of the kit if Internet capable device is available. If it is unset, serial port is used instead. Default value is *unset*.
-  - **TTY**  : Serial port device. Default value */dev/ttyUSB0*.
-  - **SPEED** : Serial port speed. Default value *3MBds*.
+    - **HOST** : Hostname of the kit if Internet capable device is available. If it is unset, serial port is used instead. Default value is *unset*.
+    - **TTY**  : Serial port device. Default value */dev/ttyUSB0*.
+    - **SPEED** : Serial port speed. Default value *3MBds*.
   
-  On directory *./apps*, run the following command according to your choice :
+    On directory *./apps*, run the following command according to your choice :
   
-  - **800x600**
+    - **800x600**
   
-    .. code-block::
+      .. code-block::
   
-        ./scripts/siocomm.sh < train800x600xrgb32-1280B.raw
+          ./scripts/siocomm.sh < train800x600xrgb32-1280B.raw
   
-  - **1080p**
+    - **1440p**
   
-    .. code-block::
+      .. code-block::
   
-        ./scripts/siocomm.sh < train1920x1080xrgb32-1280B.raw
+          ./scripts/siocomm.sh < train2560x1440xrgb24-1280B.raw
   
   This image should be displayed progressively on the monitor : 
   
