@@ -6,6 +6,7 @@
   Preformatted image sample
 
 .. _train800x600xrgb32-1280B.raw:   img/app_graphics/train800x600xrgb32-1280B.raw
+.. _train800x600xrgb24-1280B.raw:   img/app_graphics/train800x600xrgb24-1280B.raw
 .. _train1280x720xrgb32-1280B.raw:  img/app_graphics/train1280x720xrgb32-1280B.raw
 .. _train1920x1080xrgb32-1280B.raw: img/app_graphics/train1920x1080xrgb32-1280B.raw
 .. _train2560x1440xrgb24-1280B.raw: img/app_graphics/train2560x1440xrgb24-1280B.raw
@@ -39,6 +40,7 @@ Download prebuilt bitfile and the corresponding raw image file
 .. _LFE5U12F8C-SDRAM225MHz-UART3MBd-HDMI1440p30x24bpp.bit: bitfiles/LFE5U12F8C-SDRAM225MHz-UART3MBd-HDMI1440p30x24bpp.bit
 .. _LFE5U12F8C-SDRAM225MHz-USBFS-HDMI800x600x24bpp.bit:    bitfiles/LFE5U12F8C-SDRAM225MHz-USBFS-HDMI800x600x24bpp.bit
 .. _LFE5U12F8C-SDRAM225MHz-USBFS-HDMI1440p30x24bpp.bit:    bitfiles/LFE5U12F8C-SDRAM225MHz-USBFS-HDMI1440p30x24bpp.bit
+.. _LFE5U85F8C-SDRAM200MHz-USBFS-HDMI800x600x24bpp.bit:    bitfiles/LFE5U12F8C-SDRAM225MHz-USBFS-HDMI800x600x24bpp.bit
 
 +----------------------------------------------------------+-----------------------------------+
 | 12F UART Bitfile                                         | Raw image                         |
