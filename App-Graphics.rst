@@ -31,8 +31,9 @@ Kits
 ULX3S_
 ------
 
-The Lattice Diamond project to generate the bitfiles for ULX3S can be accessed
-by following the link `here <https://github.com/hdl4fpga/hdl4fpga/tree/dev/boards/ULX3S/diamond>`_.
+The documentation of ULX3S kit can be found at ULX3S_ .The Lattice Diamond
+project to generate the bitfiles for it can be accessed by following the link
+`here <https://github.com/hdl4fpga/hdl4fpga/tree/dev/boards/ULX3S/diamond>`_.
 Prebuilt bitfiles are available below, along with a preformatted raw image
 sample. To monitor the SDRAM clock, test points labeled J2 GN27 and GP27 are
 provided. The labels are indicated on the PCB silkscreen at J2 27. The connector
@@ -81,8 +82,8 @@ clock divided by two.
 | `LFE5U85F8C-SDRAM200MHz-USBFS-HDMI800x600x24bpp.bit`_ | `train800x600xrgb24-1280B.raw`_ |
 +-------------------------------------------------------+---------------------------------+
 
-Computer software
-=================
+Host
+====
 
 U*NIX
 -----
@@ -127,14 +128,14 @@ Upload the image
   Set HOST, SPEED and TTY values to upload the image. If the default values are
   already suitable for your setup, there's no need to change them. Use the
   *export* command to set those that are needed. An example to change the serial
-  port value
+  port value would be:
   
   .. code-block::
 
-    export TTY=/dev/ttyUSB1
+    export TTY=/dev/ttyUSB0
     
   
-  - **HOST**  : Default value is *unset*. UART is used instead If it is unset. Hostname of the kit if Internet capable device is available.
+  - **HOST**  : Default value is *unset*. UART is used instead If it is unset. Hostname of the kit if Ethernet capable device is available.
   - **TTY**   : Default value */dev/ttyUSB0*. Serial port device.
   - **SPEED** : Default value *3MBds*. Serial port speed.
   
@@ -150,7 +151,8 @@ Upload the image
   
   Connect the second USB interface labeled **US2**. A USB device with
   **vendorID=1234** and **productID=abcd** should be listed if the host
-  recognized it. Now, the image can be uploaded following the next command
+  recognized it. Now, the image can be uploaded following the next command. It
+  is recommended to unplug the **US1** USB interface after **US2** was plugged
   
   - 12F 800x600 USB 
   
@@ -171,22 +173,36 @@ Format and upload your own image
     
 - Set the working directory to *./apps* and run according the downloaded bitfile
     
-  - For **800x600**
+  - For 800x600 **32bpp**
     
     .. code-block::
     
         make
-        BSIZE=1280 WIDTH=800 PIXEL=rgb32 ./scripts/img2siofmt.sh < *your_image.fmt* > myimage.raw
+        BSIZE=1280 WIDTH=800 PIXEL=**rgb32** ./scripts/img2siofmt.sh < *your_image.fmt* > myimage.raw
         ./scripts/siocomm.sh < myimage.raw
         
-  - For **1080p**
+  - For 800x600 **24bpp**
     
     .. code-block::
     
         make
-        BSIZE=1280 WIDTH=1920 PIXEL=rgb32 ./scripts/img2siofmt.sh < *your_image.fmt* > myimage.raw
+        BSIZE=1280 WIDTH=1920 PIXEL=**rgb24** ./scripts/img2siofmt.sh < *your_image.fmt* > myimage.raw
         ./scripts/siocomm.sh < myimage.raw
      
+Windows
+=======
+
+- *Windows* can be found here https://github.com/emard/ulx3s-bin/tree/master/usb-jtag/win64mingw
+
+- Minggw https://www.mingw-w64.org/downloads/ is required to compile the software in Windows
+  
+  - Windows
+
+  .. code-block::
+  
+      mingw32-make
+  
+
 Other command's documentation
 =============================
 
@@ -226,17 +242,3 @@ Example :
 
     ./scripts/siocomm.sh < *your_data.raw*
 
-
-Windows
-=======
-
-- *Windows* can be found here https://github.com/emard/ulx3s-bin/tree/master/usb-jtag/win64mingw
-
-- Minggw https://www.mingw-w64.org/downloads/ is required to compile the software in Windows
-  
-  - Windows
-
-  .. code-block::
-  
-      mingw32-make
-  
