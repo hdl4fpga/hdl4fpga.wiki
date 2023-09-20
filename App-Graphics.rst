@@ -162,7 +162,7 @@ Upload the image
   
 The following image should be displayed progressively on the monitor : 
   
-  [[/img/app_graphics/train.jpg|alt=train.jpg]]
+[[/img/app_graphics/train.jpg|alt=train.jpg]]
   
 Format and upload your own image
 --------------------------------
