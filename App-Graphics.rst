@@ -70,16 +70,16 @@ Download prebuilt bitfile and the corresponding raw image file
 | `LFE5U85F8C-SDRAM200MHz-USBFS-HDMI800x600x24bpp.bit`_ | `train800x600xrgb24-1280B.raw`_ |
 +-------------------------------------------------------+---------------------------------+
 
+U*NIX
+=====
+
 Programming the bitfile
 -----------------------
 
-Follow the instruction on https://github.com/emard/ulx3s-bin to upload bitfiles into the kit. 
-Direct link for :
-
-- *Linux* can be found here https://github.com/emard/ulx3s-bin/blob/master/usb-jtag/linux-amd64/ujprog
-- *Windows* can be found here https://github.com/emard/ulx3s-bin/tree/master/usb-jtag/win64mingw
-
-Examples below:
+Follow the instruction on https://github.com/emard/ulx3s-bin to upload bitfiles
+into the kit.  A binary version of *ujprog* for *Linux* can be found here :
+https://github.com/emard/ulx3s-bin/blob/master/usb-jtag/linux-amd64/ujprog.
+Some examples below :
 
 - 12F UART 3000000Bd 800x600x60
 
@@ -93,49 +93,50 @@ Examples below:
 
         ujprog LFE5U12F8C-SDRAM225MHz-USBFS-HDMI1440p30x24bpp.bit
 
-U*NIX
-=====
-
 Prepare the software
 --------------------
 
 - Set the working directory and make programs
   
-  Download the code https://github.com/hdl4fpga/hdl4fpga.git, go to directory *./apps* and run:
+  Download the code https://github.com/hdl4fpga/hdl4fpga.git, change to directory *./apps* and run:
   
   .. code-block::
   
       make
   
-- Upload the pre formatted data image to the kit
+Upload the image
+----------------
   
+- UART bitfile
+
   Set HOST, SPEED and TTY values as desired. No need to do that if your parameters are same as the default values. Default values match to serial port. Use the *export* command to set those that are needed. For exmaple *export TTY=/dev/ttyUSB1* to change the serial port value
   
-    - **HOST**  : Hostname of the kit if Internet capable device is available.
-    If it is unset, serial port is used instead. Default value is *unset*.
-    - **TTY**   : Serial port device. Default value */dev/ttyUSB0*.
-    - **SPEED** : Serial port speed. Default value *3MBds*.
+  - **HOST**  : Hostname of the kit if Internet capable device is available. If it is unset, serial port is used instead. Default value is *unset*.
+  - **TTY**   : Serial port device. Default value */dev/ttyUSB0*.
+  - **SPEED** : Serial port speed. Default value *3MBds*.
   
-    On directory *./apps*, run the following command according to your choice :
+  On directory *./apps*, run the following command according to your choice :
   
-    - 12F UART 3000000Bd 800x600
+  - 12F UART 3000000Bd 800x600
   
-      .. code-block::
+    .. code-block::
   
-          ./scripts/siocomm.sh < train800x600xrgb32-1280B.raw
+        ./scripts/siocomm.sh < train800x600xrgb32-1280B.raw
   
-    - 12F USB 1440p
+- USB bitfile
   
-      .. code-block::
+  - 12F USB 1440p
   
-          ./scripts/siocomm.sh -u 1234.abcd.01 < train2560x1440xrgb24-1280B.raw
+    .. code-block::
   
-  This image should be displayed progressively on the monitor : 
+        ./scripts/siocomm.sh -u 1234.abcd.01 < train2560x1440xrgb24-1280B.raw
+  
+The following image should be displayed progressively on the monitor : 
   
   [[/img/app_graphics/train.jpg|alt=train.jpg]]
   
 Format and upload your own image
-================================
+--------------------------------
   
 - Download and install Imagemagick_
     
@@ -202,6 +203,7 @@ Example :
 Windows
 =======
 
+- *Windows* can be found here https://github.com/emard/ulx3s-bin/tree/master/usb-jtag/win64mingw
 
 - Minggw https://www.mingw-w64.org/downloads/ is required to compile the software in Windows
   
