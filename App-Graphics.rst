@@ -32,7 +32,7 @@ ULX3S_
 ------
 
 The Lattice Diamond project to generate the bitfiles for ULX3S can be accessed
-by following link `here <https://github.com/hdl4fpga/hdl4fpga/tree/dev/boards/ULX3S/diamond>`_.
+by following the link `here <https://github.com/hdl4fpga/hdl4fpga/tree/dev/boards/ULX3S/diamond>`_.
 Prebuilt bitfiles are available below, along with a preformatted raw image
 sample. To monitor the SDRAM clock, test points labeled J2 GN27 and GP27 are
 provided. The labels are indicated on the PCB silkscreen at J2 27. The connector
