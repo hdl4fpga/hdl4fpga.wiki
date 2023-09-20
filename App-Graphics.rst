@@ -82,8 +82,8 @@ clock divided by two.
 | `LFE5U85F8C-SDRAM200MHz-USBFS-HDMI800x600x24bpp.bit`_ | `train800x600xrgb24-1280B.raw`_ |
 +-------------------------------------------------------+---------------------------------+
 
-U*NIX
-=====
+U*NIX and Linux
+===============
 
 Programming the bitfile
 -----------------------
