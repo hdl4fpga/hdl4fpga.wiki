@@ -93,49 +93,42 @@ Examples below:
 
         ujprog LFE5U12F8C-SDRAM225MHz-USBFS-HDMI1440p30x24bpp.bit
 
+U*NIX
+=====
+
 Prepare the software
 --------------------
 
-- Minggw https://www.mingw-w64.org/downloads/ is required to compile the software in Windows
-  
 - Set the working directory and make programs
   
   Download the code https://github.com/hdl4fpga/hdl4fpga.git, go to directory *./apps* and run:
   
-  - UN*X
-
   .. code-block::
   
       make
   
-  - Windows
-
-  .. code-block::
-  
-      mingw32-make
-  
 - Upload the pre formatted data image to the kit
   
-  - Linux
   Set HOST, SPEED and TTY values as desired. No need to do that if your parameters are same as the default values. Default values match to serial port. Use the *export* command to set those that are needed. For exmaple *export TTY=/dev/ttyUSB1* to change the serial port value
   
-    - **HOST** : Hostname of the kit if Internet capable device is available. If it is unset, serial port is used instead. Default value is *unset*.
-    - **TTY**  : Serial port device. Default value */dev/ttyUSB0*.
+    - **HOST**  : Hostname of the kit if Internet capable device is available.
+    If it is unset, serial port is used instead. Default value is *unset*.
+    - **TTY**   : Serial port device. Default value */dev/ttyUSB0*.
     - **SPEED** : Serial port speed. Default value *3MBds*.
   
     On directory *./apps*, run the following command according to your choice :
   
-    - **800x600**
+    - 12F UART 3000000Bd 800x600
   
       .. code-block::
   
           ./scripts/siocomm.sh < train800x600xrgb32-1280B.raw
   
-    - **1440p**
+    - 12F USB 1440p
   
       .. code-block::
   
-          ./scripts/siocomm.sh < train2560x1440xrgb24-1280B.raw
+          ./scripts/siocomm.sh -u 1234.abcd.01 < train2560x1440xrgb24-1280B.raw
   
   This image should be displayed progressively on the monitor : 
   
@@ -204,3 +197,17 @@ Example :
 .. code-block::
 
     ./scripts/siocomm.sh < *your_data.raw*
+
+
+Windows
+=======
+
+
+- Minggw https://www.mingw-w64.org/downloads/ is required to compile the software in Windows
+  
+  - Windows
+
+  .. code-block::
+  
+      mingw32-make
+  
