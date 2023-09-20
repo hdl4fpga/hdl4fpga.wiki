@@ -17,7 +17,7 @@
 Description
 ===========
 
-Graphics displays an image on the kit's DRAM to its HDMI. The image is stored
+Graphics displays an image stored in the kit's DRAM to its HDMI. The image is stored
 through **SIO**, the serial input/output interface with error control. 
 
 ULX3S_ kit
