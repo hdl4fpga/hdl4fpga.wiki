@@ -17,20 +17,28 @@
 Description
 ===========
 
-Graphics displays an image stored in the kit's DRAM. The image is sent
-through the UART or USB interface.
+Graphics is a FPGA  application designed to showcase the capabilities of the
+core library by displaying an image stored in the kit's DRAM through the HDMI
+interface. The image is transmitted to the kit from a computer via one of the
+communication interface available. Those are Ethernet, UART, or USB. The primary
+objective of this application is to illustrate the utilization of multiple core
+components, including but not limited to the DDR controller, DMA, DVI, Ethernet,
+USB, and UART, in a cohesive and integrated manner.
 
-ULX3S_ kit
-==========
+Kits
+====
 
-The Lattice Diamond project can be found `here
-<https://github.com/hdl4fpga/hdl4fpga/tree/dev/boards/ULX3S/diamond>`_. Prebuilt
-bitfiles are below along with preformatted raw image sample. **SDRAM clock
-divided by two** is monitored on J2 GN27 and GP27 PCB silkscreen **J2 27**.
-Connector pins are J2:35 and J2:36 respectively 
+ULX3S_
+------
 
-Download prebuilt bitfile and the corresponding raw image file
---------------------------------------------------------------
+The Lattice Diamond project to generate the bitfiles can be accessed by
+following link `here <https://github.com/hdl4fpga/hdl4fpga/tree/dev/boards/ULX3S/diamond>`_.
+Prebuilt bitfiles are available below, along with a preformatted raw image
+sample. To monitor the SDRAM clock, test points labeled J2 GN27 and GP27 are
+provided. The labels are indicated on the PCB silkscreen at J2 27. The
+connector pins associated with these test points are J2:35 and J2:36,
+respectively. Note that the signal frequency that can be measured on the
+test points is the DRAM clock divided by two.
 
 .. _LFE5U12F6C-SDRAM133MHz-UART3MBd-HDMI800x600x32bpp.bit: bitfiles/LFE5U12F6C-SDRAM133MHz-UART3MBd-HDMI800x600x32bpp.bit
 .. _LFE5U12F6C-SDRAM166MHz-UART3MBd-HDMI720px32bpp.bit:    bitfiles/LFE5U12F6C-SDRAM166MHz-UART3MBd-HDMI720px32bpp.bit
@@ -73,35 +81,39 @@ Download prebuilt bitfile and the corresponding raw image file
 | `LFE5U85F8C-SDRAM200MHz-USBFS-HDMI800x600x24bpp.bit`_ | `train800x600xrgb24-1280B.raw`_ |
 +-------------------------------------------------------+---------------------------------+
 
+Computer software
+=================
+
 U*NIX
-=====
+-----
 
 Programming the bitfile
 -----------------------
 
 Follow the instruction on https://github.com/emard/ulx3s-bin to upload bitfiles
-into the kit.  A binary version of *ujprog* for *Linux* can be found here :
-https://github.com/emard/ulx3s-bin/blob/master/usb-jtag/linux-amd64/ujprog.
-Some examples below :
+into the kit.  For Linux users, a binary version of *ujprog* can be found at
+this `location <https://github.com/emard/ulx3s-bin/blob/master/usb-jtag/linux-amd64/ujprog>`_.
+Once the kit is connected to the computer through the USB interface labeled US1,
+you can proceed with the bitfile upload
 
-- 12F UART 3000000Bd 800x600x60
+- 12F  800x600 UART 3MBd
 
   .. code-block::
 
         ujprog LFE5U12F6C-SDRAM133MHz-UART3MBd-HDMI800x600x32bpp.bit
 
-- 12F USB 2560x1440p30
+- 12F 800x600 USB 
 
   .. code-block::
 
-        ujprog LFE5U12F8C-SDRAM225MHz-USBFS-HDMI1440p30x24bpp.bit
+        ujprog LFE5U12F8C-SDRAM225MHz-USBFS-HDMI800x600x24bpp.bit
 
 Prepare the software
 --------------------
 
 - Set the working directory and make programs
   
-  Download the code https://github.com/hdl4fpga/hdl4fpga.git, change to directory *./apps* and run:
+  Download the code https://github.com/hdl4fpga/hdl4fpga.git, change to the *<repository directory>/apps* and run:
   
   .. code-block::
   
@@ -112,27 +124,39 @@ Upload the image
   
 - UART bitfile
 
-  Set HOST, SPEED and TTY values as desired. No need to do that if your parameters are same as the default values. Default values match to serial port. Use the *export* command to set those that are needed. For exmaple *export TTY=/dev/ttyUSB1* to change the serial port value
+  Set HOST, SPEED and TTY values to upload the image. If the default values are
+  already suitable for your setup, there's no need to change them. Use the
+  *export* command to set those that are needed. An example to change the serial
+  port value
   
-  - **HOST**  : Hostname of the kit if Internet capable device is available. If it is unset, serial port is used instead. Default value is *unset*.
-  - **TTY**   : Serial port device. Default value */dev/ttyUSB0*.
-  - **SPEED** : Serial port speed. Default value *3MBds*.
+  .. code-block::
+
+    export TTY=/dev/ttyUSB1
+    
+  
+  - **HOST**  : Default value is *unset*. UART is used instead If it is unset. Hostname of the kit if Internet capable device is available.
+  - **TTY**   : Default value */dev/ttyUSB0*. Serial port device.
+  - **SPEED** : Default value *3MBds*. Serial port speed.
   
   On directory *./apps*, run the following command according to your choice :
   
-  - 12F UART 3000000Bd 800x600
+  - 12F 800x600 UART 3MBd
   
     .. code-block::
   
-        ./scripts/siocomm.sh < train800x600xrgb32-1280B.raw
+      ./scripts/siocomm.sh < train800x600xrgb32-1280B.raw
   
 - USB bitfile
   
-  - 12F USB 1440p
+  Connect the second USB interface labeled **US2**. A USB device with
+  **vendorID=1234** and **productID=abcd** should be listed if the host
+  recognized it. Now, the image can be uploaded following the next command
+  
+  - 12F 800x600 USB 
   
     .. code-block::
   
-        ./scripts/siocomm.sh -u 1234.abcd.01 < train2560x1440xrgb24-1280B.raw
+      ./scripts/siocomm.sh -u 1234.abcd.01 < train800x600xrgb24-1280B.raw
   
 The following image should be displayed progressively on the monitor : 
   
