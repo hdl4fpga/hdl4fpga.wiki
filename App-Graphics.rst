@@ -135,9 +135,10 @@ Upload the image
     export TTY=/dev/ttyUSB0
     
   
-  - **HOST**  : Default value is *unset*. UART is used instead If it is unset. Hostname of the kit if Ethernet capable device is available.
-  - **TTY**   : Default value */dev/ttyUSB0*. Serial port device.
-  - **SPEED** : Default value *3MBds*. Serial port speed.
+  - **HOST**   : Default value is *unset*. UART is used instead If it is unset. Hostname of the kit if Ethernet capable device is available.
+  - **TTY**    : Default value */dev/ttyUSB0*. Serial port device.
+  - **SPEED**  : Default value *3MBds*. Serial port speed.
+  - **USBDEV** : Default value is *unset*. USB device
   
   On directory *./apps*, run the following command according to your choice :
   
@@ -158,7 +159,7 @@ Upload the image
   
     .. code-block::
   
-      ./scripts/siocomm.sh -u 1234.abcd.01 < train800x600xrgb24-1280B.raw
+      USBDEV="1234:abcd.01" ./scripts/siocomm.sh < train800x600xrgb24-1280B.raw
   
 The following image should be displayed progressively on the monitor : 
   
@@ -192,17 +193,70 @@ Format and upload your own image
 Windows
 =======
 
-- *Windows* can be found here https://github.com/emard/ulx3s-bin/tree/master/usb-jtag/win64mingw
+Programming the bitfile
+-----------------------
 
-- Minggw https://www.mingw-w64.org/downloads/ is required to compile the software in Windows
+Follow the instruction on https://github.com/emard/ulx3s-bin to upload bitfiles
+into the kit. A binary version of *ujprog* for Windows can be found at
+https://github.com/emard/ulx3s-bin/tree/master/usb-jtag/win64mingw.
+Once the kit is connected to the computer through the USB interface labeled US1,
+you can proceed with the bitfile upload
+
+- 12F  800x600 UART 3MBd
+
+  .. code-block::
+
+        ujprog LFE5U12F6C-SDRAM133MHz-UART3MBd-HDMI800x600x32bpp.bit
+
+- 12F 800x600 USB 
+
+  .. code-block::
+
+        ujprog LFE5U12F8C-SDRAM225MHz-USBFS-HDMI800x600x24bpp.bit
+
+Prepare the software
+--------------------
+- The development kit `mingw-w64 <https://www.mingw-w64.org/>`_ is required to
+  compile the software. Follow the instruction there to install it.
+
+- Set the working directory and make programs
   
-  - Windows
-
+  Download the code https://github.com/hdl4fpga/hdl4fpga.git, change to the *<repository directory>/apps* and run:
+  
   .. code-block::
   
       mingw32-make
-  
 
+Upload the image
+----------------
+  
+- UART bitfile
+
+  On directory *./apps*, run the following command according to your choice :
+  
+  - 12F 800x600 UART 3MBd
+  
+    .. code-block::
+  
+      ./scripts/siocomm.ps1 -tty COM3 -speed 3000000 -file train800x600xrgb32-1280B.raw
+  
+- USB bitfile
+  
+  Connect the second USB interface labeled **US2**. A USB device with
+  **vendorID=1234** and **productID=abcd** should be listed if the host
+  recognized it. Now, the image can be uploaded following the next command. It
+  is recommended to unplug the **US1** USB interface after **US2** was plugged
+  
+  - 12F 800x600 USB 
+  
+    .. code-block::
+  
+      ./scripts/siocomm.ps1 -usbdev 1234:abcd.01 -file train800x600xrgb32-1280B.raw
+  
+The following image should be displayed progressively on the monitor : 
+  
+[[/img/app_graphics/train.jpg|alt=train.jpg]]
+  
 Other command's documentation
 =============================
 
