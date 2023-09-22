@@ -193,14 +193,14 @@ Other command's documentation
   It uses Imagemagick_ to convert an image to raw data format that is required
   by the application. WIDTH, PIXEL, WSIZE and BSIZE are parameters that can be
   set. Their default values match to ULX3S_. Image is read from standard input
-  and processed data is written to standard output
-
+  and processed data is written to standard output.
+  
   - **WIDTH** : Image width size. Default value 800
   - **PIXEL** : Pixel format. values : [ rgb565, rgb32, rgb24 ]. Default value rgb565
   - **WSIZE** : Memory transfer word size. Default value 16 bits
   - **BSIZE** : Block transfer size. Default value 4KB.
 
-	Example :
+  Example :
 
 	.. code-block::
 
@@ -216,7 +216,7 @@ Other command's documentation
   - **TTY**   : Serial port device. Default value */dev/ttyUSB0*.
   - **SPEED** : Serial port speed. Default value *3MBds*.
 
-	Example :
+  Example :
 
 	.. code-block::
 
@@ -250,63 +250,63 @@ Prepare the software
 --------------------
 
 - The `mingw-w64 <https://www.mingw-w64.org/>`_ development kit is required to
-	compile the tools. Download and install a posix release 
-	https://github.com/niXman/mingw-builds-binaries/releases
+  compile the tools. Download and install a posix release 
+  https://github.com/niXman/mingw-builds-binaries/releases
 
 - Set the working directory and make programs
 	
-	Download the repository code at https://github.com/hdl4fpga/hdl4fpga.git, change to the *<repository directory>/apps* and run:
+  Download the repository code at https://github.com/hdl4fpga/hdl4fpga.git, change to the *<repository directory>/apps* and run:
 	
-	On directory *<repository>/apps*, open a **CMD** windows and run the following
-	command.
+  On directory *<repository>/apps*, open a **CMD** windows and run the following
+  command.
 
 	.. code-block::
 	
-			mingw32-make
+		mingw32-make
 
-	**It is important to open a CMD command line as it is essential to use
-	standard input/output redirect and command pipes**
+  **It is important to open a CMD command line as it is essential to use
+  *standard input/output redirect and command pipes**
 
 Upload the image
 ----------------
 	
 - UART bitfile
 
-	Set *host, speed and tty* values to upload the image. If the default values are
-	already suitable for your setup, there's no need to change them. Use the
-	*export* command to set those that are needed. An example to change the serial
-	port value would be:
+  Set *host, speed and tty* values to upload the image. If the default values are
+  already suitable for your setup, there's no need to change them. Use the
+  *export* command to set those that are needed. An example to change the serial
+  port value would be:
+
+  .. code-block::
+
+  set tty=COM3
+  	
+  - **host**   : Default value is *unset*. UART is used instead If it is unset. Hostname of the kit if Ethernet capable device is available.
+  - **tty**    : Default value */dev/ttyUSB0*. Serial port device.
+  - **speed**  : Default value *3MBds*. Serial port speed.
+  - **usbdev** : Default value is *unset*. USB device
+
+
+  - 12F 800x600 UART 3MBd
 	
 	.. code-block::
-
-		set tty=COM3
 	
-	- **host**   : Default value is *unset*. UART is used instead If it is unset. Hostname of the kit if Ethernet capable device is available.
-	- **tty**    : Default value */dev/ttyUSB0*. Serial port device.
-	- **speed**  : Default value *3MBds*. Serial port speed.
-	- **usbdev** : Default value is *unset*. USB device
-
-
-	- 12F 800x600 UART 3MBd
-	
-		.. code-block::
-	
-			./scripts/siocomm.bat < train800x600xrgb32-1280B.raw
+		./scripts/siocomm.bat < train800x600xrgb32-1280B.raw
 	
 
 - USB bitfile
 	
-	Connect the second USB interface labeled **US2**. A USB device with
-	**vendorID=1234** and **productID=abcd** should be listed if the host
-	recognized it. Now, the image can be uploaded following the next command. It
-	is recommended to unplug the **US1** USB interface after **US2** was plugged
-	
-	- 12F 800x600 USB 
-	
-		.. code-block::
-	
-			set usbdev=1234:abcd.01 & ./scripts/siocomm.bat < train800x600xrgb24-1280B.raw
-	
+  Connect the second USB interface labeled **US2**. A USB device with
+  **vendorID=1234** and **productID=abcd** should be listed if the host
+  recognized it. Now, the image can be uploaded following the next command. It
+  is recommended to unplug the **US1** USB interface after **US2** was plugged
+  	
+  - 12F 800x600 USB 
+  	
+  .. code-block::
+  	
+		set usbdev=1234:abcd.01 & ./scripts/siocomm.bat < train800x600xrgb24-1280B.raw
+  	
 The following image should be displayed progressively on the monitor : 
 	
 [[/img/app_graphics/train.jpg|alt=train.jpg]]
@@ -320,55 +320,55 @@ Format and upload your own image
 		
 - Set the working directory to *./apps* and run according the downloaded bitfile
 		
-	- For 800x600 **32bpp**
+- For 800x600 **32bpp**
 		
-		.. code-block::
+	.. code-block::
 		
-				make
-				set bsize=1280 & set width=800 & set pixel=**rgb32** ./scripts/img2siofmt.bat < *your_image.fmt* > myimage.raw
-				./scripts/siocomm.bat < myimage.raw
+			make
+			set bsize=1280 & set width=800 & set pixel=**rgb32** ./scripts/img2siofmt.bat < *your_image.fmt* > myimage.raw
+			./scripts/siocomm.bat < myimage.raw
 				
-	- For 800x600 **24bpp**
+- For 800x600 **24bpp**
 		
-		.. code-block::
+	.. code-block::
 		
-				make
-				set bsize=1280 & set width=800 & set pixel=**rgb24** ./scripts/img2siofmt.sh < *your_image.fmt* > myimage.raw
-				./scripts/siocomm.bat < myimage.raw
+		make
+		set bsize=1280 & set width=800 & set pixel=**rgb24** ./scripts/img2siofmt.sh < *your_image.fmt* > myimage.raw
+		./scripts/siocomm.bat < myimage.raw
 		 
 Other command's documentation
 -----------------------------
 
 - scripts/img2siofmt.bat
 
-	It uses Imagemagick_ to convert an image to raw data format that is required
-	by the application. *width*, *pixel*, *wsize* and *bsize* are parameters that can be
-	set. Their default values match to ULX3S_. Image is read from standard input
-	and processed data is written to standard output
+  It uses Imagemagick_ to convert an image to raw data format that is required
+  by the application. *width*, *pixel*, *wsize* and *bsize* are parameters that can be
+  set. Their default values match to ULX3S_. Image is read from standard input
+  and processed data is written to standard output
 
-	- **width** : Image width size. Default value 800
-	- **pixel** : Pixel format. values : [ rgb565, rgb32, rgb24 ]. Default value rgb565
-	- **wsize** : Memory transfer word size. Default value 16 bits
-	- **bsize** : Block transfer size. Default value 4KB.
+  - **width** : Image width size. Default value 800
+  - **pixel** : Pixel format. values : [ rgb565, rgb32, rgb24 ]. Default value rgb565
+  - **wsize** : Memory transfer word size. Default value 16 bits
+  - **bsize** : Block transfer size. Default value 4KB.
 
-	Example :
+  Example :
 
 	.. code-block::
 
-			./scripts/img2siofmt.sh < *your_image.ext* > *your_data.raw*
+		./scripts/img2siofmt.sh < *your_image.ext* > *your_data.raw*
 
 - scripts/siocomm.sh
 
-	Send formatted data to the kit. *HOST*, *SPEED* and *TTY* can be set as desired.
-	Their default match for serial port. Data is read from standard input and sent
-	to the communication port.
+  Send formatted data to the kit. *HOST*, *SPEED* and *TTY* can be set as desired.
+  Their default match for serial port. Data is read from standard input and sent
+  to the communication port.
 
-	- **host**  : kit's hostname, if an internet capable interface is available. if it is unset, serial port will be used instead. default value is *unset*.
-	- **tty**   : serial port device. default value */dev/ttyusb0*.
-	- **speed** : Serial port speed. Default value *3MBds*.
+  - **host**  : kit's hostname, if an internet capable interface is available. if it is unset, serial port will be used instead. default value is *unset*.
+  - **tty**   : serial port device. default value */dev/ttyusb0*.
+  - **speed** : Serial port speed. Default value *3MBds*.
 
-	Example :
+  Example :
 
 	.. code-block::
 
-			./scripts/siocomm.sh < *your_data.raw*
+		./scripts/siocomm.sh < *your_data.raw*
