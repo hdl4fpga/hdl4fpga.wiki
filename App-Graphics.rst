@@ -255,10 +255,9 @@ Prepare the software
 
 - Set the working directory and make programs
   
-  Download the repository code at https://github.com/hdl4fpga/hdl4fpga.git, change to the *<repository directory>/apps* and run:
-  
-  On directory *<repository>/apps*, open a **CMD** windows and run the following
-  command.
+  Download the repository code at https://github.com/hdl4fpga/hdl4fpga.git,
+  change to the *<repository directory>/apps* and open a **CMD** windows and run
+  the following command.
 
   .. code-block::
   
