@@ -179,11 +179,11 @@ Format and upload your own image
         
 - For 800x600 **24bpp**
     
- .. code-block::
+  .. code-block::
  
-  make
-  BSIZE=1280 WIDTH=800 PIXEL=**rgb24** ./scripts/img2siofmt.sh < *your_image.fmt* > myimage.raw
-  ./scripts/siocomm.sh < myimage.raw
+    make
+    BSIZE=1280 WIDTH=800 PIXEL=**rgb24** ./scripts/img2siofmt.sh < *your_image.fmt* > myimage.raw
+    ./scripts/siocomm.sh < myimage.raw
      
 Other command's documentation
 -----------------------------
