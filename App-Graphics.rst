@@ -264,8 +264,8 @@ Prepare the software
 - Install `libusb <https://libusb.info/>`_ 
 
   - Download `libusb <https://libusb.info/>`_  windows binaries
-  - Extract files and change directory <libusb binary>/libusb-MinGW-x64
-  - Copy *include* and *lib* to *<hdl4fpga repository>/apps*
+  - Extract the content and change to <libusb binary>/libusb-MinGW-x64 folder
+  - Copy *include* and *lib* to *<hdl4fpga repository>/apps* folder
 
 - Install libusb drivers
 
@@ -338,7 +338,7 @@ Format and upload your own image
     
   Imagemagick_ is required by the scripts to convert *your_image.your_format* to a WIDTHxHEIGHT RGB888.
     
-- Set the working directory to *./apps* and run according the downloaded bitfile
+- Set the working folder to *./apps* and run according the downloaded bitfile
     
 - For 800x600 **32bpp**
     
