@@ -257,13 +257,25 @@ Prepare the software
   https://github.com/niXman/mingw-builds-binaries/releases
 
 - Download the repository code
+
   - Download the repository code at https://github.com/hdl4fpga/hdl4fpga.git
   - Change to the *<hdl4fpga repository>/apps* open a **CMD** windows 
 
 - Install `libusb <https://libusb.info/>`_ 
+
   - Download `libusb <https://libusb.info/>`_  windows binaries
   - Extract files and change directory <libusb binary>/libusb-MinGW-x64
   - Copy *include* and *lib* to *<hdl4fpga repository>/apps*
+
+- Install libusb drivers
+
+  - Download the Zadig USB driver installation from https://zadig.akeo.ie
+  - Select device according to next image
+  - Check number are same that those in blue circle
+  - Select the driver that is in the red circle
+  - Select install driver
+
+[[/img/zadig.png|alt=zadig.png]]
 
 - Make programs
 
