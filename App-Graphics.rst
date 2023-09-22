@@ -284,10 +284,11 @@ Upload the image
   *export* command to set those that are needed. An example to change the serial
   port value would be:
 
-.. code-block::
-
-  set tty=COM3
+  .. code-block::
+  
+    set tty=COM3
     
+
   - **host**   : Default value is *unset*. UART is used instead If it is unset. Hostname of the kit if Ethernet capable device is available.
   - **tty**    : Default value */dev/ttyUSB0*. Serial port device.
   - **speed**  : Default value *3MBds*. Serial port speed.
