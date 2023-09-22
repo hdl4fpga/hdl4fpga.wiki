@@ -365,7 +365,7 @@ Other command's documentation
   to the communication port.
 
   - **host**  : kit's hostname, if an internet capable interface is available. if it is unset, serial port will be used instead. default value is *unset*.
-  - **tty**   : serial port device. default value */dev/ttyusb0*.
+  - **tty**   : serial port device. default value *COM3*.
   - **speed** : Serial port speed. Default value *3MBds*.
 
   Example :
