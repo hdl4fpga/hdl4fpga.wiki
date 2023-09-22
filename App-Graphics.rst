@@ -295,6 +295,7 @@ Upload the image
   - **usbdev** : Default value is *unset*. USB device
 
 
+
   - 12F 800x600 UART 3MBd
   
   .. code-block::
