@@ -114,9 +114,9 @@ Prepare the software
   - Change to the *<repository directory>/apps*
   - Run
   
-   .. code-block::
+  .. code-block::
   
-     make
+    make
   
 Upload the image
 ----------------
