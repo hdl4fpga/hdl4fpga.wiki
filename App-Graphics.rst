@@ -302,7 +302,7 @@ Upload the image
     
 
   - **host**   : Default value is *unset*. UART is used instead If it is unset. Hostname of the kit if Ethernet capable device is available.
-  - **tty**    : Default value */dev/ttyUSB0*. Serial port device.
+  - **tty**    : Default value *COM3*. Serial port device.
   - **speed**  : Default value *3MBds*. Serial port speed.
   - **usbdev** : Default value is *unset*. USB device
 
