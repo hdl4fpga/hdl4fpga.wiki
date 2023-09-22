@@ -108,10 +108,11 @@ you can proceed with the bitfile upload
 Prepare the software
 --------------------
 
-- Download the repository code and make programs
+- Download the hdl4fpga repository code and make programs
 
+  - Install `libusb <https://libusb.info/>`_ if it hasn't been installed on the system
   - Download the repository code https://github.com/hdl4fpga/hdl4fpga.git
-  - Change to the *<repository directory>/apps*
+  - Change to the *<hdl4fpga repository >/apps* directory
   - Run
   
   .. code-block::
@@ -252,21 +253,25 @@ Prepare the software
 --------------------
 
 - The `mingw-w64 <https://www.mingw-w64.org/>`_ development kit is required to
-  compile the tools. Download and install a posix release 
+  compile the tools. Download and install a POSIX binary 
   https://github.com/niXman/mingw-builds-binaries/releases
 
-- Download the repository code and make programs
-  
+- Download the repository code
   - Download the repository code at https://github.com/hdl4fpga/hdl4fpga.git
-  - Change to the *<repository directory>/apps* open a **CMD** windows 
-  - Run the following command.
+  - Change to the *<hdl4fpga repository>/apps* open a **CMD** windows 
 
-  .. code-block::
+- Install `libusb <https://libusb.info/>`_ 
+  - Download `libusb <https://libusb.info/>`_  windows binaries
+  - Extract files and change directory <libusb binary>/libusb-MinGW-x64
+  - Copy *include* and *lib* to *<hdl4fpga repository>/apps*
+
+- Make programs
+
+ .. code-block::
   
-    mingw32-make
+  mingw32-make
 
-  **It is important to open a CMD command line as it is essential to use
-  standard input/output redirect and command pipes**
+**It is important to open a CMD command line as it is essential to use standard input/output redirect and command pipes**
 
 Upload the image
 ----------------
