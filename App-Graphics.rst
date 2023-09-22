@@ -112,11 +112,11 @@ Prepare the software
 
   - Download the repository code https://github.com/hdl4fpga/hdl4fpga.git
   - Change to the *<repository directory>/apps*
-  - Run:
+  - Run
   
-    .. code-block::
+   .. code-block::
   
-      make
+     make
   
 Upload the image
 ----------------
@@ -261,9 +261,9 @@ Prepare the software
   - Change to the *<repository directory>/apps* open a **CMD** windows 
   - Run the following command.
 
-    .. code-block::
+   .. code-block::
   
-      mingw32-make
+    mingw32-make
 
   **It is important to open a CMD command line as it is essential to use
   standard input/output redirect and command pipes**
