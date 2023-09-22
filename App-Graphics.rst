@@ -3,7 +3,7 @@
 .. _hdl4fpga: https://github.com/hdl4fpga/hdl4fpga
 
 ..
-	Preformatted image sample
+  Preformatted image sample
 
 .. _train800x600xrgb32-1280B.raw:   img/app_graphics/train800x600xrgb32-1280B.raw
 .. _train800x600xrgb24-1280B.raw:   img/app_graphics/train800x600xrgb24-1280B.raw
@@ -12,7 +12,7 @@
 .. _train2560x1440xrgb24-1280B.raw: img/app_graphics/train2560x1440xrgb24-1280B.raw
 
 .. contents:: 
-	 :depth: 2
+   :depth: 2
 
 Description
 ===========
@@ -95,15 +95,15 @@ you can proceed with the bitfile upload
 
 - 12F  800x600 UART 3MBd
 
-	.. code-block::
+  .. code-block::
 
-		ujprog LFE5U12F6C-SDRAM133MHz-UART3MBd-HDMI800x600x32bpp.bit
+    ujprog LFE5U12F6C-SDRAM133MHz-UART3MBd-HDMI800x600x32bpp.bit
 
 - 12F 800x600 USB 
 
-	.. code-block::
+  .. code-block::
 
-		ujprog LFE5U12F8C-SDRAM225MHz-USBFS-HDMI800x600x24bpp.bit
+    ujprog LFE5U12F8C-SDRAM225MHz-USBFS-HDMI800x600x24bpp.bit
 
 Prepare the software
 --------------------
@@ -111,14 +111,14 @@ Prepare the software
 - Set the working directory and make programs
 
   Download the repository code https://github.com/hdl4fpga/hdl4fpga.git, change to the *<repository directory>/apps* and run:
-	
-	.. code-block::
-	
-		make
-	
+  
+  .. code-block::
+  
+    make
+  
 Upload the image
 ----------------
-	
+  
 - UART bitfile
 
   Set HOST, SPEED and TTY values to upload the image. If the default values are
@@ -126,65 +126,65 @@ Upload the image
   *export* command to set those that are needed. An example to change the serial
   port value would be:
 
-		.. code-block::
+    .. code-block::
 
-			export TTY=/dev/ttyUSB0
-	
+      export TTY=/dev/ttyUSB0
+  
   - **HOST**   : Default value is *unset*. UART is used instead If it is unset. Hostname of the kit if Ethernet capable device is available.
   - **TTY**    : Default value */dev/ttyUSB0*. Serial port device.
   - **SPEED**  : Default value *3MBds*. Serial port speed.
   - **USBDEV** : Default value is *unset*. USB device
 
   On directory *<repository>/apps*, run the following command according to your choice :
-  	
+    
   - 12F 800x600 UART 3MBd
-  	
-  		.. code-block::
-  	
-  			./scripts/siocomm.sh < train800x600xrgb32-1280B.raw
-  	
+    
+      .. code-block::
+    
+        ./scripts/siocomm.sh < train800x600xrgb32-1280B.raw
+    
 - USB bitfile
-	
-	Connect the second USB interface labeled **US2**. A USB device with
-	**vendorID=1234** and **productID=abcd** should be listed if the host
-	recognized it. Now, the image can be uploaded following the next command. It
-	is recommended to unplug the **US1** USB interface after **US2** was plugged
+  
+  Connect the second USB interface labeled **US2**. A USB device with
+  **vendorID=1234** and **productID=abcd** should be listed if the host
+  recognized it. Now, the image can be uploaded following the next command. It
+  is recommended to unplug the **US1** USB interface after **US2** was plugged
 
   - 12F 800x600 USB 
-	
-		.. code-block::
+  
+    .. code-block::
 
-			USBDEV="1234:abcd.01" ./scripts/siocomm.sh < train800x600xrgb24-1280B.raw
-	
+      USBDEV="1234:abcd.01" ./scripts/siocomm.sh < train800x600xrgb24-1280B.raw
+  
 The following image should be displayed progressively on the monitor : 
-	
+  
 [[/img/app_graphics/train.jpg|alt=train.jpg]]
-	
+  
 Format and upload your own image
 --------------------------------
-	
+  
 - Download and install Imagemagick_
-		
+    
   Imagemagick_ is required by the scripts to convert *your_image.your_format* to a WIDTHxHEIGHT RGB888.
-		
+    
 - Set the working directory to *./apps* and run according the downloaded bitfile
-		
+    
 - For 800x600 **32bpp**
-		
-	.. code-block::
-		
-		make
-		BSIZE=1280 WIDTH=800 PIXEL=**rgb32** ./scripts/img2siofmt.sh < *your_image.fmt* > myimage.raw
-		./scripts/siocomm.sh < myimage.raw
-				
+    
+  .. code-block::
+  
+    make
+    BSIZE=1280 WIDTH=800 PIXEL=**rgb32** ./scripts/img2siofmt.sh < *your_image.fmt* > myimage.raw
+    ./scripts/siocomm.sh < myimage.raw
+        
 - For 800x600 **24bpp**
-		
-	.. code-block::
-	
-			make
-			BSIZE=1280 WIDTH=800 PIXEL=**rgb24** ./scripts/img2siofmt.sh < *your_image.fmt* > myimage.raw
-			./scripts/siocomm.sh < myimage.raw
-		 
+    
+ .. code-block::
+ 
+    make
+    BSIZE=1280 WIDTH=800 PIXEL=**rgb24** ./scripts/img2siofmt.sh < *your_image.fmt* > myimage.raw
+    ./scripts/siocomm.sh < myimage.raw
+     
 Other command's documentation
 -----------------------------
 
@@ -202,9 +202,9 @@ Other command's documentation
 
   Example :
 
-	.. code-block::
+  .. code-block::
 
-			./scripts/img2siofmt.sh < *your_image.ext* > *your_data.raw*
+      ./scripts/img2siofmt.sh < *your_image.ext* > *your_data.raw*
 
 - scripts/siocomm.sh
 
@@ -218,9 +218,9 @@ Other command's documentation
 
   Example :
 
-	.. code-block::
+  .. code-block::
 
-			./scripts/siocomm.sh < *your_data.raw*
+      ./scripts/siocomm.sh < *your_data.raw*
 
 Windows
 =======
@@ -236,15 +236,15 @@ you can proceed with the bitfile upload
 
 - 12F  800x600 UART 3MBd
 
-	.. code-block::
+  .. code-block::
 
-				ujprog LFE5U12F6C-SDRAM133MHz-UART3MBd-HDMI800x600x32bpp.bit
+        ujprog LFE5U12F6C-SDRAM133MHz-UART3MBd-HDMI800x600x32bpp.bit
 
 - 12F 800x600 USB 
 
-	.. code-block::
+  .. code-block::
 
-				ujprog LFE5U12F8C-SDRAM225MHz-USBFS-HDMI800x600x24bpp.bit
+        ujprog LFE5U12F8C-SDRAM225MHz-USBFS-HDMI800x600x24bpp.bit
 
 Prepare the software
 --------------------
@@ -254,22 +254,22 @@ Prepare the software
   https://github.com/niXman/mingw-builds-binaries/releases
 
 - Set the working directory and make programs
-	
+  
   Download the repository code at https://github.com/hdl4fpga/hdl4fpga.git, change to the *<repository directory>/apps* and run:
-	
+  
   On directory *<repository>/apps*, open a **CMD** windows and run the following
   command.
 
-	.. code-block::
-	
-		mingw32-make
+  .. code-block::
+  
+    mingw32-make
 
   **It is important to open a CMD command line as it is essential to use
   *standard input/output redirect and command pipes**
 
 Upload the image
 ----------------
-	
+  
 - UART bitfile
 
   Set *host, speed and tty* values to upload the image. If the default values are
@@ -280,7 +280,7 @@ Upload the image
   .. code-block::
 
   set tty=COM3
-  	
+    
   - **host**   : Default value is *unset*. UART is used instead If it is unset. Hostname of the kit if Ethernet capable device is available.
   - **tty**    : Default value */dev/ttyUSB0*. Serial port device.
   - **speed**  : Default value *3MBds*. Serial port speed.
@@ -288,54 +288,54 @@ Upload the image
 
 
   - 12F 800x600 UART 3MBd
-	
-	.. code-block::
-	
-		./scripts/siocomm.bat < train800x600xrgb32-1280B.raw
-	
+  
+  .. code-block::
+  
+    ./scripts/siocomm.bat < train800x600xrgb32-1280B.raw
+  
 
 - USB bitfile
-	
+  
   Connect the second USB interface labeled **US2**. A USB device with
   **vendorID=1234** and **productID=abcd** should be listed if the host
   recognized it. Now, the image can be uploaded following the next command. It
   is recommended to unplug the **US1** USB interface after **US2** was plugged
-  	
+    
   - 12F 800x600 USB 
-  	
+    
   .. code-block::
-  	
-		set usbdev=1234:abcd.01 & ./scripts/siocomm.bat < train800x600xrgb24-1280B.raw
-  	
+    
+    set usbdev=1234:abcd.01 & ./scripts/siocomm.bat < train800x600xrgb24-1280B.raw
+    
 The following image should be displayed progressively on the monitor : 
-	
+  
 [[/img/app_graphics/train.jpg|alt=train.jpg]]
-	
+  
 Format and upload your own image
 --------------------------------
-	
+  
 - Download and install Imagemagick_
-		
-	Imagemagick_ is required by the scripts to convert *your_image.your_format* to a WIDTHxHEIGHT RGB888.
-		
+    
+  Imagemagick_ is required by the scripts to convert *your_image.your_format* to a WIDTHxHEIGHT RGB888.
+    
 - Set the working directory to *./apps* and run according the downloaded bitfile
-		
+    
 - For 800x600 **32bpp**
-		
-	.. code-block::
-		
-			make
-			set bsize=1280 & set width=800 & set pixel=**rgb32** ./scripts/img2siofmt.bat < *your_image.fmt* > myimage.raw
-			./scripts/siocomm.bat < myimage.raw
-				
+    
+  .. code-block::
+    
+      make
+      set bsize=1280 & set width=800 & set pixel=**rgb32** ./scripts/img2siofmt.bat < *your_image.fmt* > myimage.raw
+      ./scripts/siocomm.bat < myimage.raw
+        
 - For 800x600 **24bpp**
-		
-	.. code-block::
-		
-		make
-		set bsize=1280 & set width=800 & set pixel=**rgb24** ./scripts/img2siofmt.sh < *your_image.fmt* > myimage.raw
-		./scripts/siocomm.bat < myimage.raw
-		 
+    
+  .. code-block::
+    
+    make
+    set bsize=1280 & set width=800 & set pixel=**rgb24** ./scripts/img2siofmt.sh < *your_image.fmt* > myimage.raw
+    ./scripts/siocomm.bat < myimage.raw
+     
 Other command's documentation
 -----------------------------
 
@@ -353,9 +353,9 @@ Other command's documentation
 
   Example :
 
-	.. code-block::
+  .. code-block::
 
-		./scripts/img2siofmt.sh < *your_image.ext* > *your_data.raw*
+    ./scripts/img2siofmt.sh < *your_image.ext* > *your_data.raw*
 
 - scripts/siocomm.sh
 
@@ -369,6 +369,6 @@ Other command's documentation
 
   Example :
 
-	.. code-block::
+  .. code-block::
 
-		./scripts/siocomm.sh < *your_data.raw*
+    ./scripts/siocomm.sh < *your_data.raw*
