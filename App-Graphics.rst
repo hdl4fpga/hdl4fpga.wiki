@@ -261,7 +261,7 @@ Prepare the software
   - Change to the *<repository directory>/apps* open a **CMD** windows 
   - Run the following command.
 
-   .. code-block::
+  .. code-block::
   
     mingw32-make
 
