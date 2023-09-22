@@ -200,7 +200,7 @@ Other command's documentation
   - **WIDTH** : Image width size. Default value 800
   - **PIXEL** : Pixel format. values : [ rgb565, rgb32, rgb24 ]. Default value rgb565
   - **WSIZE** : Memory transfer word size. Default value 16 bits
-  - **BSIZE** : Block transfer size. Default value 1280.
+  - **BSIZE** : Block transfer size. Default value 1280 Bytes
 
   Example :
 
@@ -350,7 +350,7 @@ Other command's documentation
   - **width** : Image width size. Default value 800
   - **pixel** : Pixel format. values : [ rgb565, rgb32, rgb24 ]. Default value rgb565
   - **wsize** : Memory transfer word size. Default value 16 bits
-  - **bsize** : Block transfer size. Default value 1280.
+  - **bsize** : Block transfer size. Default value 1280 Bytes .
 
   Example :
 
