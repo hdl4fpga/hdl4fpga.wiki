@@ -267,9 +267,10 @@ Prepare the software
 
 - Make programs
 
-    .. code-block::
+  .. code-block::
   
-      mingw32-make
+    mingw32-make
+
 
 **It is important to open a CMD command line as it is essential to use standard input/output redirect and command pipes**
 
@@ -283,7 +284,7 @@ Upload the image
   *export* command to set those that are needed. An example to change the serial
   port value would be:
 
-  .. code-block::
+.. code-block::
 
   set tty=COM3
     
