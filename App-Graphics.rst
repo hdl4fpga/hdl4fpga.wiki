@@ -165,7 +165,7 @@ Format and upload your own image
 	
 - Download and install Imagemagick_
 		
-	Imagemagick_ is required by the scripts to convert *your_image.your_format* to a WIDTHxHEIGHT RGB888.
+  Imagemagick_ is required by the scripts to convert *your_image.your_format* to a WIDTHxHEIGHT RGB888.
 		
 - Set the working directory to *./apps* and run according the downloaded bitfile
 		
