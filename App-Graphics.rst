@@ -126,9 +126,9 @@ Upload the image
   *export* command to set those that are needed. An example to change the serial
   port value would be:
 
-    .. code-block::
+  .. code-block::
 
-      export TTY=/dev/ttyUSB0
+    export TTY=/dev/ttyUSB0
   
   - **HOST**   : Default value is *unset*. UART is used instead If it is unset. Hostname of the kit if Ethernet capable device is available.
   - **TTY**    : Default value */dev/ttyUSB0*. Serial port device.
@@ -139,9 +139,9 @@ Upload the image
     
   - 12F 800x600 UART 3MBd
     
-      .. code-block::
+    .. code-block::
     
-        ./scripts/siocomm.sh < train800x600xrgb32-1280B.raw
+      ./scripts/siocomm.sh < train800x600xrgb32-1280B.raw
     
 - USB bitfile
   
