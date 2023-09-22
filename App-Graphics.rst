@@ -356,9 +356,9 @@ Other command's documentation
 
   .. code-block::
 
-    ./scripts/img2siofmt.sh < *your_image.ext* > *your_data.raw*
+    ./scripts/img2siofmt.bat < *your_image.ext* > *your_data.raw*
 
-- scripts/siocomm.sh
+- scripts/siocomm.bat
 
   Send formatted data to the kit. *HOST*, *SPEED* and *TTY* can be set as desired.
   Their default match for serial port. Data is read from standard input and sent
@@ -372,4 +372,4 @@ Other command's documentation
 
   .. code-block::
 
-    ./scripts/siocomm.sh < *your_data.raw*
+    ./scripts/siocomm.bat < *your_data.raw*
