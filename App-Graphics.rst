@@ -253,7 +253,7 @@ Prepare the software
   compile the tools. Download and install a posix release 
   https://github.com/niXman/mingw-builds-binaries/releases
 
-- Set the working directory and make programs
+- Download the repository code and make programs
   
   - Download the repository code at https://github.com/hdl4fpga/hdl4fpga.git
   - Change to the *<repository directory>/apps* open a **CMD** windows 
