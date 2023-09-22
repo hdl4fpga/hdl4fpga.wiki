@@ -271,9 +271,9 @@ Prepare the software
 
   - Download the Zadig USB driver installation from https://zadig.akeo.ie
   - Select device according to next image
-  - Check number are same that those in blue circle
+  - Check the numbers are the same that those in the blue circle
   - Select the driver that is in the red circle
-  - Select install driver
+  - Press install driver
 
 [[/img/zadig.png|alt=zadig.png]]
 
