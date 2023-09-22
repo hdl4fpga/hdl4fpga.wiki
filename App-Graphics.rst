@@ -269,7 +269,7 @@ Prepare the software
 
  .. code-block::
   
-  mingw32-make
+    mingw32-make
 
 **It is important to open a CMD command line as it is essential to use standard input/output redirect and command pipes**
 
