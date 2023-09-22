@@ -108,13 +108,15 @@ you can proceed with the bitfile upload
 Prepare the software
 --------------------
 
-- Set the working directory and make programs
+- Download the repository code and make programs
 
-  Download the repository code https://github.com/hdl4fpga/hdl4fpga.git, change to the *<repository directory>/apps* and run:
+  - Download the repository code https://github.com/hdl4fpga/hdl4fpga.git
+  - Change to the *<repository directory>/apps*
+  - Run:
   
-  .. code-block::
+    .. code-block::
   
-    make
+      make
   
 Upload the image
 ----------------
