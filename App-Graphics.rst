@@ -179,7 +179,7 @@ Format and upload your own image
   .. code-block::
   
     make
-    BSIZE=1280 WIDTH=800 PIXEL=**rgb32** ./scripts/img2siofmt.sh < *your_image.fmt* > myimage.raw
+    BSIZE=1280 WIDTH=800 PIXEL=rgb32 ./scripts/img2siofmt.sh < your_image.fmt > myimage.raw
     ./scripts/siocomm.sh < myimage.raw
         
 - For 800x600 **24bpp**
@@ -187,7 +187,7 @@ Format and upload your own image
   .. code-block::
  
     make
-    BSIZE=1280 WIDTH=800 PIXEL=**rgb24** ./scripts/img2siofmt.sh < *your_image.fmt* > myimage.raw
+    BSIZE=1280 WIDTH=800 PIXEL=rgb24 ./scripts/img2siofmt.sh < your_image.fmt > myimage.raw
     ./scripts/siocomm.sh < myimage.raw
      
 Other command's documentation
@@ -209,7 +209,7 @@ Other command's documentation
 
   .. code-block::
 
-      ./scripts/img2siofmt.sh < *your_image.ext* > *your_data.raw*
+      ./scripts/img2siofmt.sh < your_image.ext > your_data.raw
 
 - scripts/siocomm.sh
 
@@ -225,7 +225,7 @@ Other command's documentation
 
   .. code-block::
 
-      ./scripts/siocomm.sh < *your_data.raw*
+      ./scripts/siocomm.sh < your_data.raw
 
 Windows
 =======
@@ -347,7 +347,7 @@ Format and upload your own image
   .. code-block::
     
       make
-      set bsize=1280 & set width=800 & set pixel=**rgb32** ./scripts/img2siofmt.bat < *your_image.fmt* > myimage.raw
+      set bsize=1280 & set width=800 & set pixel=rgb32 ./scripts/img2siofmt.bat < your_image.fmt > myimage.raw
       ./scripts/siocomm.bat < myimage.raw
         
 - For 800x600 **24bpp**
@@ -355,7 +355,7 @@ Format and upload your own image
   .. code-block::
     
     make
-    set bsize=1280 & set width=800 & set pixel=**rgb24** ./scripts/img2siofmt.sh < *your_image.fmt* > myimage.raw
+    set bsize=1280 & set width=800 & set pixel=rgb24 ./scripts/img2siofmt.sh < your_image.fmt > myimage.raw
     ./scripts/siocomm.bat < myimage.raw
      
 Other command's documentation
@@ -377,7 +377,7 @@ Other command's documentation
 
   .. code-block::
 
-    ./scripts/img2siofmt.bat < *your_image.ext* > *your_data.raw*
+    ./scripts/img2siofmt.bat < your_image.ext > your_data.raw
 
 - scripts/siocomm.bat
 
@@ -393,4 +393,4 @@ Other command's documentation
 
   .. code-block::
 
-    ./scripts/siocomm.bat < *your_data.raw*
+    ./scripts/siocomm.bat < your_data.raw
