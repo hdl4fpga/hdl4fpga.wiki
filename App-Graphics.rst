@@ -35,7 +35,9 @@ The documentation of ULX3S kit can be found at ULX3S_ .The Lattice Diamond
 project to generate the bitfiles for it can be accessed by following the link
 `here <https://github.com/hdl4fpga/hdl4fpga/tree/dev/boards/ULX3S/diamond>`_.
 Prebuilt bitfiles are available below, along with a preformatted raw image
-sample. To monitor the SDRAM clock, test points labeled J2 GN27 and GP27 are
+sample. 
+
+To monitor the SDRAM clock, test points labeled J2 GN27 and GP27 are
 provided. The labels are indicated on the PCB silkscreen at J2 27. The connector
 pins associated with these test points are J2:35 and J2:36, respectively. Note
 that the signal frequency that can be measured on the test points is the DRAM
