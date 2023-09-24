@@ -113,7 +113,7 @@ Prepare the software
 - Download the hdl4fpga repository code and make programs
 
   - Install `libusb <https://libusb.info/>`_ if it hasn't been installed on the system
-  - Download the repository code https://github.com/hdl4fpga/hdl4fpga.git
+  - Download the hdl4fpga repository code fhttps://github.com/hdl4fpga/hdl4fpga.git
   - Change to the *<hdl4fpga repository >/apps* directory
   - Run
   
@@ -260,7 +260,7 @@ Prepare the software
 
 - Download the repository code
 
-  - Download the repository code at https://github.com/hdl4fpga/hdl4fpga.git
+  - Download the hdl4fpga repository code https://github.com/hdl4fpga/hdl4fpga.git
   - Change to the *<hdl4fpga repository>/apps* open a **CMD** windows 
 
 - Install `libusb <https://libusb.info/>`_ 
