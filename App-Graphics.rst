@@ -258,9 +258,7 @@ Prepare the software
   compile the tools. Download and install a POSIX binary 
   https://github.com/niXman/mingw-builds-binaries/releases
 
-- Download the repository code
-
-  - Download the hdl4fpga repository code https://github.com/hdl4fpga/hdl4fpga.git
+- Download the hdl4fpga repository code https://github.com/hdl4fpga/hdl4fpga.git
 
 - Install `libusb <https://libusb.info/>`_ 
 
