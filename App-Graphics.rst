@@ -261,7 +261,6 @@ Prepare the software
 - Download the repository code
 
   - Download the hdl4fpga repository code https://github.com/hdl4fpga/hdl4fpga.git
-  - Change to the *<hdl4fpga repository>/apps* open a **CMD** windows 
 
 - Install `libusb <https://libusb.info/>`_ 
 
@@ -281,7 +280,10 @@ Prepare the software
 
 - Make programs
 
-  .. code-block::
+  - Change to the *<hdl4fpga repository>/apps* open a **CMD** windows
+  - Run
+
+   .. code-block::
   
     mingw32-make
 
