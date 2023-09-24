@@ -283,7 +283,7 @@ Prepare the software
   - Change to the *<hdl4fpga repository>/apps* open a **CMD** windows
   - Run
 
-   .. code-block::
+  .. code-block::
   
     mingw32-make
 
