@@ -278,7 +278,7 @@ Prepare the software
 
 - Make programs
 
-  - Change to the *<hdl4fpga repository>/apps* open a **CMD** windows
+  - Change to *<hdl4fpga repository>/apps* open a **CMD** windows
   - Run
 
 
