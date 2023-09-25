@@ -348,7 +348,7 @@ Format and upload your own image
   .. code-block::
     
       make
-      set bsize=1280 & set width=800 & set pixel=rgb32 ./scripts/img2siofmt.bat < your_image.fmt > myimage.raw
+      set bsize=1280 & set width=800 & set pixel=rgb32 & ./scripts/img2siofmt.bat < your_image.fmt > myimage.raw
       ./scripts/siocomm.bat < myimage.raw
         
 - For 800x600 **24bpp**
@@ -356,7 +356,7 @@ Format and upload your own image
   .. code-block::
     
     make
-    set bsize=1280 & set width=800 & set pixel=rgb24 ./scripts/img2siofmt.sh < your_image.fmt > myimage.raw
+    set bsize=1280 & set width=800 & set pixel=rgb24 & ./scripts/img2siofmt.sh < your_image.fmt > myimage.raw
     ./scripts/siocomm.bat < myimage.raw
      
 Other command's documentation
