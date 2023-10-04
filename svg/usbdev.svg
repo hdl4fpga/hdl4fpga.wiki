@@ -2,9 +2,9 @@
 <!-- Created with Inkscape (http://www.inkscape.org/) -->
 
 <svg
-   width="532.27905"
+   width="531.23267"
    height="358.06189"
-   viewBox="0 0 140.83216 94.737216"
+   viewBox="0 0 140.55531 94.737215"
    version="1.1"
    id="svg8"
    inkscape:version="1.3 (0e150ed6c4, 2023-07-21)"
@@ -727,8 +727,8 @@
      inkscape:pageopacity="0.0"
      inkscape:pageshadow="2"
      inkscape:zoom="11.2"
-     inkscape:cx="88.928571"
-     inkscape:cy="222.67857"
+     inkscape:cx="295"
+     inkscape:cy="179.82143"
      inkscape:document-units="px"
      inkscape:current-layer="layer1"
      showgrid="true"
@@ -757,7 +757,7 @@
        visible="true"
        spacingx="1.0583333"
        spacingy="1.0583333"
-       originx="136.80185"
+       originx="135.75548"
        originy="-320.89886"
        units="px" />
   </sodipodi:namedview>
@@ -776,15 +776,15 @@
      inkscape:label="Layer 1"
      inkscape:groupmode="layer"
      id="layer1"
-     transform="translate(173.95744,-8.7384434)"
+     transform="translate(173.68059,-8.7384434)"
      style="display:inline">
     <rect
        style="display:inline;fill:#000bcd;fill-opacity:1;stroke:none;stroke-width:0.469941;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1"
        id="rect7"
-       width="11.531533"
-       height="8.457057"
-       x="-173.95744"
-       y="80.481224"
+       width="11.641673"
+       height="8.4666557"
+       x="-173.68059"
+       y="80.481216"
        ry="0.5905931" />
     <flowRoot
        xml:space="preserve"
@@ -833,7 +833,7 @@
          id="flowPara4791" /></flowRoot>
     <path
        style="fill:none;stroke:#000000;stroke-width:0.518833;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1;marker-end:url(#marker9652)"
-       d="m -162.54403,71.729281 9.9226,-2e-6"
+       d="m -162.03891,71.485386 h 9.4411"
        id="path9566"
        inkscape:connector-curvature="0"
        sodipodi:nodetypes="cc" />
@@ -846,13 +846,13 @@
        y="45.235065" />
     <path
        style="display:inline;fill:none;stroke:#000000;stroke-width:0.534822;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1;marker-end:url(#marker9652-2)"
-       d="m -162.49606,82.32566 h 9.72964"
+       d="m -162.03891,82.32566 h 9.27249"
        id="path9566-0"
        inkscape:connector-curvature="0"
        sodipodi:nodetypes="cc" />
     <path
        style="display:inline;fill:none;stroke:#000000;stroke-width:0.534859;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1;marker-end:url(#marker9652-9)"
-       d="m -162.49678,87.604275 h 9.73101"
+       d="m -162.03891,87.604275 h 9.27314"
        id="path9566-6"
        inkscape:connector-curvature="0"
        sodipodi:nodetypes="cc" />
@@ -876,14 +876,14 @@
     <rect
        style="display:inline;fill:#000bcd;fill-opacity:1;stroke:none;stroke-width:0.332379;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1"
        id="rect8"
-       width="11.4134"
-       height="3.9362483"
-       x="-173.95744"
-       y="48.879768"
+       width="11.641671"
+       height="3.9537899"
+       x="-173.68059"
+       y="48.933098"
        ry="0.29529649" />
     <path
        style="display:inline;fill:none;stroke:#000000;stroke-width:0.522377;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1;marker-end:url(#marker9652-09)"
-       d="m -162.54403,50.540073 9.79781,0.03544"
+       d="m -162.03892,50.84789 h 9.2927"
        id="path9566-5"
        inkscape:connector-curvature="0"
        sodipodi:nodetypes="cc" />
@@ -1052,10 +1052,10 @@
     <rect
        style="display:inline;fill:#000bcd;fill-opacity:1;stroke:none;stroke-width:0.336016;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1"
        id="rect15350-4-5"
-       width="11.4134"
-       height="3.9480581"
-       x="-173.95744"
-       y="69.897888"
+       width="11.641671"
+       height="5.291667"
+       x="-173.68059"
+       y="68.839554"
        ry="0.29529649" />
     <text
        xml:space="preserve"
