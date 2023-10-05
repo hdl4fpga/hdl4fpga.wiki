@@ -12,4 +12,23 @@ Features
 
 [[/svg/usbdev.svg]]
 
+Ports
+-----
+
++------+----------------------+--------+--------+
+| clk  | Base clock           | input  | 36 MHz |
++------+----------------------+--------+--------+
+| rxdv | receive data valid   | output |        |
++------+----------------------+--------+--------+
+| rxbs | receive data busy    | input  |        |
++------+----------------------+--------+--------+
+| rxd  | receive data         | output | 1 bit  |
++------+----------------------+--------+--------+
+| txen | transmit data enable | input  |        |
++------+----------------------+--------+--------+
+| txbs | transmit data busy   | output |        |
++------+----------------------+--------+--------+
+| txd  | transmit data        | input  | 1 bit  |
++------+----------------------+--------+--------+
+
 It provides a communication link to a Host USB. 
