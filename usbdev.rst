@@ -5,7 +5,7 @@ Features
 --------
 - Standalone device
 - Full Speed
-- Clock frequency : 36 MHz
+- Base clock frequency : 36 MHz
 - Serial data
 - 512 bits Received FIFO
 - 512 bits Transmit FIFO
