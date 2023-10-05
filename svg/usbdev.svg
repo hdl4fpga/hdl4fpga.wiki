@@ -3,8 +3,8 @@
 
 <svg
    width="531.23267"
-   height="358.06189"
-   viewBox="0 0 140.55531 94.737215"
+   height="407.95166"
+   viewBox="0 0 140.55532 107.93722"
    version="1.1"
    id="svg8"
    inkscape:version="1.3 (0e150ed6c4, 2023-07-21)"
@@ -718,6 +718,44 @@
          d="M 0,0 5,-5 -12.5,0 5,5 Z"
          id="path10535-62-6" />
     </marker>
+    <filter
+       style="color-interpolation-filters:sRGB"
+       inkscape:label="Drop Shadow"
+       id="filter3"
+       x="-0.088293122"
+       y="-0.12875298"
+       width="1.2475559"
+       height="1.3609971">
+      <feFlood
+         result="flood"
+         in="SourceGraphic"
+         flood-opacity="0.498039"
+         flood-color="rgb(0,0,0)"
+         id="feFlood2" />
+      <feGaussianBlur
+         result="blur"
+         in="SourceGraphic"
+         stdDeviation="3.000000"
+         id="feGaussianBlur2" />
+      <feOffset
+         result="offset"
+         in="blur"
+         dx="6.000000"
+         dy="6.000000"
+         id="feOffset2" />
+      <feComposite
+         result="comp1"
+         operator="in"
+         in="flood"
+         in2="offset"
+         id="feComposite2" />
+      <feComposite
+         result="comp2"
+         operator="over"
+         in="SourceGraphic"
+         in2="comp1"
+         id="feComposite3" />
+    </filter>
   </defs>
   <sodipodi:namedview
      id="base"
@@ -726,9 +764,9 @@
      borderopacity="1.0"
      inkscape:pageopacity="0.0"
      inkscape:pageshadow="2"
-     inkscape:zoom="11.2"
-     inkscape:cx="295"
-     inkscape:cy="179.82143"
+     inkscape:zoom="5.6"
+     inkscape:cx="246.60714"
+     inkscape:cy="206.25"
      inkscape:document-units="px"
      inkscape:current-layer="layer1"
      showgrid="true"
@@ -757,8 +795,8 @@
        visible="true"
        spacingx="1.0583333"
        spacingy="1.0583333"
-       originx="135.75548"
-       originy="-320.89886"
+       originx="135.75545"
+       originy="-320.89887"
        units="px" />
   </sodipodi:namedview>
   <metadata
@@ -838,7 +876,7 @@
        inkscape:connector-curvature="0"
        sodipodi:nodetypes="cc" />
     <rect
-       style="fill:#9e0202;fill-opacity:1;stroke:#000000;stroke-width:0.529167;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1"
+       style="fill:#9e0202;fill-opacity:1;stroke:#000000;stroke-width:0.529167;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1;filter:url(#filter3)"
        id="rect231"
        width="84.543205"
        height="57.976006"
