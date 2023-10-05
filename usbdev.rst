@@ -3,8 +3,8 @@ Standalone Full Speed USB device
 
 Features
 --------
+- Standalone device
 - Full Speed
-- Standalone USB device
 - Clock frequency : 36 MHz
 - Serial data
 - 512 bits Received FIFO
