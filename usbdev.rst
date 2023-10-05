@@ -3,6 +3,7 @@ Standalone Full Speed USB device
 
 Features
 --------
+
 - Standalone USB device
 - Clock frequency : 36 MHz
 - Serial data
