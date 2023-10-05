@@ -1328,7 +1328,7 @@
      inkscape:pageshadow="2"
      inkscape:zoom="3.959798"
      inkscape:cx="214.90995"
-     inkscape:cy="105.56094"
+     inkscape:cy="186.49941"
      inkscape:document-units="px"
      inkscape:current-layer="layer1"
      showgrid="true"
@@ -1378,6 +1378,14 @@
      id="layer1"
      transform="translate(174.16059,-8.2584434)"
      style="display:inline">
+    <rect
+       style="fill:#ffffff;fill-opacity:1;stroke:none;stroke-width:0.506677"
+       id="rect3"
+       width="144.99165"
+       height="99.483322"
+       x="-175.2326"
+       y="6.6737404"
+       ry="1.0583472" />
     <rect
        style="display:inline;fill:#000bcd;fill-opacity:1;stroke:none;stroke-width:0.469941;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1;filter:url(#filter271)"
        id="rect7"
