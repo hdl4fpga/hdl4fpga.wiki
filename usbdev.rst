@@ -3,8 +3,11 @@ Standalone Full Speed USB device
 
 Features
 --------
-
-Clock frequency : 36 MHz
+- Standalone USB device
+- Clock frequency : 36 MHz
+- Serial data
+- 512 bits Received FIFO
+- 512 bits Transmit FIFO
 
 [[/svg/usbdev.svg]]
 
