@@ -17,6 +17,25 @@ It provides a communication link to a Host USB.
 
 [[/svg/usbdev.svg]]
 
+Generics
+--------
+
++----------------------+----------------------+-------------------------+
+| **Name**             | **Description**      | **Comments**            |
++======================+======================+=========================+
+|| **device_dscptr**   || device descriptor   || idVendor 0x1234        |
+||                     ||                     || idProduct 0xabcd       |
++----------------------+----------------------+-------------------------+
+| **config_dscptr**    | config descriptor    |                         |
++----------------------+----------------------+-------------------------+
+| **string_dscptr**    | string descriptor    |                         |
++----------------------+----------------------+-------------------------+
+| **interface_dscptr** | interface descriptor |                         |
++----------------------+----------------------+-------------------------+
+|| **endpoint_dscptr** || endpoint descriptor || - 0x01 Input endpoint  |
+||                     ||                     || - 0x01 Output endpoint |
++----------------------+----------------------+-------------------------+
+
 Ports
 -----
 
