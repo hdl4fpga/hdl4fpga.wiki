@@ -17,9 +17,6 @@ It provides a communication link to a Host USB. `Libusb <https://libusb.info/>`_
 can be used to transfer data to or from the host PC.
 
 .. image:: ./svg/usbdev.svg
-   :height: 100px
-   :width: 200px
-   :alt: Alternative text
 
 Generics
 --------
