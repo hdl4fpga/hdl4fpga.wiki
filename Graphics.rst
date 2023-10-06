@@ -163,7 +163,7 @@ Upload the image
   
 The following image should be displayed progressively on the monitor : 
   
-[[/img/app_graphics/train.jpg|alt=train.jpg]]
+.. image:: ./img/app_graphics/train.jpg
   
 Format and upload your own image
 --------------------------------
@@ -274,7 +274,7 @@ Prepare the software
   - Select the driver that is in the red circle
   - Press install driver
 
-[[/img/zadig.png|alt=zadig.png]]
+.. image:: ./img/zadig.png
 
 - Make programs
 
@@ -332,7 +332,7 @@ Upload the image
     
 The following image should be displayed progressively on the monitor : 
   
-[[/img/app_graphics/train.jpg|alt=train.jpg]]
+.. image:: ./img/app_graphics/train.jpg
   
 Format and upload your own image
 --------------------------------
