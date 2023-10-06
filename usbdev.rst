@@ -13,28 +13,29 @@ Features
 Functionality
 -------------
 
-It provides a communication link to a Host USB. 
+It provides a communication link to a Host USB. `Libusb <https://libusb.info/>`_
+can be used to transfer data to or from the host PC.
 
 [[/svg/usbdev.svg]]
 
 Generics
 --------
 
-+----------------------+--------------------------+-----------------------------+
-| **Name**             | **Description**          | **Comments**                |
-+----------------------+--------------------------+-----------------------------+
-|| **device_dscptr**   || device descriptor       || idVendor 0x1234            |
-||                     ||                         || idProduct 0xabcd           |
-+----------------------+--------------------------+-----------------------------+
-| **config_dscptr**    | config descriptor        |                             |
-+----------------------+--------------------------+-----------------------------+
-| **string_dscptr**    | string descriptor        |                             |
-+----------------------+--------------------------+-----------------------------+
-| **interface_dscptr** | interface descriptor     |                             |
-+----------------------+--------------------------+-----------------------------+
-|| **endpoint_dscptr** || endpoint \ descriptor \ || - Input endpoint \ 0x01    |
-||                     ||                         || - Output endpoint \ 0x01 \ |
-+----------------------+--------------------------+-----------------------------+
++----------------------+----------------------+-----------------------+
+| **Name**             | **Description**      | **Comments**          |
++----------------------+----------------------+-----------------------+
+|| **device_dscptr**   || device descriptor   || idVendor 0x1234      |
+||                     ||                     || idProduct 0xabcd     |
++----------------------+----------------------+-----------------------+
+| **config_dscptr**    | config descriptor    |                       |
++----------------------+----------------------+-----------------------+
+| **string_dscptr**    | string descriptor    |                       |
++----------------------+----------------------+-----------------------+
+| **interface_dscptr** | interface descriptor |                       |
++----------------------+----------------------+-----------------------+
+|| **endpoint_dscptr** || endpoint descriptor || Input endpoint 0x01  |
+||                     ||                     || Output endpoint 0x01 |
++----------------------+----------------------+-----------------------+
 
 Ports
 -----
