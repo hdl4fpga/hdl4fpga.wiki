@@ -24,29 +24,29 @@ Glitches
 
 Pay attention to the middle glicth. It could still be appreciated its form
 
-[[/img/downsampling/downsamplingby2.jpg|alt=downsamplingby2]]
+.. image:: ./img/downsampling/downsamplingby2.jpg
 
 - Compressed by *much*
 
 No glitch is lost
 
-[[/img/downsampling/bymuch.jpg|alt=bymuch]]
+.. image:: ./img/downsampling/bymuch.jpg
 
 Sine wave
 ---------
 
 - No compression
 
-[[/img/downsampling/sinnodownsampling.jpg|alt=sinnodownsampling]]
+.. image:: ./img/downsampling/sinnodownsampling.jpg
 
 - Compressed by *much*
 No aliasing can be appreciated
 
-[[/img/downsampling/sinbymuch.jpg|alt=sinbymuch]]
+.. image:: ./img/downsampling/sinbymuch.jpg
 
 - Compressed by a *lot*
 
 Only maximum and minimun can be seen as it happens on CRT system. No aliasing
 
 
-[[/img/downsampling/sinbyalot.jpg|alt=sinbyalot]]
+.. image:: ./img/downsampling/sinbyalot.jpg
