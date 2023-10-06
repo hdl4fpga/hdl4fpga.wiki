@@ -1,7 +1,7 @@
 entity scopeio
 ==============
 
-[[/svg/scopeio.svg]]
+.. image:: ./svg/scopeio.svg
 
 Generic
 -------
