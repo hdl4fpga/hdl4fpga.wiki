@@ -20,6 +20,8 @@ Glitches
  
 [[/img/downsampling/nodownsampling.jpg|alt=nodownsampling]]
 
+.. image:: ./img/downsampling/nodownsampling.jpg
+
 - Compressed by *two*
 
 Pay attention to the middle glicth. It could still be appreciated its form
