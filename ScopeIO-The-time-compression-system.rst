@@ -40,6 +40,7 @@ Sine wave
 .. image:: ./img/downsampling/sinnodownsampling.jpg
 
 - Compressed by *much*
+
 No aliasing can be appreciated
 
 .. image:: ./img/downsampling/sinbymuch.jpg
