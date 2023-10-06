@@ -18,7 +18,7 @@ can be used to transfer data to or from the host PC.
 
 [[/svg/usbdev.svg]]
 
-.. image:: /svg/usbdev.svg
+.. image:: ./svg/usbdev.svg
    :height: 100px
    :width: 200px
    :alt: Alternative text
