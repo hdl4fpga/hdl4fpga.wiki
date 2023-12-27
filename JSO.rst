@@ -4,16 +4,19 @@
 Description
 ===========
 
-JSO is a standalone vhdl package to extract substring values. The string expression es closely related to javascript object. 
-
+JSO, an independent VHDL package, facilitates the extraction of substring
+values. The string expression closely resembles a JavaScript object.
+Example:
 
 ```vhdl
 process 
 begin
-	report "VALUE -> " & resolve("[ 0, [ tag2 : abcde, tag3 : 12345 ]][1]['tag3']");
+	report "VALUE -> " & resolve("[ 0, [ tag2 : abcde, tag3 : 12345 ]] [1]['tag3']");
 	wait;
 end process;
 ```
+
+Return value
 
 ```
 VALUE : 12345
