@@ -13,54 +13,54 @@ Testing
 
 - Example:
 
-    .. code-block:: vhdl
+  .. code-block:: vhdl
 
-       process 
-       begin
-              report "VALUE -> " & resolve("[ 0, [ tag2 : abcde, tag3 : 12345 ]] [1]['tag3']");
-              wait;
-       end process;
+     process 
+     begin
+            report "VALUE -> " & resolve("[ 0, [ tag2 : abcde, tag3 : 12345 ]] [1]['tag3']");
+            wait;
+     end process;
        
 - Compile
 
-    .. code-block::
+  .. code-block::
 
-       ghdl -a hdl4fpga/library/jso.vhd 
-       ghdl -a hdl4fpga/library/testbench.vhd
-       ghdl -a hdl4fpga/library/jso_tb.vhd
-       ghdl -r testbench
+     ghdl -a hdl4fpga/library/jso.vhd 
+     ghdl -a hdl4fpga/library/testbench.vhd
+     ghdl -a hdl4fpga/library/jso_tb.vhd
+     ghdl -r testbench
 
 - Return value
 
-    .. code-block::
+  .. code-block::
 
-       VALUE -> 12345
+    VALUE -> 12345
 
 Try yours
 ---------
 
-       Edit `jso_tb.vhd <https://github.com/hdl4fpga/hdl4fpga/tree/snapshot/library/testbench/jso_tb.vhd>`_
-       and recompile
+Edit `jso_tb.vhd <https://github.com/hdl4fpga/hdl4fpga/tree/snapshot/library/testbench/jso_tb.vhd>`_
+and recompile
 
 JSO string syntax
 -----------------
 
-    .. code-block::
+.. code-block::
 
-       object : [ tag ':' ] value { key } ;
+   object : [ tag ':' ] value { key } ;
 
-       key    : { key } key
-              | '.' tag
-              | '[' tag ']'
-              | '{' tag '}'
-              ;
+   key    : { key } key
+          | '.' tag
+          | '[' tag ']'
+          | '{' tag '}'
+          ;
 
-       value  : string
-              | list
-              ;
-       
-       list   : '[' { object ',' } object ']';
-              | '{' { object ',' } object '}'
-              ;
-       
-       tag    : string ;
+   value  : string
+          | list
+          ;
+   
+   list   : '[' { object ',' } object ']';
+          | '{' { object ',' } object '}'
+          ;
+   
+   tag    : string ;
