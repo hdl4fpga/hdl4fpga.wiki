@@ -4,7 +4,7 @@
 Description
 ===========
 
-JSO, a standalone VHDL package, facilitates the extraction of substring
+JSO is a standalone VHDL package that facilitates the extraction of substring
 values. The string expression closely resembles a JavaScript object.
 Example:
 
