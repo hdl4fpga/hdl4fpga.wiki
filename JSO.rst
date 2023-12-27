@@ -8,7 +8,10 @@ Description
 a standalone VHDL package that facilitates the extraction of substring values.
 The string syntax is similar to JavaScript object. 
 
-Example:
+Testing
+-------
+
+- Example:
 
     .. code-block:: vhdl
 
@@ -18,14 +21,7 @@ Example:
               wait;
        end process;
        
-Return value
-
-    .. code-block::
-
-       VALUE -> 12345
-
-Testing
--------
+- Compile
 
     .. code-block::
 
@@ -33,6 +29,12 @@ Testing
        ghdl -a hdl4fpga/library/testbench.vhd
        ghdl -a hdl4fpga/library/jso_tb.vhd
        ghdl -r testbench
+
+- Return value
+
+    .. code-block::
+
+       VALUE -> 12345
 
 Try yours
 ---------
