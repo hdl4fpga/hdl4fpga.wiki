@@ -36,11 +36,10 @@ Testing
 
     VALUE -> 12345
 
-Try yours
----------
+- Try yours
 
-Edit `jso_tb.vhd <https://github.com/hdl4fpga/hdl4fpga/tree/snapshot/library/testbench/jso_tb.vhd>`_
-and recompile
+  Edit `jso_tb.vhd <https://github.com/hdl4fpga/hdl4fpga/tree/snapshot/library/testbench/jso_tb.vhd>`_
+  and recompile
 
 JSO string syntax
 -----------------
