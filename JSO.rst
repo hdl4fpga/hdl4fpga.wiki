@@ -1,10 +1,26 @@
+.. contents:: 
+   :depth: 2
+
+Description
+===========
+
+JSO is a standalone vhdl package to extract substring values. The string expression es closely related to javascript object. 
+
+
 ```vhdl
 process 
 begin
-	report "VALUE : " & ''' & resolve("tag1 : [ 0, [ tag2 : abcde, tag3 : 12345 ]][1]['tag3']") & ''';
+	report "VALUE -> " & resolve("[ 0, [ tag2 : abcde, tag3 : 12345 ]][1]['tag3']");
 	wait;
 end process;
 ```
+
+```
+VALUE : 12345
+```
+
+JSO syntax
+----------
 
 ```
 object : [ tag ':' ] value { key } ;
