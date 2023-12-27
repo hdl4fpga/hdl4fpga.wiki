@@ -11,7 +11,8 @@ list   : '[' { object ',' } object ']';
        | '{' { object ',' } object '}'
        ;
 
-key    : '.' tag
+key    : { key } key
+       | '.' tag
        | '[' tag ']'
        | '{' tag '}'
        ;
