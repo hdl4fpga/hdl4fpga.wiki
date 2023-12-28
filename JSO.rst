@@ -5,7 +5,7 @@ Description
 -----------
 
 `JSO <httpsyy://github.com/hdl4fpga/hdl4fpga/tree/snapshot/library/basic/jso.vhd>`_ is
-a standalone VHDL package that facilitates the extraction of substring values.
+a standalone VHDL package that facilitates the extraction of substring field values.
 The string syntax is similar to JavaScript object. 
 
 Testing
