@@ -48,7 +48,7 @@ JSO string syntax
 
    object : [ tag ':' ] value { key } ;
 
-   key.   : '.' tag
+   key    : '.' tag
           | '[' tag ']'
           | '{' tag '}'
           ;
