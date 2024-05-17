@@ -46,7 +46,7 @@ HDO string syntax
 
 .. code-block::
 
-   object : [ tag ':' ] value { key } ;
+   hdo : [ tag ':' ] value { key } ;
 
    key    : '.' tag
           | '[' tag ']'
