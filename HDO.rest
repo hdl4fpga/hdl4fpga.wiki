@@ -4,7 +4,7 @@
 Description
 -----------
 
-`HDO <https://github.com/hdl4fpga/hdl4fpga/tree/dev/library/basic/hdo.vhd>`_ is
+`HDO <https://github.com/hdl4fpga/hdl4fpga/tree/dev/library/basic/hdo-dbg.vhd>`_ is
 a standalone VHDL package that facilitates the extraction of substring field values.
 The string syntax is an extension of the JavaScript objects. 
 
@@ -13,7 +13,7 @@ Testing
 
 - Example:
 
-  .. code-block::
+  .. code-block::VHDL
 
      process 
      begin
