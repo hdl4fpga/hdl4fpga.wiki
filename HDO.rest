@@ -13,7 +13,7 @@ Testing
 
 - Example:
 
-  .. code-block::vhdl
+  .. code-block::
 
      process 
      begin
