@@ -38,7 +38,7 @@ Testing
 
 - Try yours
 
-  Edit `hdo_tb.vhd <https://github.com/hdl4fpga/hdl4fpga/tree/snapshot/library/testbench/hdo_tb.vhd>`_
+  Edit `hdo_tb.vhd <https://github.com/hdl4fpga/hdl4fpga/tree/dev/library/testbench/hdo_tb.vhd>`_
   and recompile
 
 HDO string syntax
