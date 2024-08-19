@@ -1,1 +1,3 @@
-Welcome to the hdl4fpga wikis
+Welcome to the hdl4fpga wiki!
+
+.. image:: ./img/app_scopeio/screenshot.jpeg
