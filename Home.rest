@@ -1,3 +1,4 @@
-Welcome to the hdl4fpga wiki!
+Convert your FPGA kit into an Oscilloscope
+==========================================
 
 .. image:: ./img/app_scopeio/screenshot.jpeg
