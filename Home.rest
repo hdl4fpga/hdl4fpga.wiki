@@ -1,4 +1,7 @@
+.. _ULX3S: http://radiona.org/ulx3s
+
 Convert your FPGA kit into an Oscilloscope
 ==========================================
 
 .. image:: ./img/app_scopeio/screenshot.jpeg
+
