@@ -3,30 +3,6 @@ entity scopeio
 
 .. image:: ./svg/scopeio.svg
 
-Generic
--------
-
-================ =================== ===========================
-Parameter        Type                Description                
-================ =================== ===========================
-inputs           natural             Number of channel inputs   
-vlayout_id       natural             Display layouts            
-vt_unit          std_logic_vector    Vertical division unit     
-hz_unit          std_logic_vector    Horizontal division unit   
-vt_gain          std_logic_vector    Vertical gains             
-hz_factor        std_logic_vector    Horizontal factors         
-default_tracesfg std_logic_vector    Traces background colors  
-default_gridfg   std_logic_vector    Grid foreground color 
-default_gridbg   std_logic_vector    Grid background color 
-default_hzfg     std_logic_vector    Horizontal foreground color 
-default_hzbg     std_logic_vector    Horzontal background color 
-default_vtfg     std_logic_vector    Vertical foreground color 
-default_vtbg     std_logic_vector    Vertical background color 
-default_textbg   std_logic_vector    Text background color 
-default_sgmntbg  std_logic_vector    Segmanet background color 
-default_bg       std_logic_vector    Screen background color 
-================ =================== ===========================
-
 Ports
 -----
 
