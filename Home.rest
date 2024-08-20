@@ -5,3 +5,10 @@ Convert your FPGA kit into an Oscilloscope
 
 .. image:: ./img/app_scopeio/screenshot.jpeg
 
+Kits
+====
+
+ULX3S_
+------
+
+.. image:: ./img/app_scopeio/scopeio-ulx3s.png
