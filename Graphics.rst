@@ -11,7 +11,7 @@
 .. _train1920x1080xrgb32-1280B.raw: img/app_graphics/train1920x1080xrgb32-1280B.raw
 .. _train2560x1440xrgb24-1280B.raw: img/app_graphics/train2560x1440xrgb24-1280B.raw
 
-.. contents:: 
+.. contents::
    :depth: 2
 
 Description
@@ -35,7 +35,7 @@ The documentation of ULX3S kit can be found at ULX3S_ .The Lattice Diamond
 project to generate the bitfiles for it can be accessed by following the link
 `here <https://github.com/hdl4fpga/hdl4fpga/tree/dev/boards/ULX3S/diamond>`_.
 Prebuilt bitfiles are available below, along with a preformatted raw image
-sample. 
+sample.
 
 To monitor the SDRAM clock, test points labeled J2 GN27 and GP27 are
 provided. The labels are indicated on the PCB silkscreen at J2 27. The connector
@@ -101,7 +101,7 @@ you can proceed with the bitfile upload
 
     ujprog LFE5U12F6C-SDRAM133MHz-UART3MBd-HDMI800x600x32bpp.bit
 
-- 12F 800x600 USB 
+- 12F 800x600 USB
 
   .. code-block::
 
@@ -116,14 +116,14 @@ Prepare the software
   - Download the hdl4fpga repository code fhttps://github.com/hdl4fpga/hdl4fpga.git
   - Change to the *<hdl4fpga repository >/apps* directory
   - Run
-  
+
   .. code-block::
-  
+
     make
-  
+
 Upload the image
 ----------------
-  
+
 - UART bitfile
 
   Set HOST, SPEED and TTY values to upload the image. If the default values are
@@ -134,62 +134,62 @@ Upload the image
   .. code-block::
 
     export TTY=/dev/ttyUSB0
-  
+
   - **HOST**   : Default value is *unset*. UART is used instead If it is unset. Hostname of the kit if Ethernet capable device is available.
   - **TTY**    : Default value */dev/ttyUSB0*. Serial port device.
   - **SPEED**  : Default value *3MBds*. Serial port speed.
   - **USBDEV** : Default value is *unset*. USB device
 
   On directory *<repository>/apps*, run the following command according to your choice :
-    
+
   - 12F 800x600 UART 3MBd
-    
+
     .. code-block::
-    
+
       ./scripts/siocomm.sh < train800x600xrgb32-1280B.raw
-    
+
 - USB bitfile
-  
+
   Connect the second USB interface labeled **US2**. A USB device with
   **vendorID=1234** and **productID=abcd** should be listed if the host
   recognized it. Now, the image can be uploaded following the next command. It
   is recommended to unplug the **US1** USB interface after **US2** was plugged
 
-  - 12F 800x600 USB 
-  
+  - 12F 800x600 USB
+
     .. code-block::
 
       USBDEV="1234:abcd.01" ./scripts/siocomm.sh < train800x600xrgb24-1280B.raw
-  
+
 The following image should be displayed progressively on the monitor : 
-  
+
 .. image:: ./img/app_graphics/train.jpg
-  
+
 Format and upload your own image
 --------------------------------
-  
+
 - Download and install Imagemagick_
-    
+
   Imagemagick_ is required by the scripts to convert *your_image.your_format* to a WIDTHxHEIGHT RGB888.
-    
+
 - Set the working directory to *./apps* and run according the downloaded bitfile
-    
+
 - For 800x600 **32bpp**
-    
+
   .. code-block::
-  
+
     make
     BSIZE=1280 WIDTH=800 PIXEL=rgb32 ./scripts/img2siofmt.sh < your_image.fmt > myimage.raw
     ./scripts/siocomm.sh < myimage.raw
-        
+
 - For 800x600 **24bpp**
-    
+
   .. code-block::
- 
+
     make
     BSIZE=1280 WIDTH=800 PIXEL=rgb24 ./scripts/img2siofmt.sh < your_image.fmt > myimage.raw
     ./scripts/siocomm.sh < myimage.raw
-     
+
 Other command's documentation
 -----------------------------
 
@@ -199,7 +199,7 @@ Other command's documentation
   by the application. WIDTH, PIXEL, WSIZE and BSIZE are parameters that can be
   set. Their default values match to ULX3S_. Image is read from standard input
   and processed data is written to standard output.
-  
+
   - **WIDTH** : Image width size. Default value 800
   - **PIXEL** : Pixel format. values : [ rgb565, rgb32, rgb24 ]. Default value rgb565
   - **WSIZE** : Memory transfer word size. Default value 16 bits
@@ -245,7 +245,7 @@ you can proceed with the bitfile upload
 
         ujprog LFE5U12F6C-SDRAM133MHz-UART3MBd-HDMI800x600x32bpp.bit
 
-- 12F 800x600 USB 
+- 12F 800x600 USB
 
   .. code-block::
 
@@ -283,7 +283,7 @@ Prepare the software
 
 
   .. code-block::
-  
+ 
     mingw32-make
 
 
@@ -291,7 +291,7 @@ Prepare the software
 
 Upload the image
 ----------------
-  
+ 
 - UART bitfile
 
   Set *host, speed and tty* values to upload the image. If the default values are
@@ -300,9 +300,9 @@ Upload the image
   port value would be:
 
   .. code-block::
-  
+ 
     set tty=COM3
-    
+
 
   - **host**   : Default value is *unset*. UART is used instead If it is unset. Hostname of the kit if Ethernet capable device is available.
   - **tty**    : Default value *COM3*. Serial port device.
@@ -311,54 +311,54 @@ Upload the image
 
 
 - 12F 800x600 UART 3MBd
-  
+
   .. code-block::
-  
+
     ./scripts/siocomm.bat < train800x600xrgb32-1280B.raw
-  
+
 
 - USB bitfile
-  
+
   Connect the second USB interface labeled **US2**. A USB device with
   **vendorID=1234** and **productID=abcd** should be listed if the host
   recognized it. Now, the image can be uploaded following the next command. It
   is recommended to unplug the **US1** USB interface after **US2** was plugged
-    
+
   - 12F 800x600 USB 
-    
+
   .. code-block::
-    
+
     set usbdev=1234:abcd.01 & ./scripts/siocomm.bat < train800x600xrgb24-1280B.raw
-    
+
 The following image should be displayed progressively on the monitor : 
-  
+
 .. image:: ./img/app_graphics/train.jpg
-  
+
 Format and upload your own image
 --------------------------------
-  
+
 - Download and install Imagemagick_
-    
+
   Imagemagick_ is required by the scripts to convert *your_image.your_format* to a WIDTHxHEIGHT RGB888.
-    
+
 - Set the working folder to *./apps* and run according the downloaded bitfile
-    
+
 - For 800x600 **32bpp**
-    
+
   .. code-block::
-    
+
       make
       set bsize=1280 & set width=800 & set pixel=rgb32 & ./scripts/img2siofmt.bat < your_image.fmt > myimage.raw
       ./scripts/siocomm.bat < myimage.raw
-        
+
 - For 800x600 **24bpp**
-    
+
   .. code-block::
-    
+
     make
     set bsize=1280 & set width=800 & set pixel=rgb24 & ./scripts/img2siofmt.sh < your_image.fmt > myimage.raw
     ./scripts/siocomm.bat < myimage.raw
-     
+
 Other command's documentation
 -----------------------------
 

@@ -12,18 +12,24 @@ focused and blink when they can be modified
 
 .. image:: ./img/app_scopeio/screenshot.jpeg
 
+Reading readings
+----------------
+
 .. figure:: ./svg/readings.svg
 
-   Reading readings
+
+Sequence at level 0
+-------------------
 
 .. figure:: ./svg/sequence0.svg
 
-   Sequence at level 0
+
+Sequence at level 1
+-------------------
 
 .. figure:: ./svg/sequence1.svg
    :align: left
 
-   Sequence at level 1
 
 Kits
 ====
