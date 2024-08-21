@@ -20,13 +20,23 @@ Reading readings
 Navigation
 ----------
 
+There are two hierarchy levels: level 0 and level 1. When pressing NEXT or
+PREVIOUS, the focus jumps while keeping the focused widget on the corresponding
+level. By pressing ENTER, you move to a lower level, and by pressing EXIT, the
+focus goes up a level. When the lowest level is reached, pressing ENTER will
+cause the focused widget to start blinking. The new state is MODIFY, and by
+pressing INCREASE or DECREASE, the corresponding field can be changed. Pressing
+EXIT or ENTER will exit the MODIFY state and return to NAVIGATE
+The navigation sequence always remains on the same hierarchy level
+The navigation sequence always keeps itself on the same hierarchy leve.
+
 Navigation keys
 ---------------
 
 +--------+----------+----------------+
 | Button | Navigate | Modify         |
 +========+==========+================+
-| LEFT   | Up       | Exit           |
+| LEFT   | Exit     | Exit           |
 +--------+----------+----------------+
 | UP     | Previous | Increase value |
 +--------+----------+----------------+
@@ -45,7 +55,6 @@ Sequence at level 1
 
 .. figure:: ./svg/sequence1.svg
    :align: left
-
 
 Kits
 ====
