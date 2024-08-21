@@ -41,6 +41,12 @@ Level 1 sequence
 .. figure:: ./svg/sequence1.svg
    :align: left
 
+Kits
+====
+
+ULX3S_
+------
+
 Navigation keys
 ---------------
 
@@ -56,11 +62,7 @@ Navigation keys
 | RIGHT  | Enter    | Exit           |
 +--------+----------+----------------+
 
-Kits
-====
-
-ULX3S_
-------
+.. image:: ./img/app_scopeio/scopeio-ulx3s.png
 
 +-------------------------------------------------------+
 | Analag inputs                                         |
@@ -75,5 +77,3 @@ Output self-generated signals to test points
 +======+======+======+======+======+======+======+======+
 | GN27 | GP27 | GN26 | GP26 | GN25 | GP25 | GN24 | GP24 |
 +------+------+------+------+------+------+------+------+
-
-.. image:: ./img/app_scopeio/scopeio-ulx3s.png
