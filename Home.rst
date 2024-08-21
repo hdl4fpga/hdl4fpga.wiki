@@ -12,8 +12,8 @@ focused and blink when they can be modified
 
 .. image:: ./img/app_scopeio/screenshot.jpeg
 
-Reading readings
-----------------
+Reading description
+-------------------
 
 .. figure:: ./svg/readings.svg
 
