@@ -19,6 +19,7 @@ focused and blink when they can be modified
    Sequence at level 0
 
 .. figure:: ./svg/sequence1.svg
+   :align: left
 
    Sequence at level 1
 
