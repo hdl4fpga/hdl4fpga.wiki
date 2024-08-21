@@ -27,7 +27,8 @@ cause the focused widget to start blinking. The new state is MODIFY, and by
 pressing INCREASE or DECREASE, the corresponding field can be changed. Pressing
 EXIT or ENTER will exit the MODIFY state and return to NAVIGATE. The navigation
 sequence always remains on the same hierarchy level, navigating through all the
-corresponding widgets at that level
+corresponding widgets at that level. Think of it as having fine-grain and
+coarse-grain navigation jumps.
 
 Level 0 sequence
 ----------------
