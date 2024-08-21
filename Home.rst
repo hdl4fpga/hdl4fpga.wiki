@@ -26,7 +26,7 @@ level. By pressing ENTER, you move to a lower level, and by pressing EXIT, the
 focus goes up a level. When the lowest level is reached, pressing ENTER will
 cause the focused widget to start blinking. The new state is MODIFY, and by
 pressing INCREASE or DECREASE, the corresponding field can be changed. Pressing
-EXIT or ENTER will exit the MODIFY state and return to NAVIGATE
+EXIT or ENTER will exit the MODIFY state and return to NAVIGATE.
 The navigation sequence always remains on the same hierarchy level
 
 Level 0 sequence
