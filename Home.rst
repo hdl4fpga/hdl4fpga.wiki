@@ -18,6 +18,9 @@ Reading readings
 .. figure:: ./svg/readings.svg
 
 
+Navigation
+----------
+
 Sequence at level 0
 -------------------
 
