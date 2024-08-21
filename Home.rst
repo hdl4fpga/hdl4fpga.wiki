@@ -45,13 +45,13 @@ Navigation keys
 | RIGHT  | Enter    | Exit           |
 +--------+----------+----------------+
 
-Sequence at level 0
--------------------
+Level 0 sequence
+----------------
 
 .. figure:: ./svg/sequence0.svg
 
-Sequence at level 1
--------------------
+Level 1 sequence
+----------------
 
 .. figure:: ./svg/sequence1.svg
    :align: left
