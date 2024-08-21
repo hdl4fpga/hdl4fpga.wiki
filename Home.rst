@@ -17,15 +17,28 @@ Reading readings
 
 .. figure:: ./svg/readings.svg
 
-
 Navigation
 ----------
+
+Navigation keys
+---------------
+
++--------+----------+----------------+
+| Button | Navigate | Modify         |
++========+==========+================+
+| LEFT   | Up       | Exit           |
++--------+----------+----------------+
+| UP     | Previous | Increase value |
++--------+----------+----------------+
+| DOWN   | Next     | Decrease value |
++--------+----------+----------------+
+| RIGHT  | Enter    | Exit           |
++--------+----------+----------------+
 
 Sequence at level 0
 -------------------
 
 .. figure:: ./svg/sequence0.svg
-
 
 Sequence at level 1
 -------------------
@@ -39,18 +52,6 @@ Kits
 
 ULX3S_
 ------
-
-+--------+----------+----------------+
-| Button | Navigate | Modify         |
-+========+==========+================+
-| LEFT   | Up       | Exit           |
-+--------+----------+----------------+
-| UP     | Previous | Increase value |
-+--------+----------+----------------+
-| DOWN   | Next     | Decrease value |
-+--------+----------+----------------+
-| RIGHT  | Enter    | Exit           |
-+--------+----------+----------------+
 
 +-------------------------------------------------------+
 | Analag inputs                                         |
