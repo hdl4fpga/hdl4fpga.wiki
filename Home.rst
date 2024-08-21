@@ -14,13 +14,14 @@ focused and blink when they can be modified
 
 .. image:: ./svg/readings.svg
 
-.. image:: ./svg/sequence0.svg
+.. figure:: ./svg/sequence0.svg
 
    Sequence at level 0
 
 .. figure:: ./svg/sequence1.svg
 
    Sequence at level 1
+
 Kits
 ====
 
