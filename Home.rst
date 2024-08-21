@@ -13,6 +13,7 @@ focused and blink when they can be modified
 .. image:: ./img/app_scopeio/screenshot.jpeg
 
 .. figure:: ./svg/readings.svg
+
    Reading readings
 
 .. figure:: ./svg/sequence0.svg
