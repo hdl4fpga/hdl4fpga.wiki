@@ -30,6 +30,17 @@ EXIT or ENTER will exit the MODIFY state and return to NAVIGATE
 The navigation sequence always remains on the same hierarchy level
 The navigation sequence always keeps itself on the same hierarchy leve.
 
+Level 0 sequence
+----------------
+
+.. figure:: ./svg/sequence0.svg
+
+Level 1 sequence
+----------------
+
+.. figure:: ./svg/sequence1.svg
+   :align: left
+
 Navigation keys
 ---------------
 
@@ -44,17 +55,6 @@ Navigation keys
 +--------+----------+----------------+
 | RIGHT  | Enter    | Exit           |
 +--------+----------+----------------+
-
-Level 0 sequence
-----------------
-
-.. figure:: ./svg/sequence0.svg
-
-Level 1 sequence
-----------------
-
-.. figure:: ./svg/sequence1.svg
-   :align: left
 
 Kits
 ====
