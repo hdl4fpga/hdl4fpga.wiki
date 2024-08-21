@@ -15,6 +15,7 @@ focused and blink when they can be modified
 .. image:: ./svg/readings.svg
 
 .. image:: ./svg/sequence1.svg
+
 Kits
 ====
 
