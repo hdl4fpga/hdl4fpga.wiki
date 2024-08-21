@@ -12,6 +12,8 @@ focused and blink when they can be modified
 
 .. image:: ./img/app_scopeio/screenshot.jpeg
 
+.. image:: ./svg/readings.svg
+
 Kits
 ====
 
