@@ -3,12 +3,11 @@
 ScopeIO
 =======
 
-ScopeIO is a tool to display the waveforms of signals. These signals can be from
-inside the FPGA itself or can be external. In its simplest form, it is an
-oscilloscope.  The control can be standalone, using four buttons, or it can be
-remote, using LAN, USB, or a UART port. Widgets are highlighted when they are
-focused and blink when they can be modified
-
+ScopeIO is a tool for displaying waveforms of signals, which can originate
+either from within the FPGA itself or from external sources. In its simplest
+form, it functions as an oscilloscope. Control can be standalone, using four
+buttons, or remote, utilizing LAN, USB, or a UART port. Widgets are highlighted
+when focused and blink when they can be modified
 
 .. image:: ./img/app_scopeio/screenshot.jpeg
 
