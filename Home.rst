@@ -48,11 +48,26 @@ Kits
 ULX3S_
 ------
 
+Analog inputs
+-------------
+
 The ULX3S includes a MAX1112x, an ADC with eight input channels and a maximum
 sampling rate of 1 MHz. The sampling clock is overclocked to 1.024 MHz to
 improve display accuracy. Since the inputs are multiplexed, the number of inputs
 displayed is selected based on the time resolution chosen by the user. The
 available number of channels will be shown on the reading panel.
+
++---------------+------+------+------+------+------+------+------+
+| Analag inputs |      |      |      |      |      |      |      |
++===============+======+======+======+======+======+======+======+
+| GN14          | GP14 | GN15 | GP15 | GN16 | GP16 | GN17 | GP17 |
++---------------+------+------+------+------+------+------+------+
+
+Output display
+--------------
+
+The video interface resolution is compliant with a 1280x720 60Hz display
+monitor.
 
 Navigation keys
 ---------------
@@ -70,12 +85,6 @@ Navigation keys
 +--------+----------+----------------+
 
 .. image:: ./img/app_scopeio/scopeio-ulx3s.png
-
-+---------------+------+------+------+------+------+------+------+
-| Analag inputs |      |      |      |      |      |      |      |
-+===============+======+======+======+======+======+======+======+
-| GN14          | GP14 | GN15 | GP15 | GN16 | GP16 | GN17 | GP17 |
-+---------------+------+------+------+------+------+------+------+
 
 Test points
 
