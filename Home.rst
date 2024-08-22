@@ -51,7 +51,7 @@ ULX3S_
 Analog inputs
 -------------
 
-The ULX3S includes a MAX1112x, an ADC with eight input channels and a maximum
+The ULX3S includes a MAX1112x_, an ADC with eight input channels and a maximum
 sampling rate of 1 MHz. The sampling clock is overclocked to 1.024 MHz to
 improve display accuracy. Since the inputs are multiplexed, the number of inputs
 displayed is selected based on the time resolution chosen by the user. The
