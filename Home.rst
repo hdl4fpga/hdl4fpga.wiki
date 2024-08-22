@@ -56,6 +56,7 @@ sampling rate of 1 MHz. The sampling clock is overclocked to 1.024 MHz to
 improve display accuracy. Since the inputs are multiplexed, the number of inputs
 displayed is selected based on the time resolution chosen by the user. The
 available number of channels will be shown on the reading panel.
+The physical pin names are listed below
 
 +---------------+------+------+------+------+------+------+------+
 | Analag inputs |      |      |      |      |      |      |      |
@@ -84,12 +85,21 @@ Navigation keys
 | RIGHT  | Enter    | Exit           |
 +--------+----------+----------------+
 
+Test points
+-----------
+
+Eight digital output signals corresponding to the most significant bits of a
+20-bit digital counter can be used to test the analog inputs. The counter is fed
+with an input frequency of 25 MHz. The pin names are listed below
+
++--------------------+----------+---------+-------+-------+-------+------+------+------+
+| Digital outputs    |          |         |       |       |       |      |      |      |
++====================+==========+=========+=======+=======+=======+======+======+======+
+| Pin names          | GN27     | GP27    | GN26  | GP26  | GN25  | GP25 | GN24 | GP24 |
++--------------------+----------+---------+-------+-------+-------+------+------+------+
+| Frequency(rounded) | 3.05 KHz | 1.53KHz | 763Hz | 381Hz | 191Hz | 95Hz | 48Hz | 24Hz |
++--------------------+----------+---------+-------+-------+-------+------+------+------+
+
+
 .. image:: ./img/app_scopeio/scopeio-ulx3s.png
 
-Test points
-
-+-------------------------------------------------------+
-| Digital outputs                                       |
-+======+======+======+======+======+======+======+======+
-| GN27 | GP27 | GN26 | GP26 | GN25 | GP25 | GN24 | GP24 |
-+------+------+------+------+------+------+------+------+
