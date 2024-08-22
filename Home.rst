@@ -1,4 +1,5 @@
 .. _ULX3S: http://radiona.org/ulx3s
+.. _MAX1112x: https://www.analog.com/media/en/technical-documentation/data-sheets/max11120-max11128.pdf
 
 ScopeIO
 =======
@@ -47,6 +48,12 @@ Kits
 ULX3S_
 ------
 
+The ULX3S includes a MAX1112x, an ADC with eight input channels and a maximum
+sampling rate of 1 MHz. The sampling clock is overclocked to 1.024 MHz to
+improve display accuracy. Since the inputs are multiplexed, the number of inputs
+displayed is selected based on the time resolution chosen by the user. The
+available number of channels will be shown on the reading panel.
+
 Navigation keys
 ---------------
 
@@ -64,11 +71,11 @@ Navigation keys
 
 .. image:: ./img/app_scopeio/scopeio-ulx3s.png
 
-+-------------------------------------------------------+
-| Analag inputs                                         |
-+======+======+======+======+======+======+======+======+
-| GN14 | GP14 | GN15 | GP15 | GN16 | GP16 | GN17 | GP17 |
-+------+------+------+------+------+------+------+------+
++---------------+------+------+------+------+------+------+------+
+| Analag inputs |      |      |      |      |      |      |      |
++===============+======+======+======+======+======+======+======+
+| GN14          | GP14 | GN15 | GP15 | GN16 | GP16 | GN17 | GP17 |
++---------------+------+------+------+------+------+------+------+
 
 Test points
 
