@@ -51,7 +51,7 @@ ULX3S_
 ------
 
 
-bitfiles
+Bitfiles
 --------
 
 .. _apps_scopeio-ULX3S-12F-720p60.bit: bitfiles/app_scopeio/apps_scopeio-ULX3S-12F-720p60.bit
