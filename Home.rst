@@ -12,8 +12,6 @@ form, it functions as an oscilloscope. Control can be standalone, using four
 buttons, or remote, utilizing LAN, USB, or a UART port. Widgets are highlighted
 when focused and blink when they can be modified
 
-.. youtube:: ikcH4yUsTC4
-
 
 Reading description
 -------------------
