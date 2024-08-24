@@ -2,7 +2,7 @@
 .. _MAX1112x: https://www.analog.com/media/en/technical-documentation/data-sheets/max11120-max11128.pdf
 
 ScopeIO
-=======
+#######
 
 .. image:: ./img/app_scopeio/screenshot.jpeg
    :target: https://youtu.be/ikcH4yUsTC4
@@ -15,12 +15,12 @@ when focused and blink when they can be modified
 
 
 Reading description
--------------------
+*******************
 
 .. figure:: ./svg/readings.svg
 
 Navigation
-----------
+**********
 
 There are two hierarchy levels: level 0 and level 1. Pressing NEXT or PREVIOUS
 causes the focus to jump while keeping the focused widgets on the same level.
@@ -34,25 +34,24 @@ through all the corresponding widgets at that level. Think of it as having both
 fine-grain and coarse-grain navigation jumps.
 
 Level 0 sequence
-----------------
+================
 
 .. figure:: ./svg/sequence0.svg
 
 Level 1 sequence
-----------------
+================
 
 .. figure:: ./svg/sequence1.svg
-   :align: left
 
 Kits
-====
+****
 
 ULX3S_
-------
+******
 
 
 Bitfiles
---------
+========
 
 .. _apps_scopeio-ULX3S-12F-720p60.bit: bitfiles/app_scopeio/apps_scopeio-ULX3S-12F-720p60.bit
 .. _apps_scopeio-ULX3S-45F-720p60.bit: bitfiles/app_scopeio/apps_scopeio-ULX3S-45F-720p60.bit
@@ -72,7 +71,7 @@ Bitfiles
 .. image:: ./svg/ScopeIO-ULX3S.svg
 
 Analog inputs
--------------
+=============
 
 The ULX3S includes a MAX1112x_, an ADC with eight input channels and a maximum
 sampling rate of 1 MHz. The sampling clock is overclocked to 1.024 MHz to
@@ -88,13 +87,13 @@ The physical pin names are listed below
 +---------------+------+------+------+------+------+------+------+
 
 Output display
---------------
+==============
 
 The video interface resolution is compliant with a 1280x720 60Hz display
 monitor.
 
 Navigation keys
----------------
+===============
 
 +--------+----------+----------------+
 | Button | Navigate | Modify         |
@@ -109,7 +108,7 @@ Navigation keys
 +--------+----------+----------------+
 
 Test points
------------
+===========
 
 Eight digital output signals corresponding to the most significant bits of a
 20-bit digital counter can be used to test the analog inputs. The counter is fed
@@ -122,5 +121,3 @@ with an input frequency of 25 MHz. The pin names are listed below
 +--------------------+----------+---------+-------+-------+-------+------+------+------+
 | Frequency(rounded) | 3.05 KHz | 1.53KHz | 763Hz | 381Hz | 191Hz | 95Hz | 48Hz | 24Hz |
 +--------------------+----------+---------+-------+-------+-------+------+------+------+
-
-
