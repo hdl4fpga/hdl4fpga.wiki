@@ -51,7 +51,7 @@ ULX3S_
 
 
 Bitfiles
-********
+--------
 
 .. _apps_scopeio-ULX3S-12F-720p60.bit: bitfiles/app_scopeio/apps_scopeio-ULX3S-12F-720p60.bit
 .. _apps_scopeio-ULX3S-45F-720p60.bit: bitfiles/app_scopeio/apps_scopeio-ULX3S-45F-720p60.bit
@@ -71,7 +71,7 @@ Bitfiles
 .. image:: ./svg/ScopeIO-ULX3S.svg
 
 Analog inputs
-*************
+-------------
 
 The ULX3S includes a MAX1112x_, an ADC with eight input channels and a maximum
 sampling rate of 1 MHz. The sampling clock is overclocked to 1.024 MHz to
@@ -87,13 +87,13 @@ The physical pin names are listed below
 +---------------+------+------+------+------+------+------+------+
 
 Output display
-**************
+--------------
 
 The video interface resolution is compliant with a 1280x720 60Hz display
 monitor.
 
 Navigation keys
-***************
+---------------
 
 +--------+----------+----------------+
 | Button | Navigate | Modify         |
@@ -108,7 +108,7 @@ Navigation keys
 +--------+----------+----------------+
 
 Test points
-***********
+-----------
 
 Eight digital output signals corresponding to the most significant bits of a
 20-bit digital counter can be used to test the analog inputs. The counter is fed
