@@ -70,6 +70,12 @@ Bitfiles
 
 .. image:: ./svg/ScopeIO-ULX3S.svg
 
+Output display
+--------------
+
+The video interface resolution is compliant with a 1280x720 60Hz display
+monitor.
+
 Analog inputs
 -------------
 
@@ -85,12 +91,6 @@ The physical pin names are listed below
 +===============+======+======+======+======+======+======+======+
 | GN14          | GP14 | GN15 | GP15 | GN16 | GP16 | GN17 | GP17 |
 +---------------+------+------+------+------+------+------+------+
-
-Output display
---------------
-
-The video interface resolution is compliant with a 1280x720 60Hz display
-monitor.
 
 Navigation keys
 ---------------
