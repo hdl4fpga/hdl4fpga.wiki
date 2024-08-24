@@ -22,16 +22,16 @@ Reading description
 Navigation
 ----------
 
-There are two hierarchy levels: level 0 and level 1. When pressing NEXT or
-PREVIOUS, the focus jumps while keeping the focused widget on the corresponding
-level. Pressing ENTER moves the focus to a lower level, and pressing EXIT moves
-the focus up a level. When the lowest level is reached, pressing ENTER will
-cause the focused widget to start blinking. The new state is MODIFY, and by
-pressing INCREASE or DECREASE, the corresponding field can be changed. Pressing
-EXIT or ENTER will exit the MODIFY state and return to NAVIGATE. The navigation
-sequence always remains on the same hierarchy level, navigating through all the
-corresponding widgets at that level. Think of it as having fine-grain and
-coarse-grain navigation jumps.
+There are two hierarchy levels: level 0 and level 1. Pressing NEXT or PREVIOUS
+causes the focus to jump while keeping the focused widgets on the same level.
+Pressing ENTER moves the focus to a lower level, and pressing EXIT moves the
+focus up a level. When the lowest level is reached, pressing ENTER causes the
+focused widget to start blinking. This indicates the MODIFY state, where
+pressing INCREASE or DECREASE allows the corresponding field to be changed.
+Pressing EXIT or ENTER will exit the MODIFY state and return to NAVIGATE. The
+navigation sequence always stays within the same hierarchy level, navigating
+through all the corresponding widgets at that level. Think of it as having both
+fine-grain and coarse-grain navigation jumps.
 
 Level 0 sequence
 ----------------
