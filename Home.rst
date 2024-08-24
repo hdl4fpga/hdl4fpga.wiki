@@ -51,8 +51,6 @@ ULX3S_
 ------
 
 
-.. image:: ./svg/ScopeIO-ULX3S.svg
-
 Bitfiles
 --------
 
@@ -70,6 +68,8 @@ Bitfiles
 +---------+--------------------------------------+
 | LFEU85F | `apps_scopeio-ULX3S-85F-720p60.bit`_ |
 +---------+--------------------------------------+
+
+.. image:: ./svg/ScopeIO-ULX3S.svg
 
 Analog inputs
 -------------
