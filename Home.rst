@@ -51,7 +51,7 @@ ULX3S_
 ------
 
 
-.. image:: ./img/app_scopeio/scopeio-ulx3s.png
+.. image:: ./svg/ScopeIO-ULX3S.svg
 
 Bitfiles
 --------
