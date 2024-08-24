@@ -51,6 +51,8 @@ ULX3S_
 ------
 
 
+.. image:: ./img/app_scopeio/scopeio-ulx3s.png
+
 Bitfiles
 --------
 
@@ -121,6 +123,4 @@ with an input frequency of 25 MHz. The pin names are listed below
 | Frequency(rounded) | 3.05 KHz | 1.53KHz | 763Hz | 381Hz | 191Hz | 95Hz | 48Hz | 24Hz |
 +--------------------+----------+---------+-------+-------+-------+------+------+------+
 
-
-.. image:: ./img/app_scopeio/scopeio-ulx3s.png
 
