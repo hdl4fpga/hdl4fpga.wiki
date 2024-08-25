@@ -87,7 +87,7 @@ available number of channels will be shown on the reading panel.
 The physical pin names are listed below
 
 +---------------+------+------+------+------+------+------+------+
-| Analag inputs |      |      |      |      |      |      |      |
+| Analag inputs                                                  |
 +===============+======+======+======+======+======+======+======+
 | GN14          | GP14 | GN15 | GP15 | GN16 | GP16 | GN17 | GP17 |
 +---------------+------+------+------+------+------+------+------+
