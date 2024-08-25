@@ -115,7 +115,7 @@ Eight digital output signals corresponding to the most significant bits of a
 with an input frequency of 25 MHz. The pin names are listed below
 
 +--------------------+----------+---------+-------+-------+-------+------+------+------+
-| Digital outputs    |          |         |       |       |       |      |      |      |
+| Digital outputs                                                                      |
 +====================+==========+=========+=======+=======+=======+======+======+======+
 | Pin names          | GN27     | GP27    | GN26  | GP26  | GN25  | GP25 | GN24 | GP24 |
 +--------------------+----------+---------+-------+-------+-------+------+------+------+
