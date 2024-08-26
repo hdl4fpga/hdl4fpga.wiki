@@ -129,7 +129,9 @@ Bitfiles
 
 .. _apps_scopeio-arty.bit: bitfiles/app_scopeio/apps_scopeio-arty.bit
 
-`apps_scopeio-arty.bit`_ 
++==========================+
+| `apps_scopeio-arty.bit`_ |
++--------------------------+
 
 .. image:: ./svg/ScopeIO-arty.svg
    :width: 1080
