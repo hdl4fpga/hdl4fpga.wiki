@@ -48,6 +48,8 @@ Kits
 ULX3S_
 ======
 
+.. image:: ./svg/ScopeIO-ULX3S.svg
+
 Bitfiles
 --------
 
@@ -65,8 +67,6 @@ Bitfiles
 +---------+--------------------------------------+
 | LFEU85F | `apps_scopeio-ULX3S-85F-720p60.bit`_ |
 +---------+--------------------------------------+
-
-.. image:: ./svg/ScopeIO-ULX3S.svg
 
 Output display
 --------------
@@ -123,18 +123,18 @@ with an input frequency of 25 MHz. The pin names are listed below
 Arty
 ====
 
+.. image:: ./svg/ScopeIO-arty.svg
+   :width: 1080
+
+
 Bitfiles
 --------
 
 .. _apps_scopeio-arty.bit: bitfiles/app_scopeio/apps_scopeio-arty.bit
 
-+==========================+
++--------------------------+
 | `apps_scopeio-arty.bit`_ |
 +--------------------------+
-
-.. image:: ./svg/ScopeIO-arty.svg
-   :width: 1080
-
 
 Output display
 --------------
