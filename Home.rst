@@ -22,24 +22,24 @@ Reading description
 Navigation
 **********
 
-There are two hierarchy levels: level 0 and level 1. Pressing NEXT or PREVIOUS
-causes the focus to jump while keeping the focused widgets on the same level.
-Pressing ENTER moves the focus to a lower level, and pressing EXIT moves the
-focus up a level. When the lowest level is reached, pressing ENTER causes the
-focused widget to start blinking. This indicates the MODIFY state, where
-pressing INCREASE or DECREASE allows the corresponding field to be changed.
-Pressing EXIT or ENTER will exit the MODIFY state and return to NAVIGATE. The
-navigation sequence always stays within the same hierarchy level, navigating
-through all the corresponding widgets at that level. Think of it as having both
-fine-grain and coarse-grain navigation jumps.
+There are two hierarchy sequence: root sequence and sequence 1. Pressing NEXT or
+PREVIOUS causes the focus to jump while keeping the focused widgets on the same
+level.  Pressing ENTER moves the focus to a lower sequence, and pressing EXIT
+moves the focus up a sequence. When the lowest sequence is reached, pressing
+ENTER causes the focused widget to start blinking. This indicates the MODIFY
+state, where pressing INCREASE or DECREASE allows the corresponding field to be
+changed.  Pressing EXIT or ENTER will exit the MODIFY state and return to
+NAVIGATE. The navigation sequence always stays within the same hierarchy,
+navigating through all the corresponding widgets at that sequence. Think of it
+as having both fine-grain and coarse-grain navigation jumps.
 
-Level 0 sequence
-================
+Root sequence
+=============
 
 .. figure:: ./svg/sequence0.svg
 
-Level 1 sequence
-================
+Sequence 1
+==========
 
 .. figure:: ./svg/sequence1.svg
 
@@ -123,6 +123,9 @@ with an input frequency of 25 MHz. The pin names are listed below
 
 Arty
 ====
+
+.. image:: ./svg/ScopeIO-arty.svg
+
 
 +-------+---------+
 | video | Kit Pin |
