@@ -71,7 +71,7 @@ Bitfiles
 Output display
 --------------
 
-The video interface resolution is compatible with a 1280x720 60Hz display
+The video ouput resolution is compatible with a 1280x720 60Hz display
 monitor.
 
 Analog inputs
