@@ -125,6 +125,7 @@ Arty
 ====
 
 .. image:: ./svg/ScopeIO-arty.svg
+   :width: 1080
 
 
 +-------+---------+
