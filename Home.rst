@@ -128,7 +128,7 @@ Bitfiles
 
 .. _apps_scopeio-arty.bit: bitfiles/app_scopeio/apps_scopeio-arty.bit
 
-+--------------------------+
++==========================+
 | `apps_scopeio-arty.bit`_ |
 +--------------------------+
 
@@ -168,23 +168,23 @@ resolution chosen by the user. The available number of channels will be shown on
 the reading panel. The physical pin names are listed below
 
 +---------------+
-| V_P(+) V_N(-) |
+| V P(+) V N(-) |
 +---------------+
-| A6(+) A7(-)   |
+| A6 (+) A7 (-) |
 +---------------+
-| A8(+) A9(-)   |
+| A8 (+) A9 (-) |
 +---------------+
 | A10(+) A11(-) |
 +---------------+
-| A0(+)         |
+| A0            |
 +---------------+
-| A1(+)         |
+| A1            |
 +---------------+
-| A2(+)         |
+| A2            |
 +---------------+
-| A3(+)         |
+| A3            |
 +---------------+
-| A4(+)         |
+| A4            |
 +---------------+
 
 Navigation keys
