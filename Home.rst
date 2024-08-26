@@ -22,16 +22,15 @@ Reading description
 Navigation
 **********
 
-There are two hierarchy sequence: root sequence and sequence 1. Pressing NEXT or
-PREVIOUS causes the focus to jump while keeping the focused widgets on the same
-level.  Pressing ENTER moves the focus to a lower sequence, and pressing EXIT
-moves the focus up a sequence. When the lowest sequence is reached, pressing
-ENTER causes the focused widget to start blinking. This indicates the MODIFY
-state, where pressing INCREASE or DECREASE allows the corresponding field to be
-changed.  Pressing EXIT or ENTER will exit the MODIFY state and return to
-NAVIGATE. The navigation sequence always stays within the same hierarchy,
-navigating through all the corresponding widgets at that sequence. Think of it
-as having both fine-grain and coarse-grain navigation jumps.
+There are two sequences: the coarse-grain sequence and the fine-grain sequence.
+Pressing NEXT or PREVIOUS causes the focus to jump while keeping the focused
+widgets within the same sequence. While in the coarse-grain sequence, pressing
+ENTER moves the focus to the fine-grain sequence, and pressing EXIT moves the
+focus back to the coarse-grain sequence. When the fine-grain sequence is
+reached, pressing ENTER causes the focused widget to start blinking, indicating
+the MODIFY state. In this state, pressing INCREASE or DECREASE allows the
+corresponding field to be changed. Pressing EXIT or ENTER will exit the MODIFY
+state and return to NAVIGATE
 
 Root sequence
 =============
@@ -140,7 +139,7 @@ Bitfiles
 Output display
 --------------
 
-The video interface resolution is compatible with a 1920x1080 60Hz display
+The video output resolution is compatible with a 1920x1080 60Hz display
 monitor.
 
 +-------+----------+
