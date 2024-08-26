@@ -32,13 +32,13 @@ the MODIFY state. In this state, pressing INCREASE or DECREASE allows the
 corresponding field to be changed. Pressing EXIT or ENTER will exit the MODIFY
 state and return to NAVIGATE
 
-Root sequence
-=============
+Coarse-grain sequence
+=====================
 
 .. figure:: ./svg/sequence0.svg
 
-Sequence 1
-==========
+Fine-grain sequence
+===================
 
 .. figure:: ./svg/sequence1.svg
 
