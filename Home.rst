@@ -129,7 +129,7 @@ Bitfiles
 
 .. _apps_scopeio-arty.bit: bitfiles/app_scopeio/apps_scopeio-arty.bit
 
-+==========================+
++--------------------------+
 | `apps_scopeio-arty.bit`_ |
 +--------------------------+
 
