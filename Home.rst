@@ -161,6 +161,12 @@ monitor.
 Analog inputs
 -------------
 
+The Xilinx Artix-35T XADC has a maximum sampling rate of 1 MHz. The sampling
+clock is overclocked to 1.024 MHz to improve display accuracy. Since the inputs
+are multiplexed, the number of inputs displayed is selected based on the time
+resolution chosen by the user. The available number of channels will be shown on
+the reading panel. The physical pin names are listed below
+
 +---------------+
 | V_P(+) V_N(-) |
 +---------------+
@@ -180,6 +186,21 @@ Analog inputs
 +---------------+
 | A4(+)         |
 +---------------+
+
+Navigation keys
+---------------
+
++--------+----------+----------------+
+| Button | Navigate | Modify         |
++========+==========+================+
+| BTN3   | Exit     | Exit           |
++--------+----------+----------------+
+| BTN2   | Previous | Increase value |
++--------+----------+----------------+
+| BTN1   | Next     | Decrease value |
++--------+----------+----------------+
+| BTN0   | Enter    | Exit           |
++--------+----------+----------------+
 
 Test points
 -----------
