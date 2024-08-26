@@ -124,9 +124,22 @@ with an input frequency of 25 MHz. The pin names are listed below
 Arty
 ====
 
+Bitfiles
+--------
+
+.. _apps_scopeio-arty.bit: bitfiles/app_scopeio/apps_scopeio-arty.bit
+
+`apps_scopeio-arty.bit`_ 
+
 .. image:: ./svg/ScopeIO-arty.svg
    :width: 1080
 
+
+Output display
+--------------
+
+The video interface resolution is compatible with a 1920x1080 60Hz display
+monitor.
 
 +-------+---------+
 | video | Kit Pin |
@@ -144,6 +157,8 @@ Arty
 | GND   | JA5     |
 +-------+---------+
 
+Analog inputs
+-------------
 
 +---------------+
 | Analog inputs |
@@ -167,6 +182,8 @@ Arty
 | A4(+)         |
 +---------------+
 
+Test points
+-----------
 
 +---------+---------+---------+---------+---------+---------+---------+---------+---------+
 | cntr(0) | cntr(1) | cntr(2) | cntr(3) | cntr(4) | cntr(5) | cntr(6) | cntr(7) | cntr(8) |
