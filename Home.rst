@@ -54,6 +54,7 @@ Bitfiles
 --------
 
 .. _apps_scopeio-ULX3S-12F-720p60.bit: bitfiles/app_scopeio/apps_scopeio-ULX3S-12F-720p60.bit
+.. _apps_scopeio-ULX3S-12F-720p60.bit: bitfiles/app_scopeio/apps_scopeio-ULX3S-25F-720p60.bit
 .. _apps_scopeio-ULX3S-45F-720p60.bit: bitfiles/app_scopeio/apps_scopeio-ULX3S-45F-720p60.bit
 .. _apps_scopeio-ULX3S-85F-720p60.bit: bitfiles/app_scopeio/apps_scopeio-ULX3S-85F-720p60.bit
 
@@ -62,6 +63,8 @@ Bitfiles
 | FPGA    | Bitfiles                             |
 +=========+======================================+
 | LFEU12F | `apps_scopeio-ULX3S-12F-720p60.bit`_ |
++---------+--------------------------------------+
+| LFEU25F | `apps_scopeio-ULX3S-25F-720p60.bit`_ |
 +---------+--------------------------------------+
 | LFEU45F | `apps_scopeio-ULX3S-45F-720p60.bit`_ |
 +---------+--------------------------------------+
