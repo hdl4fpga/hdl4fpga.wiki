@@ -170,25 +170,25 @@ are multiplexed, the number of inputs displayed is selected based on the time
 resolution chosen by the user. The available number of channels will be shown on
 the reading panel. The physical pin names are listed below
 
-+---------------+
-| V P(+) V N(-) |
-+---------------+
-| A6 (+) A7 (-) |
-+---------------+
-| A8 (+) A9 (-) |
-+---------------+
-| A10(+) A11(-) |
-+---------------+
-| A0            |
-+---------------+
-| A1            |
-+---------------+
-| A2            |
-+---------------+
-| A3            |
-+---------------+
-| A4            |
-+---------------+
++-----------+
+| V P+ V N- |
++-----------+
+| A6+ A7-   |
++-----------+
+| A8+ A9-   |
++-----------+
+| A10+ A11- |
++-----------+
+| A0        |
++-----------+
+| A1        |
++-----------+
+| A2        |
++-----------+
+| A3        |
++-----------+
+| A4        |
++-----------+
 
 Navigation keys
 ---------------
