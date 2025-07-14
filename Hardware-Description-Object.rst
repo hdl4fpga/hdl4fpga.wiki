@@ -937,9 +937,10 @@ Compile times
 Compile times are important, and the most extensive use of objects within
 HDL4FPGA is found in the usbdev project. To test this, Lattice Diamond and
 Quartus WEB, which are among the mentioned synthesis tools, have been selected.
-This selection is due to usbdev having been ported to those platforms.The
-workstation used for testing this project is configured with an i7-12700KF
-processor and 16GB of DDR4 3200 RAM
+This selection is due to the usbdev project having been created for those platforms.
+
+The workstation used for testing this project is configured with an i7-12700KF
+processor and 16GB of DDR4 3200 RAM.
 
 ===============
 Lattice Diamond
