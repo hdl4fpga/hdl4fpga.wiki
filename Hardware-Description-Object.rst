@@ -61,7 +61,7 @@ can be compiled and run using GHDL with the following command:
 
 .. code-block:: bash
     
-    ghdl -c hdoo.vhd testbench.vhd -r testbench
+    ghdl -c hdo.vhd testbench.vhd -r testbench
 
 This will produce the output:
 
