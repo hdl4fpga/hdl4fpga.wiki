@@ -882,7 +882,8 @@ Returning multiple value
 
 VHDL requires the definition of a record type to return multiple values. This
 proves quite annoying when only a single function needs to do so, and the
-situation worsens considerably if these cases are frequent
+situation worsens considerably if these cases are frequent.
+
 This function needs to return three different values. Instead of defining a
 record type that would be used solely by this function, an HDO object is
 returned instead.
