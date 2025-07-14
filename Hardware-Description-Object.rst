@@ -664,15 +664,16 @@ Compiling and running will produce the following output:
 
 .. code-block:: text
 
-    @0ms:(report note): sdram_addr   : { ba : 2, row : 13, col : 9}
-    @0ms:(report note): generation   : ddr
-    @0ms:(report note): bank   right : 1
-    @0ms:(report note): row    right : 12
-    @0ms:(report note): column right : 8
-    @0ms:(report note): dq     right : 15
-    @0ms:(report note): dm     right : 1
-    @0ms:(report note): tWR          : 1.5000000000000002e-8
-    @0ms:(report note): cas latency  : 4
+    testbench.vhd:35:9:@0ms:(report note): sdram_addr   : { ba : 2, row : 13, col : 9}
+    testbench.vhd:36:9:@0ms:(report note): generation   : ddr
+    testbench.vhd:37:9:@0ms:(report note): bank   right : 1
+    testbench.vhd:38:9:@0ms:(report note): row    right : 12
+    testbench.vhd:39:9:@0ms:(report note): column right : 8
+    testbench.vhd:40:9:@0ms:(report note): dq     right : 15
+    testbench.vhd:41:9:@0ms:(report note): dm     right : 1
+    testbench.vhd:42:9:@0ms:(report note): tWR          : 1.5000000000000002e-8
+    testbench.vhd:43:9:@0ms:(report note): cas latency  : 4
+
 
 **************
 Default values
@@ -908,13 +909,14 @@ The output of this code is:
 
 .. code-block:: text
 
-    testbench.vhd:18:17:@0ms:(report note): hello world
-    testbench.vhd:18:17:@0ms:(report note): hola mundo
-    testbench.vhd:18:17:@0ms:(report note): Bonjour le monde
-    testbench.vhd:18:17:@0ms:(report note): Hallo Welt
-    testbench.vhd:18:17:@0ms:(report note): zdravo svijete
-    testbench.vhd:18:17:@0ms:(report note): Ciao mondo
-    testbench.vhd:18:17:@0ms:(report note): olá mundo
+    testbench.vhd:17:9:@0ms:(report note): hello world
+    testbench.vhd:17:9:@0ms:(report note): hola mundo
+    testbench.vhd:17:9:@0ms:(report note): Bonjour le monde
+    testbench.vhd:17:9:@0ms:(report note): Hallo Welt
+    testbench.vhd:17:9:@0ms:(report note): zdravo svijete
+    testbench.vhd:17:9:@0ms:(report note): Ciao mondo
+    testbench.vhd:17:9:@0ms:(report note): olá mundo
+
 
 The double star operator accepts an integer as its second argument to return the
 element at that position. This acts as a shortcut, allowing you to avoid a more
