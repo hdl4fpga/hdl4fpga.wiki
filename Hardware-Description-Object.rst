@@ -1037,7 +1037,7 @@ HDO syntax
    
    list   : '[' { value ',' } value ']';
           | '{' { value ',' } value '}'
-		  | value
+          | value
           ;
    
    tag    : string
