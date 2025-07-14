@@ -654,7 +654,7 @@ default value of 3 is used.
 .. code-block:: vhdl
  
     port (
-        ctlr_cl : in std_logic_vector(hdo(string'(hdo(generation_db)**("."&string'(hdo(sdram_data)**".generation=sdr"))))**".length.cl=3"-1 downto 0) := (others => '0');
+        ctlr_cl : in std_logic_vector(string'(generation_db**("."&string'(sdram_data**".generation=sdr")))**".length.cl=3"-1 downto 0) := (others => '0');
     
 ******
 usbdev 
