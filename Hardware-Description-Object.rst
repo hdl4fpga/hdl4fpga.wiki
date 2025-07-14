@@ -277,7 +277,7 @@ using .data.dq and .data.dm, respectively
     end;
 
     architecture hdo_tb of testbench is
-        constant sdram_orgz : string := "{"         &
+        constant sdram_orgz : string := "{"        &
             "addr : { ba : 2, row : 13, col : 9}," &
             "data : { dm : 2, dq  : 16}}";
         constant sdram_addr : string := sdram_orgz**".addr";
