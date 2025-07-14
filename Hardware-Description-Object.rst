@@ -63,8 +63,7 @@ can be compiled and run using GHDL with the following command:
     
     ghdl -c hdoo.vhd testbench.vhd -r testbench
 
-The output will be:
-
+This will produce the output:
 
 .. code-block:: text
 
@@ -84,8 +83,7 @@ the new line will be :
 
     report helloworld**".es='language not set'";
 
-
-After compiling and running the with new modification, the output will be :
+After recompilation and execution, the output will be:
 
 .. code-block:: text
 
@@ -97,11 +95,6 @@ printed instead. This message is configured after the equals sign (=).
 ***********************
 A synchronous DRAM case 
 ***********************
-
-.. code-block:: javascript
-
-    const sdram_addr = { ba :2, row :13, col : 9 };
-    const ba = sdram_addr.ba;
 
 To demonstrate how HDO works in a hardware context, a parameter for a
 Synchronous DRAM address bus will be defined. This bus would be composed of two
@@ -129,8 +122,7 @@ following sentence:
 
     constant ba : string := sdram_addr**".ba";
 
-After compiling the HDO package along with the following snippet and running the
-testbench
+A testbench illustrating this is:
 
 .. code-block:: vhdl
     :caption: testbench.vhd
@@ -151,7 +143,7 @@ testbench
         end process;
     end;
 
-The output will be : 
+Compiling and running this testbench will yield:
 
 .. code-block:: text
 
@@ -160,14 +152,6 @@ The output will be :
 *******************************
 Defining VHDL array constraints 
 *******************************
-
-.. code-block:: javascript
-
-    const sdram_addr = { ba :2, row :13, col : 9 };
-
-    var ba=[];  ba.length  = sdram_addr.ba;
-    var row=[]; row.length = sdram_addr.row;
-    var col=[]; col.length = sdram_addr.col;
 
 The HDO package defines the double star operator (**) to return an integer
 value, which can then be used to define array constraints. The following code
@@ -209,7 +193,7 @@ A complete testbench is provided below.
         end process;
     end;
 
-Compiling and running with GHDL gives the following output:
+Compiling and running this with GHDL will produce:
 
 .. code-block:: text
 
@@ -221,19 +205,6 @@ Compiling and running with GHDL gives the following output:
 **************
 Nested objects
 **************
-
-.. code-block:: javascript
-
-    const sdram_orgz = {
-        addr : { ba : 2, row : 13, col :  9},
-        data : { dm : 2, dq : 16}};
-    const sdram_addr = sdram_orgz.addr;
-
-    var ba=[];  ba.length  = sdram_addr.ba;
-    var row=[]; row.length = sdram_addr.row;
-    var col=[]; col.length = sdram_addr.col;
-    var dq=[];  dq.length  = sdram_orgz.data.dq;
-    var dm=[];  dm.length  = sdram_orgz.data.dm;
 
 A new sdram_orgz object is added by the following code. This object defines a
 data organization for dq and dm, having values of 16 and 2, respectively. The
@@ -264,6 +235,7 @@ using .data.dq and .data.dm, respectively
     signal dq : std_logic_vector(0 to sdram_orgz**".data.dq"-1);
     signal dm : std_logic_vector(0 to sdram_orgz**".data.dm"-1);
 
+A comprehensive testbench for nested objects:
 
 .. code-block:: vhdl
     :caption: testbench.vhd
@@ -301,7 +273,7 @@ using .data.dq and .data.dm, respectively
         end process;
     end;
 
-Running the code, it got.
+Running this code produces:
 
 .. code-block:: text
 
@@ -409,7 +381,7 @@ The testbench for sdram_chip is provided below.
        end process;
     end;
 
-Output of the code:
+The output of this code is:
 
 .. code-block:: text
 
@@ -426,53 +398,6 @@ Output of the code:
 *****************
 Working as object
 *****************
-
-.. code-block:: javascript
-
-    const sdram_db = {
-        'MT48LC16M16MA2-7E' : {
-    		generation : 'sdr',  
-    		orgz : {
-    			addr : { ba : 2, row : 13, col : 9}, 
-    			data : { dm : 2, dq : 16}}, 
-    			tmng : {
-    				tWR   : 25.0e-9,
-    				tRCD  : 15.0e-9,
-    				tRP   : 15.00e-9,
-    				tMRD  : 15.0e-9,
-    				tRFC  :  66.0e-9,
-    				tREFI : 7.8125e-6}},
-        'MT46V16M16M-6T' : {
-    		generation : 'ddr',
-    		orgz : {
-    			addr : { ba : 2, row : 13, col : 9},
-    			data : { dm : 2, dq : 16}},
-    			tmng : {
-    				tWR   : 15.0e-9,
-    				tRCD  : 15.0e-9,
-    				tRP   : 15.00e-9,
-    				tMRD  : 12.0e-9,
-    				tRFC  :  72.0e-9,
-    				tREFI : 7.8125e-6}}};
-    const generation_db = {
-         		sdr : {
-                    bl   : { '000' : 0, '001' : 1, '010' : 2, '011' : 4 },
-                    cl   : { '001' : 1, '010' : 2, '011' : 3 },
-                    tmng : {
-                        tPreRST : 100.0e-6,
-                        cDLL    : 200,
-                        tCAS    : 15.0e-9}},
-                ddr : {
-                    bl   : { '001' : 2, '010' : 4, '011' : 8},
-                    cl   : { '010' : 4, '110' : 5, '011' : 6},
-                    cwl  : { '000' : 2},
-                    tmng : {
-                        tPreRST : 200.0e-6,
-                        cDLL    : 200,
-                        tCAS    : 15.0e-9}}};
-    const sdram_chip = sdram_db['MT48LC16M16MA2-7E'];
-
-    console.log(generation_db[sdram_chip.generation].cl['001']);
 
 The next step is to add an SDRAM chip database. Within this database, each
 object represents a chip, with all its corresponding parameters nested inside.
@@ -524,14 +449,7 @@ parameters that depend solely on the generation.
 
     report "cas latency : " & string'((generation_db**('.'&string'(sdram_chip**".generation")))**".cl.'001'");
 
-The following line would be the equivalent in JavaScript:
-
-.. code-block:: javascript
-
-    console.log(generation_db[sdram_chip.generation].cl['001']);
-
-The following is a full example to compile and run
-
+A full example for compilation and execution:
 
 .. code-block:: vhdl
     :caption: testbench.vhd
