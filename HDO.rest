@@ -1,45 +1,9 @@
 .. contents:: 
    :depth: 2
 
-Description
------------
-
-`HDO <https://github.com/hdl4fpga/hdl4fpga/tree/dev/library/basic/hdo-dbg.vhd>`_ is
-a standalone VHDL package that facilitates the extraction of substring field values.
-The string syntax is an extension of the JavaScript objects. 
-
-Testing
--------
-
-- Example:
-
-  .. code-block::VHDL
-
-     process 
-     begin
-         report "VALUE -> " & resolve("[ 0, [ tag2 : abcde, tag3 : 12345 ]] [1]['tag3']");
-         wait;
-     end process;
-       
-- Compile
-
-  .. code-block::
-
-     ghdl -a hdl4fpga/library/hdo-dbg.vhd 
-     ghdl -a hdl4fpga/library/testbench.vhd
-     ghdl -a hdl4fpga/library/hdo_tb.vhd
-     ghdl -r testbench
-
-- Return value
-
-  .. code-block::
-
-    VALUE -> 12345
-
-- Try yours
-
-  Edit `hdo_tb.vhd <https://github.com/hdl4fpga/hdl4fpga/tree/dev/library/testbench/hdo_tb.vhd>`_
-  and recompile
+##########################################################################
+Hardware Description Object: A VHDL Package for JSON-like Parameter Access
+##########################################################################
 
 HDO string syntax
 -----------------
@@ -59,8 +23,9 @@ HDO string syntax
           | list
           ;
    
-   list   : '[' { object ',' } object ']';
-          | '{' { object ',' } object '}'
+   list   : '[' { value ',' } value ']';
+          | '{' { value ',' } value '}'
+		  : value
           ;
    
    tag    : string ;
