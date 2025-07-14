@@ -305,12 +305,13 @@ Running the code, it got.
 
 .. code-block:: text
 
-    @0ms:(report note): sdram_addr   : { ba : 2, row : 13, col :  9}
-    @0ms:(report note): bank   right : 1
-    @0ms:(report note): row    right : 12
-    @0ms:(report note): column right : 8
-    @0ms:(report note): dq     right : 15
-    @0ms:(report note): dm     right : 1
+    testbench.vhd:24:9:@0ms:(report note): sdram_addr   : { ba : 2, row : 13, col : 9}
+    testbench.vhd:25:9:@0ms:(report note): bank   right : 1
+    testbench.vhd:26:9:@0ms:(report note): row    right : 12
+    testbench.vhd:27:9:@0ms:(report note): column right : 8
+    testbench.vhd:28:9:@0ms:(report note): dq     right : 8
+    testbench.vhd:29:9:@0ms:(report note): dm     right : 8
+
 
 ****************************************
 String values and floating point numbers
@@ -412,14 +413,15 @@ Output of the code:
 
 .. code-block:: text
 
-    @0ms:(report note): sdram_addr   : {ba  :  2,row : 13,col : 9}
-    @0ms:(report note): generation   : sdr
-    @0ms:(report note): bank   right : 1
-    @0ms:(report note): row    right : 12
-    @0ms:(report note): column right : 8
-    @0ms:(report note): dq     right : 15
-    @0ms:(report note): dm     right : 1
-    @0ms:(report note): tWR          : 2.5000000000000002e-8
+    testbench.vhd:38:8:@0ms:(report note): sdram_addr   : {ba  :  2,row : 13,col :  9}
+    testbench.vhd:39:8:@0ms:(report note): generation   : sdr
+    testbench.vhd:40:8:@0ms:(report note): bank   right : 1
+    testbench.vhd:41:8:@0ms:(report note): row    right : 12
+    testbench.vhd:42:8:@0ms:(report note): column right : 8
+    testbench.vhd:43:8:@0ms:(report note): dq     right : 15
+    testbench.vhd:44:8:@0ms:(report note): dm     right : 1
+    testbench.vhd:45:8:@0ms:(report note): tWR          : 2.5000000000000002e-8
+
 
 *****************
 Working as object
@@ -585,15 +587,15 @@ Output:
 
 .. code-block:: text
 
-    @0ms:(report note): sdram_addr   : { ba : 2, row : 13, col : 9}
-    @0ms:(report note): generation   : sdr
-    @0ms:(report note): bank   right : 1
-    @0ms:(report note): row    right : 12
-    @0ms:(report note): column right : 8
-    @0ms:(report note): dq     right : 15
-    @0ms:(report note): dm     right : 1
-    @0ms:(report note): tWR          : 2.5000000000000002e-8
-    @0ms:(report note): cas latency  : 1
+    testbench.vhd:35:9:@0ms:(report note): sdram_addr   : { ba : 2, row : 13, col : 9}
+    testbench.vhd:36:9:@0ms:(report note): generation   : sdr
+    testbench.vhd:37:9:@0ms:(report note): bank   right : 1
+    testbench.vhd:38:9:@0ms:(report note): row    right : 12
+    testbench.vhd:39:9:@0ms:(report note): column right : 8
+    testbench.vhd:40:9:@0ms:(report note): dq     right : 15
+    testbench.vhd:41:9:@0ms:(report note): dm     right : 1
+    testbench.vhd:42:9:@0ms:(report note): tWR          : 2.5000000000000002e-8
+    testbench.vhd:43:9:@0ms:(report note): cas latency  : 1
 
 ==========================================
 Getting parameters for another part number
@@ -642,21 +644,21 @@ This example is for MT46V16M16M-6T part number
 
         signal dq  : std_logic_vector(0 to sdram_chip**".orgz.data.dq"-1);
         signal dm  : std_logic_vector(0 to sdram_chip**".orgz.data.dm"-1);
+    begin
+        process
         begin
-            process
-            begin
-                report "sdram_addr   : " & sdram_addr;
-                report "generation   : " & string'(sdram_chip**".generation");
-                report "bank   right : " & natural'image(ba'right);
-                report "row    right : " & natural'image(row'right);
-                report "column right : " & natural'image(col'right);
-                report "dq     right : " & natural'image(dq'right);
-                report "dm     right : " & natural'image(dm'right);
-                report "tWR          : " & real'image(sdram_chip**".tmng.tWR");
-                report "cas latency  : " & natural'image((generation_db**('.'&string'(sdram_chip**".generation")))**".cl.'010'");
-                wait;
-            end process;
-        end;
+            report "sdram_addr   : " & sdram_addr;
+            report "generation   : " & string'(sdram_chip**".generation");
+            report "bank   right : " & natural'image(ba'right);
+            report "row    right : " & natural'image(row'right);
+            report "column right : " & natural'image(col'right);
+            report "dq     right : " & natural'image(dq'right);
+            report "dm     right : " & natural'image(dm'right);
+            report "tWR          : " & real'image(sdram_chip**".tmng.tWR");
+            report "cas latency  : " & natural'image((generation_db**('.'&string'(sdram_chip**".generation")))**".cl.'010'");
+            wait;
+        end process;
+    end;
 
 Compiling and running will produce the following output: 
 
