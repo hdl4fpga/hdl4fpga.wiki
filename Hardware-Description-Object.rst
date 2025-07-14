@@ -596,11 +596,9 @@ Compiling and running will produce the following output:
     testbench.vhd:42:9:@0ms:(report note): tWR          : 1.5000000000000002e-8
     testbench.vhd:43:9:@0ms:(report note): cas latency  : 4
 
-
 **************
 Default values
 **************
-
 It might be that the required tag is not set. If that is the case, a null string
 is returned, but if a value is required, a default value can be set
 
@@ -649,7 +647,7 @@ been set. Below there's an example of such a case.
  
     constant sdram_addr : string := sdram_orgz**".data={dq : 8, dm : 1}";
 
-This snippet constrains the range of ports based on the SDRAM generation.
+The next snippet constrains the range of ports based on the SDRAM generation.
 sdram_data contains the chip parameters necessary to generate the SDRAM
 controller. The length of the cl (CAS Latency) is determined by the generation.
 
