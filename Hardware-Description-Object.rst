@@ -301,7 +301,7 @@ rate generation.
     "generation : sdr,"
 
 Strings can be escaped by enclosing them within single quotes (') or double
-quotes ("). Characters can be escaped using a backslash (\)
+quotes ("). Characters can be escaped using a backslash (\\)
 
 Timing parameters are also added to the new object sdram_chip so that the
 required number of cycles to control the device can be calculated. As the cycles
