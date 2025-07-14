@@ -99,10 +99,12 @@ A synchronous DRAM case
 To demonstrate how HDO works in a hardware context, a parameter for a
 Synchronous DRAM address bus will be defined. This bus would be composed of two
 bank address lines, thirteen row address lines, and nine column address lines. 
+
 For each of these, a corresponding element will be defined, and their respective
 tags will be ba, row, and col. Each element is composed of its tag followed by a
 colon (:) and its content. Individual elements are separated by a comma (,), and
 the entire structure will be enclosed within matching brackets ({}).
+
 The resulting format will be: {ba : 2, row : 13, col : 9}. This value will be
 used for the initialization of the string constant sdram_addr, as shown on the
 following line.
@@ -300,6 +302,7 @@ rate generation.
 
 Strings can be escaped by enclosing them within single quotes (') or double
 quotes ("). Characters can be escaped using a backslash (\)
+
 Timing parameters are also added to the new object sdram_chip so that the
 required number of cycles to control the device can be calculated. As the cycles
 depend on the desired operating frequency, their values are represented as
@@ -401,6 +404,7 @@ Working as object
 
 The next step is to add an SDRAM chip database. Within this database, each
 object represents a chip, with all its corresponding parameters nested inside.
+
 As new SDRAM generations appear, new timing parameters are introduced. Some of
 these parameters depend solely on the generation, while others are dependent on
 both the generation and the specific chip. The next code shows this new object
@@ -599,6 +603,7 @@ Default values
 
 It might be that the required tag is not set. If that is the case, a null string
 is returned, but if a value is required, a default value can be set
+
 None of the generations in generation_db possesses a valid cl '111' tag. If a
 non-null value is required, it can be set to a default value. In this case, a
 negative value is used to indicate an invalid state.
@@ -611,6 +616,7 @@ Default values can be anything, including objects. This proves very useful
 because it eliminates the need to export parameters from lower to upper
 components. If the user provides the object, the corresponding block will be
 activated.
+
 The following snippet initializes the waveform constant with 'none' in case the
 object has not been set
 
@@ -646,6 +652,7 @@ been set. Below there's an example of such a case.
 This snippet constrains the range of ports based on the SDRAM generation.
 sdram_data contains the chip parameters necessary to generate the SDRAM
 controller. The length of the cl (CAS Latency) is determined by the generation.
+
 While most generations have a cl length of 3, DDR3 uses a length of 4. By adding
 a length object, which holds the cl register's length, within the DDR3
 generation, the port range can be set to 4. If the length object isn't found, a
@@ -656,6 +663,30 @@ default value of 3 is used.
     port (
         ctlr_cl : in std_logic_vector(string'(generation_db**("."&string'(sdram_data**".generation=sdr")))**".length.cl=3"-1 downto 0) := (others => '0');
     
+========================
+Analyzing the expression
+========================
+
+.. code-block:: vhdl
+    
+    string'(generation_db**("."&string'(sdram_data**".generation=sdr")))**".length.cl=3"
+
+First, sdram_data**".generation" retrieves the generation to which the chip
+belongs. If the .generation element is not present, the default value sdr will be
+returned.
+
+With this returned generation, a lookup is performed on the generation_db
+database to retrieve an object's length. That object contains the length of the
+SDRAM CL register. If the length object is not defined, a default value of 3 is
+returned.
+
+The string' is a VHDL qualifier expression that some compilers require to
+specify which overloaded function is being called.
+
+In essence, this expression dynamically determines the CAS Latency (CL) register
+length for an SDRAM chip based on its generation, with fallbacks to default
+values if specific information is missing.
+
 ******
 usbdev 
 ******
@@ -770,15 +801,17 @@ from 0.
 The snippet above should output the element at position 1 of endpoints.
 Configurations and interfaces are also objects whose elements lack tags. While
 tags can be added for self-documentation, functions used to build the USB
-descriptor memory blocks won't use them, as those functions access element
+descriptor memory blocks won't use them, as those functions access element by
+position.
 
 ===============
 Greetings World
 ===============
 
-The next example shows the use of accessing elements by position. The function
-print will print the message if it is not null, returning true when no. The loop
-inside the process will run till the print function returns false.  
+The next example demonstrates accessing elements by position. The function
+prints the message if it is not null and returns true; otherwise, it returns
+false. The loop inside the process will run until the print function returns
+false.
 
 .. code-block:: vhdl
     :caption: testbench.vhd
