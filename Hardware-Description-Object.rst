@@ -1014,9 +1014,9 @@ more thorough testing.
 
 This seems to be an Easter Egg of VHDL, hidden since 1987
 
-*****************
-HDO string syntax
-*****************
+**********
+HDO syntax
+**********
 
 .. code-block::
 
