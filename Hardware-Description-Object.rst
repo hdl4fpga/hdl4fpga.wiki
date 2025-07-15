@@ -269,8 +269,8 @@ A comprehensive testbench for nested objects:
             report "bank   right : " & natural'image(ba'right);
             report "row    right : " & natural'image(row'right);
             report "column right : " & natural'image(col'right);
-            report "dq     right : " & natural'image(col'right);
-            report "dm     right : " & natural'image(col'right);
+            report "dq     right : " & natural'image(dq'right);
+            report "dm     right : " & natural'image(dm'right);
             wait;
         end process;
     end;
@@ -283,8 +283,8 @@ Running this code produces:
     testbench.vhd:25:9:@0ms:(report note): bank   right : 1
     testbench.vhd:26:9:@0ms:(report note): row    right : 12
     testbench.vhd:27:9:@0ms:(report note): column right : 8
-    testbench.vhd:28:9:@0ms:(report note): dq     right : 8
-    testbench.vhd:29:9:@0ms:(report note): dm     right : 8
+    testbench.vhd:28:9:@0ms:(report note): dq     right : 15
+    testbench.vhd:29:9:@0ms:(report note): dm     right : 1
 
 
 ****************************************
