@@ -520,7 +520,7 @@ Output:
 Getting parameters for another part number
 ==========================================
 
-When the part number ID is changed to 'MT46V16M16M-6T', the corresponding new
+When the part number ID is changed to *'MT46V16M16M-6T'*, the corresponding new
 parameters are obtained.
 
 .. code-block:: vhdl
