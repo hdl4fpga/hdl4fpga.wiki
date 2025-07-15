@@ -899,7 +899,7 @@ shown here
     end;
 
 The returned object is assigned to the constant layout. Then, the element
-content is converted into std_logic_vector and loaded into section_content.
+content is converted into *std_logic_vector* and loaded into section_content.
 
 
 .. code-block:: vhdl
