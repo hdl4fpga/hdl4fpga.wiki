@@ -69,7 +69,7 @@ This will produce the output:
 
     testbench.vhd:21:9:@0ms:(report note): hello world
 
-To change the language, for example to Spanish, simply change the code en to es
+To change the language, for example to Spanish, simply change the code *en* to *es*
 in the line.
 
 .. code-block:: vhdl
@@ -96,28 +96,28 @@ printed instead. This message is configured after the equals sign (=).
 A synchronous DRAM case 
 ***********************
 
-To demonstrate how HDO works in a hardware context, a parameter for a
+To demonstrate how *HDO* works in a hardware context, a parameter for a
 Synchronous DRAM address bus will be defined. This bus would be composed of two
 bank address lines, thirteen row address lines, and nine column address lines. 
 
 For each of these, a corresponding element will be defined, and their respective
-tags will be ba, row, and col. Each element is composed of its tag followed by a
-colon (:) and its content. Individual elements are separated by a comma (,), and
-the entire structure will be enclosed within matching brackets ({}).
+tags will be *ba*, *row*, and *col*. Each element is composed of its tag
+followed by a colon (:) and its content. Individual elements are separated by a
+comma (,), and the entire structure will be enclosed within matching brackets
+({}).
 
-The resulting format will be: {ba : 2, row : 13, col : 9}. This value will be
-used for the initialization of the string constant sdram_addr, as shown on the
+The resulting format will be: *{ba : 2, row : 13, col : 9}*. This value will be
+used for the initialization of the string constant *sdram_addr*, as shown on the
 following line.
-
   
 .. code-block:: vhdl
 
     constant sdram_addr : string := "{ba : 2, row : 13, col : 9}";
 
 To access the content of each element, the double star operator (**) is applied
-to sdram_addr as the first operand, followed by a dot (.) and the tag of the
+to *sdram_addr* as the first operand, followed by a dot (.) and the tag of the
 element whose content is sought. The double star operator (**) is defined in the
-hdo package. The constant ba will be initialized with the value 2 by the
+*hdo* package. The constant ba will be initialized with the value 2 by the
 following sentence:
 
 .. code-block:: vhdl
@@ -155,16 +155,16 @@ Compiling and running this testbench will yield:
 Defining VHDL array constraints 
 *******************************
 
-The HDO package defines the double star operator (**) to return an integer
+The *HDO* package defines the double star operator (**) to return an integer
 value, which can then be used to define array constraints. The following code
 defines three vectors, each corresponding to one of the elements in the address
 organization.
 
 .. code-block:: vhdl
 
-    signal  ba  : std_logic_vector(0 to  sdram_addr**".ba"-1);
-    signal  row : std_logic_vector(0 to  sdram_addr**".row"-1);
-    signal  col : std_logic_vector(0 to  sdram_addr**".col"-1);
+    signal ba  : std_logic_vector(0 to  sdram_addr**".ba"-1);
+    signal row : std_logic_vector(0 to  sdram_addr**".row"-1);
+    signal col : std_logic_vector(0 to  sdram_addr**".col"-1);
 
 A complete testbench is provided below.
 
@@ -182,9 +182,9 @@ A complete testbench is provided below.
     architecture hdo_tb of testbench is
         constant sdram_addr : string := "{ba : 2, row : 13, col : 9}";
 
-        signal  ba  : std_logic_vector(0 to  sdram_addr**".ba"-1);
-        signal  row : std_logic_vector(0 to  sdram_addr**".row"-1);
-        signal  col : std_logic_vector(0 to  sdram_addr**".col"-1);
+        signal ba  : std_logic_vector(0 to  sdram_addr**".ba"-1);
+        signal row : std_logic_vector(0 to  sdram_addr**".row"-1);
+        signal col : std_logic_vector(0 to  sdram_addr**".col"-1);
     begin
         process
         begin
@@ -208,10 +208,10 @@ Compiling and running this with GHDL will produce:
 Nested objects
 **************
 
-A new sdram_orgz object is added by the following code. This object defines a
-data organization for dq and dm, having values of 16 and 2, respectively. The
-hierarchy for both address and data organization values is preserved by nesting
-the addr and data objects within sdram_orgz.
+A new *sdram_orgz* object is added by the following code. This object defines a
+data organization for *dq* and *dm*, having values of 16 and 2, respectively.
+The hierarchy for both address and data organization values is preserved by
+nesting the addr and data objects within *sdram_orgz*.
 
 .. code-block:: vhdl
 
@@ -228,8 +228,8 @@ initialize sdram_addr.
 
     constant sdram_addr : string := sdram_orgz**".addr";
 
-The signal arrays dq and dm can be constrained by directly accessing sdram_orgz
-using .data.dq and .data.dm, respectively
+The signal arrays *dq* and *dm* can be constrained by directly accessing
+*sdram_orgz* using *.data.dq* and *.data.dm*, respectively
 
 
 .. code-block:: vhdl
@@ -303,12 +303,11 @@ rate generation.
 Strings can be escaped by enclosing them within single quotes (') or double
 quotes ("). Characters can be escaped using a backslash (\\)
 
-Timing parameters are also added to the new object sdram_chip so that the
+Timing parameters are also added to the new object *sdram_chip* so that the
 required number of cycles to control the device can be calculated. As the cycles
 depend on the desired operating frequency, their values are represented as
 floating-point real numbers. The double star operator (**) is also defined in
 the hdo package to return the corresponding real number.
-
    
 .. code-block:: vhdl
 
@@ -330,7 +329,7 @@ the hdo package to return the corresponding real number.
             "tRFC  : 66.0e-9,"          &
             "tREFI : 7.8125e-6}}";
 
-The testbench for sdram_chip is provided below.
+The testbench for *sdram_chip* is provided below.
 
 .. code-block:: vhdl
     :caption: testbench.vhd
@@ -408,9 +407,8 @@ object represents a chip, with all its corresponding parameters nested inside.
 As new SDRAM generations appear, new timing parameters are introduced. Some of
 these parameters depend solely on the generation, while others are dependent on
 both the generation and the specific chip. The next code shows this new object
-named sdram_db. There the tag for each nested object represents a the chip
+named *sdram_db*. There the tag for each nested object represents a the chip
 manufacturer part number ID
-
 
 .. code-block:: vhdl
 
@@ -418,11 +416,10 @@ manufacturer part number ID
         "MT48LC16M16MA2-7E : {generation : sdr,  orgz : {addr : { ba : 2, row : 13, col : 9}, data : { dm : 2, dq : 16}}, tmng : {tWR : 25.0e-9, tRCD  : 15.0e-9, tRP : 15.00e-9, tMRD : 15.0e-9,  tRFC :  66.0e-9,  tREFI : 7.8125e-6}}," &
         "MT46V16M16M-6T    : {generation : ddr,  orgz : {addr : { ba : 2, row : 13, col : 9}, data : { dm : 2, dq : 16}}, tmng : {tWR : 15.0e-9, tRCD : 15.0e-9,  tRP : 15.00e-9, tMRD : 12.0e-9,  tRFC :  72.0e-9,  tREFI : 7.8125e-6}}}";
 
-The generation_db object serves as a database where all generation-dependent
+The *generation_db* object serves as a database where all generation-dependent
 parameters are defined. It can be observed that the cl objects of the two
 generations have different tags, which indicate which values are valid for each
 generation
-
 
 .. code-block:: vhdl
 
@@ -444,9 +441,9 @@ number ID serving as the parameter
 
     constant sdram_chip : string := sdram_db**".MT48LC16M16MA2-7E";
 
-The next line accesses the generation element value of sdram_chip. This value is
+The next line accesses the generation element value of *sdram_chip*. This value is
 then used directly to retrieve the latency value corresponding to the cl
-register within generation_db. The generation_db itself contains all SDRAM
+register within *generation_db*. The *generation_db* itself contains all SDRAM
 parameters that depend solely on the generation.
 
 .. code-block:: vhdl
@@ -602,7 +599,7 @@ Default values
 It might be that the required tag is not set. If that is the case, a null string
 is returned, but if a value is required, a default value can be set
 
-None of the generations in generation_db possesses a valid cl '111' tag. If a
+None of the generations in generation_db possesses a valid cl *'111'* tag. If a
 non-null value is required, it can be set to a default value. In this case, a
 negative value is used to indicate an invalid state.
 
@@ -615,7 +612,7 @@ because it eliminates the need to export parameters from lower to upper
 components. If the user provides the object, the corresponding block will be
 activated.
 
-The following snippet initializes the waveform constant with 'none' in case the
+The following snippet initializes the *waveform* constant with 'none' in case the
 object has not been set
 
 
@@ -623,7 +620,7 @@ object has not been set
 
     constant waveform : string  := layout**".waveform=none";
 
-The following code checks the value of waveform and uses it to generate the
+The following code checks the value of *waveform* and uses it to generate the
 corresponding block. This eliminates the complexity of describing all parameters
 at the highest hierarchy, yet it still allows the retrieval of parameters for
 lower-level blocks, down to the very lowest
@@ -641,12 +638,12 @@ lower-level blocks, down to the very lowest
         constant vt_unit       : real    := waveform**".axis.vertical.unit";
 
 The next snippet constrains the range of ports based on the SDRAM generation.
-sdram_data contains the chip parameters necessary to generate the SDRAM
+*sdram_data* contains the chip parameters necessary to generate the SDRAM
 controller. The length of the cl (CAS Latency) is determined by the generation.
 
 While most generations have a cl length of 3, DDR3 uses a length of 4. By adding
-a length object, which holds the cl register's length, within the DDR3
-generation, the port range can be set to 4. If the length object isn't found, a
+a *length* object, which holds the cl register's length, within the DDR3
+generation, the port range can be set to 4. If the *length* object isn't found, a
 default value of 3 is used.
 
 .. code-block:: vhdl
@@ -662,11 +659,11 @@ Analyzing the expression
     
     string'(generation_db**("."&string'(sdram_data**".generation=sdr")))**".length.cl=3"
 
-First, sdram_data**".generation" retrieves the generation to which the chip
-belongs. If the .generation element is not present, the default value sdr will be
+First, *sdram_data\*\*".generation"* retrieves the generation to which the chip
+belongs. If the *.generation* element is not present, the default value *sdr* will be
 returned.
 
-With this returned generation, a lookup is performed on the generation_db
+With this returned generation, a lookup is performed on the *generation_db*
 database to retrieve an object's length. That object contains the length of the
 SDRAM CL register. If the length object is not defined, a default value of 3 is
 returned.
@@ -862,7 +859,7 @@ The output of this code is:
 
 The double star operator accepts an integer as its second argument to return the
 element at that position. This acts as a shortcut, allowing you to avoid a more
-complex expression like '[' & natural'image(i) & ']', and it is also more
+complex expression like *'[' & natural'image(i) & ']'*, and it is also more
 readable.
 
 .. code-block:: vhdl
