@@ -224,14 +224,12 @@ To retrieve the address organization object, the *sdram_orgz\*\*”.addr”* exp
 is used. The following code demonstrates how this object is obtained and used to
 initialize *sdram_addr*.
 
-
 .. code-block:: vhdl
 
     constant sdram_addr : string := sdram_orgz**".addr";
 
 The signal arrays *dq* and *dm* can be constrained by directly accessing
 *sdram_orgz* using *.data.dq* and *.data.dm*, respectively
-
 
 .. code-block:: vhdl
 
@@ -286,7 +284,6 @@ Running this code produces:
     testbench.vhd:27:9:@0ms:(report note): column right : 8
     testbench.vhd:28:9:@0ms:(report note): dq     right : 15
     testbench.vhd:29:9:@0ms:(report note): dm     right : 1
-
 
 ****************************************
 String values and floating point numbers
@@ -396,7 +393,6 @@ The output of this code is:
     testbench.vhd:43:8:@0ms:(report note): dq     right : 15
     testbench.vhd:44:8:@0ms:(report note): dm     right : 1
     testbench.vhd:45:8:@0ms:(report note): tWR          : 2.5000000000000002e-8
-
 
 *****************
 Working as object
@@ -597,6 +593,7 @@ Compiling and running will produce the following output:
 **************
 Default values
 **************
+
 It might be that the required tag is not set. If that is the case, a null string
 is returned, but if a value is required, a default value can be set
 
@@ -886,7 +883,7 @@ returned instead.
         return string;
 
 The object to be returned is built directly within the return instruction, as
-shown here
+shown here:
 
 .. code-block:: vhdl
 
@@ -899,17 +896,14 @@ shown here
     end;
 
 The returned object is assigned to the constant layout. Then, the element
-content is converted into *std_logic_vector* and loaded into section_content.
-
+content is converted into *std_logic_vector* and loaded into *section_content*.
 
 .. code-block:: vhdl
 
     constant layout : string := section_layout(sections);
     constant section_content : std_logic_vector := layout**".content";
 
-
-section_content is then used as the data for the bitrom parameter of the ROM component.
-
+*section_content* is then used as the data for the bitrom parameter of the ROM component.
 
 .. code-block:: vhdl
 
