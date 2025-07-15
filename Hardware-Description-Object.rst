@@ -25,7 +25,7 @@ Hello World
 ***********
 
 The object helloworld contains several well-known translations of the phrase
-*hello world* Apologies are offered if your translation isn't included, but
+*hello world*. Apologies are offered if your translation isn't included, but
 it's easy to add your own
 
 .. code-block:: vhdl
