@@ -608,22 +608,22 @@ a negative value is used to indicate an invalid state.
 
     report "cas latency : " & integer'image(((generation_db**('.'&string'(sdram_chip**".generation")))**".cl.'111'=-1"));
 
-Default values can be anything, including objects. This proves very useful
-because it eliminates the need to export parameters from lower to upper
-components. If the user provides the object, the corresponding block will be
-activated.
+Default values can be of any type, including objects. This is particularly
+useful, as it removes the need to explicitly pass parameters from lower-level to
+upper-level components.
 
-The following snippet initializes the *waveform* constant with 'none' in case the
-object has not been set
+The following snippet initializes the waveform constant with 'none' if the
+object has not been set:
 
 .. code-block:: vhdl
 
     constant waveform : string  := layout**".waveform=none";
 
-The following code checks the value of *waveform* and uses it to generate the
-corresponding block. This eliminates the complexity of describing all parameters
-at the highest hierarchy, yet it still allows the retrieval of parameters for
-lower-level blocks, down to the very lowest
+The next example demonstrates how *waveform* is checked and used to
+conditionally generate the corresponding block. This approach avoids the
+complexity of declaring all parameters at the top level of the hierarchy, while
+still allowing access to parameters in lower-level blocks — all the way down to
+the deepest components.
 
 .. code-block:: vhdl
  
