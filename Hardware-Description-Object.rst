@@ -8,9 +8,9 @@ Hardware Description Object: A VHDL Package for JSON-like Parameter Access
 This standalone VHDL package provides a convenient way to access parameters
 using a JSON-like syntax. It's designed for broad compatibility, supporting
 VHDL-1987 and all subsequent versions. It was tested with various synthesis
-tools from different FPGA manufacturers, including Xilinx (ISE 14.7, Vivado),
-Intel Altera (Quartus Web), and Lattice Semiconductor (Diamond). It also
-functions with the open-source tool GHDL.
+tools from different FPGA manufacturers, including *AMD Xilinx (ISE 14.7,
+Vivado)*, *Intel Altera (Quartus Web)*, and *Lattice Semiconductor (Diamond)*.
+It also functions with the open-source tool GHDL.
 
 *******************
 Getting HDO package
@@ -25,7 +25,7 @@ Hello World
 ***********
 
 The object helloworld contains several well-known translations of the phrase
-'hello world.' Apologies are offered if your translation isn't included, but
+*'hello world.'* Apologies are offered if your translation isn't included, but
 it's easy to add your own
 
 .. code-block:: vhdl
@@ -97,8 +97,9 @@ A synchronous DRAM case
 ***********************
 
 To demonstrate how *HDO* works in a hardware context, a parameter for a
-Synchronous DRAM address bus will be defined. This bus would be composed of two
-bank address lines, thirteen row address lines, and nine column address lines. 
+Synchronous DRAM address bus will be defined. This bus would be composed of
+two(2) bank address lines, thirteen(13) row address lines, and nine(9) column
+address lines. 
 
 For each of these, a corresponding element will be defined, and their respective
 tags will be *ba*, *row*, and *col*. Each element is composed of its tag
@@ -219,9 +220,9 @@ nesting the addr and data objects within *sdram_orgz*.
         "addr : { ba : 2, row : 13, col :  9}," &
         "data : { dm : 2, dq : 16}}";
 
-To retrieve the address organization object, the sdram_orgz**” .addr” expression
+To retrieve the address organization object, the *sdram_orgz\*\*”.addr”* expression
 is used. The following code demonstrates how this object is obtained and used to
-initialize sdram_addr.
+initialize *sdram_addr*.
 
 
 .. code-block:: vhdl
