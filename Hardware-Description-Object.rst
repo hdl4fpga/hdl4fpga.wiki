@@ -527,7 +527,7 @@ parameters are obtained.
 
     constant sdram_chip : string := sdram_db**".MT46V16M16M-6T";
 
-This example is for MT46V16M16M-6T part number
+This example is for *MT46V16M16M-6T* part number
 
 .. code-block:: vhdl
     :caption: testbench.vhd
