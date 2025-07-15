@@ -640,13 +640,6 @@ lower-level blocks, down to the very lowest
         constant vt            : string  := waveform**".vt";
         constant vt_unit       : real    := waveform**".axis.vertical.unit";
 
-As mentioned before, a default value can be set in case the parameter hasn't
-been set. Below there's an example of such a case.
-
-.. code-block:: vhdl
- 
-    constant sdram_addr : string := sdram_orgz**".data={dq : 8, dm : 1}";
-
 The next snippet constrains the range of ports based on the SDRAM generation.
 sdram_data contains the chip parameters necessary to generate the SDRAM
 controller. The length of the cl (CAS Latency) is determined by the generation.
