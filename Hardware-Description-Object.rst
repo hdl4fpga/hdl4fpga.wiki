@@ -668,7 +668,7 @@ database to retrieve an object's length. That object contains the length of the
 SDRAM CL register. If the length object is not defined, a default value of 3 is
 returned.
 
-The string' is a VHDL qualifier expression that some compilers require to
+The *string'* is a VHDL qualifier expression that some compilers require to
 specify which overloaded function is being called.
 
 In essence, this expression dynamically determines the CAS Latency (CL) register
