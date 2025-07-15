@@ -292,9 +292,9 @@ String values and floating point numbers
 ****************************************
 
 There are different generations of Synchronous DRAM (SDRAM). To describe these
-variations, a generation element is added. This element, identified by the tag
-generation, is populated with the value sdr to indicate that it is a single data
-rate generation.
+variations, a *generation* element is added. This element, identified by the tag
+*generation*, is populated with the value *sdr* to indicate that it is a single
+data rate generation.
 
 .. code-block:: vhdl
 
