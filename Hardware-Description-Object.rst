@@ -600,9 +600,9 @@ Default values
 It might be that the required tag is not set. If that is the case, a null string
 is returned, but if a value is required, a default value can be set
 
-None of the generations in generation_db possesses a valid cl *'111'* tag. If a
-non-null value is required, it can be set to a default value. In this case, a
-negative value is used to indicate an invalid state.
+None of the generations in *generation_db* possesses a valid *cl* *'111'* tag.
+If a non-null value is required, it can be set to a default value. In this case,
+a negative value is used to indicate an invalid state.
 
 .. code-block:: vhdl
 
@@ -615,7 +615,6 @@ activated.
 
 The following snippet initializes the *waveform* constant with 'none' in case the
 object has not been set
-
 
 .. code-block:: vhdl
 
