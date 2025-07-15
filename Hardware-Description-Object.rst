@@ -56,8 +56,8 @@ it's easy to add your own
         end process;
     end;
 
-Once the *hdo* package is downloaded and the snippet saved as testbench.vhd, they
-can be compiled and run using GHDL with the following command:
+Once the *hdo* package is downloaded and the snippet saved as *testbench.vhd*,
+they can be compiled and run using GHDL with the following command:
 
 .. code-block:: bash
     
@@ -89,7 +89,7 @@ After recompilation and execution, the output will be:
 
     testbench.vhd:21:9:@0ms:(report note): hola mundo
 
-If the language code isn't set, a default value of 'language not set' will be
+If the language code isn't set, a default value of *'language not set'* will be
 printed instead. This message is configured after the equals sign (=).
 
 ***********************
