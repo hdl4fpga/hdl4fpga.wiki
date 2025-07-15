@@ -56,7 +56,7 @@ it's easy to add your own
         end process;
     end;
 
-Once the HDO package is downloaded and the snippet saved as testbench.vhd, they
+Once the *hdo* package is downloaded and the snippet saved as testbench.vhd, they
 can be compiled and run using GHDL with the following command:
 
 .. code-block:: bash
@@ -96,7 +96,7 @@ printed instead. This message is configured after the equals sign (=).
 A synchronous DRAM case 
 ***********************
 
-To demonstrate how *HDO* works in a hardware context, a parameter for a
+To demonstrate how *hdo* works in a hardware context, a parameter for a
 Synchronous DRAM address bus will be defined. This bus would be composed of
 two(2) bank address lines, thirteen(13) row address lines, and nine(9) column
 address lines. 
@@ -156,7 +156,7 @@ Compiling and running this testbench will yield:
 Defining VHDL array constraints 
 *******************************
 
-The *HDO* package defines the double star operator (**) to return an integer
+The *hdo* package defines the double star operator (**) to return an integer
 value, which can then be used to define array constraints. The following code
 defines three vectors, each corresponding to one of the elements in the address
 organization.
@@ -308,7 +308,7 @@ Timing parameters are also added to the new object *sdram_chip* so that the
 required number of cycles to control the device can be calculated. As the cycles
 depend on the desired operating frequency, their values are represented as
 floating-point real numbers. The double star operator (**) is also defined in
-the hdo package to return the corresponding real number.
+the *hdo* package to return the corresponding real number.
    
 .. code-block:: vhdl
 
@@ -876,7 +876,7 @@ proves quite annoying when only a single function needs to do so, and the
 situation worsens considerably if these cases are frequent.
 
 This function needs to return three different values. Instead of defining a
-record type that would be used solely by this function, an HDO object is
+record type that would be used solely by this function, an *hdo* object is
 returned instead.
 
 .. code-block:: vhdl
@@ -983,22 +983,22 @@ According to the time command, it takes 16.5 seconds to generate the bitfile
 The other synthesis tools
 =========================
 
-The HDO package is also compatible with Xilinx ISE 14.7 and Vivado, though no
+The *hdo* package is also compatible with Xilinx ISE 14.7 and Vivado, though no
 usbdev project was specifically created for these tools. Instead, a graphics
 project was used to conduct a compatibility test. Due to the graphics project's
-complexity, it takes too much time; therefore, the HDO package must be disabled
+complexity, it takes too much time; therefore, the *hdo* package must be disabled
 to determine its impact on synthesis time. This disabling, however, requires
 extensive core rewriting. The graphics project itself utilizes sdram_ctlr, which
-also makes extensive use of HDO objects.
+also makes extensive use of *hdo* objects.
 
 **********
 Conclusion
 **********
 
-HDO package VHDL-1987 compatibility is important, but the true test for any
+*hdo* package VHDL-1987 compatibility is important, but the true test for any
 hardware description language lies in its synthesis tool compatibility. This
 remains a persistent issue, as even modern synthesis tools often lack full
-implementation for certain VHDL structures. Fortunately, the HDO package
+implementation for certain VHDL structures. Fortunately, the *hdo* package
 functions well even with these older tools.
 
 The compile times observed with the tested tools do not appear to be
