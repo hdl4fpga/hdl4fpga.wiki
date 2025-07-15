@@ -946,6 +946,7 @@ monitor system. This system affects the synthesis time.
 
 .. code-block:: bash
 
+    cd hdl4fpga/boards/ULX3S/diamond
     rm -rf ser_debug
     time make ser_debug
 
@@ -968,6 +969,7 @@ include the monitor system that affects the synthesis time
 
 .. code-block:: bash
 
+    cd hdl4fpga/boards/acyiib/quartus/usbdev
     rm -rf output_files simulation incremental_db db
     time quartus_sh --flow compile acyiib
 
