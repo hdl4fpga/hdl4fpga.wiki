@@ -919,11 +919,11 @@ Compile times
 *************
 
 Compile times are important, and the most extensive use of objects within
-HDL4FPGA is found in the usbdev project. To test this, Lattice Diamond and
-Quartus WEB, which are among the mentioned synthesis tools, have been selected.
-This selection is due to the usbdev project having been created for those platforms.
+*HDL4FPGA* is found in the *usbdev* project. To test this, *Lattice Diamond* and
+*Quartus WEB*, which are among the mentioned synthesis tools, have been selected.
+This selection is due to the *usbdev* project having been created for those platforms.
 
-The workstation used for testing this project is configured with an i7-12700KF
+The workstation used for testing this project is configured with an Intel i7-12700KF
 processor and 16GB of DDR4 3200 RAM.
 
 ===============
@@ -931,9 +931,9 @@ Lattice Diamond
 ===============
 
 All previously compiled files are removed, and the target board is the
-radiona.org ULX3S 12F, which features an ECP5-12F onboard. Below are the command
-being run and the output of the time command. This project also includes a
-monitor system. This system affects the synthesis time.
+*radiona.org ULX3S-12F*, which features an *Lattice Semiconductor ECP5-12F* onboard.
+Below are the command being run and the output of the time command. This project
+also includes a monitor system. This system affects the synthesis time.
 
 .. code-block:: bash
 
@@ -941,7 +941,8 @@ monitor system. This system affects the synthesis time.
     rm -rf ser_debug
     time make ser_debug
 
-According to the time command, it takes 46.5 seconds to generate the bitfile
+According to the time command, generating the bitfile takes approximately 39
+seconds.
 
 .. code-block:: text
 
@@ -954,9 +955,9 @@ Quartus WEB 13.0
 ================
 
 All previously compiled files are removed, and the target is
-Altera-Cyclone-II-FPGA, which features an Ep2c5t144 onboard. Below are the
-command being run and the output of the time command. This project does not
-include the monitor system that affects the synthesis time
+*Altera-Cyclone-II-FPGA*, which features an *Altera CycloneII Ep2c5t144* onboard. 
+Below are the command being run and the output of the time command. This project
+does not include the monitor system.
 
 .. code-block:: bash
 
@@ -977,7 +978,7 @@ The other synthesis tools
 =========================
 
 The *hdo* package is also compatible with Xilinx ISE 14.7 and Vivado, though no
-usbdev project was specifically created for these tools. Instead, a graphics
+*usbdev* project was specifically created for these tools. Instead, a graphics
 project was used to conduct a compatibility test. Due to the graphics project's
 complexity, it takes too much time; therefore, the *hdo* package must be disabled
 to determine its impact on synthesis time. This disabling, however, requires
