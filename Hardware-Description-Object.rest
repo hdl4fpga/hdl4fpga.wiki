@@ -24,7 +24,7 @@ The HDO package can be obtained from the following link:
 Hello World
 ***********
 
-The object helloworld contains several well-known translations of the phrase
+The object **helloworld** contains several well-known translations of the phrase
 *hello world*. Apologies are offered if your translation isn't included, but
 it's easy to add your own
 
