@@ -7,7 +7,7 @@ Hardware Description Object: A VHDL Package for JSON-like Parameter Access
 
 This standalone VHDL package provides a convenient way to access parameters
 using a JSON-like syntax. This document describes the maintained
-``library/basic/hdo-codex.vhd`` implementation. It is directly validated with
+``library/basic/hdo-dbg.vhd`` (the hdo-debug implementation). It is directly validated with
 VHDL-93 and later; VHDL-87 use requires the project's preprocessing flow for
 the compatibility-marked diagnostics and attributes. The package has also
 been used with FPGA synthesis tools and with the open-source tool GHDL.
@@ -18,7 +18,7 @@ Getting HDO package
 
 The HDO package can be obtained from the following link:
 
-* `HDO-Codex package on GitHub <https://github.com/hdl4fpga/hdl4fpga/blob/snapshot/library/basic/hdo-codex.vhd>`_
+* `HDO-debug package on GitHub <https://github.com/hdl4fpga/hdl4fpga/blob/snapshot/library/basic/hdo-dbg.vhd>`_
 
 ***********
 Hello World
@@ -61,7 +61,7 @@ can be compiled and run using GHDL with the following command:
 
 .. code-block:: bash
     
-    ghdl -a --std=93 library/basic/hdo-codex.vhd testbench.vhd
+    ghdl -a --std=93 library/basic/hdo-dbg.vhd testbench.vhd
     ghdl -e --std=93 testbench
     ghdl -r --std=93 testbench
 
@@ -1073,7 +1073,7 @@ Conclusion
 **********
 
 VHDL-1987 compatibility remains an important deployment goal, but direct
-validation of the maintained Codex source is currently performed with
+validation of the maintained hdo-debug source is currently performed with
 VHDL-93 and later. VHDL-87 users should use the repository preprocessing flow
 and verify the result with their selected simulator or synthesis tool. Tool
 support for particular VHDL constructs still varies between vendors.
