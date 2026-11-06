@@ -6,11 +6,11 @@ Hardware Description Object: A VHDL Package for JSON-like Parameter Access
 ##########################################################################
 
 This standalone VHDL package provides a convenient way to access parameters
-using a JSON-like syntax. It's designed for broad compatibility, supporting
-VHDL-1987 and all subsequent versions. It was tested with various synthesis
-tools from different FPGA manufacturers, including Xilinx (ISE 14.7, Vivado),
-Intel Altera (Quartus Web), and Lattice Semiconductor (Diamond). It also
-functions with the open-source tool GHDL.
+using a JSON-like syntax. This document describes the maintained
+``library/basic/hdo-codex.vhd`` implementation. It is directly validated with
+VHDL-93 and later; VHDL-87 use requires the project's preprocessing flow for
+the compatibility-marked diagnostics and attributes. The package has also
+been used with FPGA synthesis tools and with the open-source tool GHDL.
 
 *******************
 Getting HDO package
@@ -18,7 +18,7 @@ Getting HDO package
 
 The HDO package can be obtained from the following link:
 
-* `HDO Package on GitHub <https://github.com/hdl4fpga/hdl4fpga/blob/snapshot/library/basic/hdo.vhd>`_
+* `HDO-Codex package on GitHub <https://github.com/hdl4fpga/hdl4fpga/blob/snapshot/library/basic/hdo-codex.vhd>`_
 
 ***********
 Hello World
@@ -61,7 +61,9 @@ can be compiled and run using GHDL with the following command:
 
 .. code-block:: bash
     
-    ghdl -c hdo.vhd testbench.vhd -r testbench
+    ghdl -a --std=93 library/basic/hdo-codex.vhd testbench.vhd
+    ghdl -e --std=93 testbench
+    ghdl -r --std=93 testbench
 
 This will produce the output:
 
@@ -285,6 +287,74 @@ Running this code produces:
     testbench.vhd:27:9:@0ms:(report note): column right : 8
     testbench.vhd:28:9:@0ms:(report note): dq     right : 15
     testbench.vhd:29:9:@0ms:(report note): dm     right : 1
+
+****************************
+Arrays, indexes, and aliases
+****************************
+
+Both square brackets and braces can be used for positional path indexes. The
+following forms are equivalent:
+
+.. code-block:: vhdl
+
+    object**".items[1]"
+    object**".items{1}"
+
+For example:
+
+.. code-block:: vhdl
+
+    constant object : string := "{items:[value:1,2]}";
+
+    -- positional access
+    object**".items[0]"      -- "1"
+    object**".items{1}"      -- "2"
+
+When an element has a tag, the tag can also be used as a path component:
+
+.. code-block:: vhdl
+
+    constant object : string := "{items:[1,value:2]}";
+    object**".items.value"   -- "2"
+
+Key lookup scans the whole collection, so unkeyed elements before a keyed
+element do not prevent a later match. Accessing a child of a scalar remains an
+empty result; for example ``.items[0].value`` is empty in the last example.
+
+The parser treats ``{}`` and ``[]`` as matching delimiters when walking a
+collection. Mismatched closing delimiters are reported as parser failures.
+
+************************
+Typed operator overloads
+************************
+
+The ``**`` operator is overloaded. The expected VHDL result type selects the
+conversion:
+
+.. code-block:: vhdl
+
+    constant text  : string  := string'(object**".name");
+    constant count : integer := object**".count";
+    constant ratio : real    := object**".ratio";
+    constant flag  : boolean := object**".enabled";
+
+Use a qualified expression such as ``string'(...)`` when the context does not
+otherwise determine the desired overload.
+
+Missing string paths return an empty string. Missing numeric paths use the
+numeric default behavior (integer zero and real zero); missing logic-vector
+paths return ``"X"``. A path may include a default after ``=`` when a caller
+wants an explicit fallback value.
+
+************************
+Escaping and validation
+************************
+
+String values may be enclosed in single or double quotes. A backslash escapes
+the following character, including a quote or another backslash. Numeric
+conversion accepts decimal, binary, and hexadecimal forms supported by the
+package. Invalid real-number characters are reported as failures rather than
+silently converted.
 
 
 ****************************************
@@ -1002,11 +1072,11 @@ also makes extensive use of HDO objects.
 Conclusion
 **********
 
-HDO package VHDL-1987 compatibility is important, but the true test for any
-hardware description language lies in its synthesis tool compatibility. This
-remains a persistent issue, as even modern synthesis tools often lack full
-implementation for certain VHDL structures. Fortunately, the HDO package
-functions well even with these older tools.
+VHDL-1987 compatibility remains an important deployment goal, but direct
+validation of the maintained Codex source is currently performed with
+VHDL-93 and later. VHDL-87 users should use the repository preprocessing flow
+and verify the result with their selected simulator or synthesis tool. Tool
+support for particular VHDL constructs still varies between vendors.
 
 The compile times observed with the tested tools do not appear to be
 significantly affected. Nevertheless, a code rewrite should be conducted for
