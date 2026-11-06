@@ -8,9 +8,8 @@ Hardware Description Object: A VHDL Package for JSON-like Parameter Access
 This standalone VHDL package provides a convenient way to access parameters
 using a JSON-like syntax. This document describes the maintained
 ``library/basic/hdo-dbg.vhd`` (the hdo-debug implementation). It is directly validated with
-VHDL-93 and later; VHDL-87 use requires the project's preprocessing flow for
-the compatibility-marked diagnostics and attributes. The package has also
-been used with FPGA synthesis tools and with the open-source tool GHDL.
+VHDL-93 and later. The package has also been used with FPGA synthesis tools and
+with the open-source tool GHDL.
 
 *******************
 Getting HDO package
@@ -1072,17 +1071,16 @@ also makes extensive use of HDO objects.
 Conclusion
 **********
 
-VHDL-1987 compatibility remains an important deployment goal, but direct
-validation of the maintained hdo-debug source is currently performed with
-VHDL-93 and later. VHDL-87 users should use the repository preprocessing flow
-and verify the result with their selected simulator or synthesis tool. Tool
-support for particular VHDL constructs still varies between vendors.
+The maintained hdo-debug source is directly validated with VHDL-93 and later.
+Tool support for particular VHDL constructs still varies between vendors, so
+the selected simulator or synthesis tool should be included in project-level
+validation.
 
 The compile times observed with the tested tools do not appear to be
 significantly affected. Nevertheless, a code rewrite should be conducted for
 more thorough testing.
 
-This seems to be an Easter Egg of VHDL, hidden since 1987
+This seems to be an Easter Egg of VHDL.
 
 **********
 HDO syntax
